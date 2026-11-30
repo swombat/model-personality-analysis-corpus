@@ -5,6 +5,12 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
+> **Status — 2026-11-27:** v1.4.68 is current. v1.4.51–v1.4.68 added the
+> November BF16 Colab historical checkpoints; each is described in its
+> [GitHub release](https://github.com/swombat/model-personality-analysis-corpus/releases).
+> Their Zenodo records are labelled 1.4.50 by mistake; each archive's file name
+> carries its true version. *(Added 2026-11-30.)*
+>
 > **Status — 2026-11-25:** v1.4.50 adds Qwen2.5-32B-Instruct, the first
 > historical checkpoint published from the November BF16 Colab collection.
 > [Release notes](RELEASE_NOTES_v1.4.50.md) · [Evaluated profile](analysis/freeflow/personality-model-profiles/profiles/qwen2-5-32b-instruct.md).

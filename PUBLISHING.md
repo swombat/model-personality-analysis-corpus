@@ -14,6 +14,16 @@ deployment. Create the matching GitHub release only from the verified pushed
 commit. Do not claim a newly minted Zenodo DOI until its archive is observed.
 The site follows `main`; a tagged archive does not include later editorial commits.
 
+Before creating the release, run
+`python3 internal/scripts/check_release_metadata.py v<version>`. Zenodo takes
+the record's version from `.zenodo.json`, and v1.4.51–v1.4.68 were archived as
+"1.4.50" because neither file was bumped (corrected in the repo 2026-11-30; the
+Zenodo records themselves still need a manual edit). The `Release metadata`
+workflow repeats the check on every tag push. Release two versions at least a
+minute apart: Zenodo answered a second release published within a second of
+the first with 409 and never archived it (raw v1.2.70, 27 Nov; recreated the
+GitHub release on 30 Nov).
+
 Raw captures belong in the companion raw repository and should be pushed before
 the dependent analysis release. Preserve provenance and incomplete-cell caveats.
 
