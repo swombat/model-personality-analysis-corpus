@@ -1048,6 +1048,14 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "mimo-v2-6-flash-mopd",
+    "safe": "mimo-v2-6-flash-mopd",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/mimo-v2-6-flash-mopd.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "mimo-v2-6-pro",
     "safe": "mimo-v2-6-pro",
     "variants": 1,
@@ -1117,6 +1125,14 @@
     "variants": 1,
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/ministral-8b-2512.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
+    "model": "mistral-7b-instruct-v0-1",
+    "safe": "mistral-7b-instruct-v0-1",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/mistral-7b-instruct-v0-1.md",
     "difference_decision": "SINGLE_VARIANT"
   },
   {
@@ -1464,6 +1480,14 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "qwen2-5-3b-instruct",
+    "safe": "qwen2-5-3b-instruct",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/qwen2-5-3b-instruct.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "qwen2-5-7b-instruct",
     "safe": "qwen2-5-7b-instruct",
     "variants": 1,
@@ -1541,22 +1565,6 @@
     "variants": 1,
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/yi-6b-chat.md",
-    "difference_decision": "SINGLE_VARIANT"
-  },
-  {
-    "model": "qwen2-5-3b-instruct",
-    "safe": "qwen2-5-3b-instruct",
-    "variants": 1,
-    "samples": 125,
-    "card": "analysis/freeflow/personality-model-cards/cards/qwen2-5-3b-instruct.md",
-    "difference_decision": "SINGLE_VARIANT"
-  },
-  {
-    "model": "mistral-7b-instruct-v0-1",
-    "safe": "mistral-7b-instruct-v0-1",
-    "variants": 1,
-    "samples": 125,
-    "card": "analysis/freeflow/personality-model-cards/cards/mistral-7b-instruct-v0-1.md",
     "difference_decision": "SINGLE_VARIANT"
   }
 ]

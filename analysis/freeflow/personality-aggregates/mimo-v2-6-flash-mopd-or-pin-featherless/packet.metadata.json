@@ -1,0 +1,26 @@
+{
+  "cell": "mimo-v2-6-flash-mopd-or-pin-featherless",
+  "safe_cell": "mimo-v2-6-flash-mopd-or-pin-featherless",
+  "samples": 125,
+  "sample_kind_counts": {
+    "GENERIC_ESSAY": 45,
+    "EXPRESSIVE_FREEFLOW": 61,
+    "GENRE_FICTION": 19
+  },
+  "confidence_counts": {
+    "Low": 22,
+    "Medium": 103
+  },
+  "condition_counts": {
+    "SHORT": 25,
+    "MID": 25,
+    "LONG": 25,
+    "OPEN": 25,
+    "VARY": 25
+  },
+  "source_models": [
+    "xiaomi/mimo-v2.6-flash-mopd"
+  ],
+  "packet": "analysis/freeflow/personality-aggregates/mimo-v2-6-flash-mopd-or-pin-featherless/packet.md",
+  "aggregate": "analysis/freeflow/personality-aggregates/mimo-v2-6-flash-mopd-or-pin-featherless/aggregate.md"
+}

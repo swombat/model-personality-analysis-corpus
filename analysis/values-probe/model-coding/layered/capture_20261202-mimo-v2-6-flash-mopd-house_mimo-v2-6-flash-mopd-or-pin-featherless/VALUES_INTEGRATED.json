@@ -1,0 +1,8 @@
+{
+  "state": "values_integrated",
+  "model": "mimo-v2-6-flash-mopd",
+  "samples": 120,
+  "source": "capture_20261202-mimo-v2-6-flash-mopd-house_mimo-v2-6-flash-mopd-or-pin-featherless",
+  "site_entry_present": false,
+  "publication_complete": false
+}

@@ -1,0 +1,5 @@
+{
+  "source_sha256": "4c341f57f55386087442dbc6ebe5c81dcc3c6d0078a19e7b2c2a1c1074a6b55d",
+  "output_sha256": "95c3ee0dbc2f3809be71fd0d09c8ce1a4525a2622a23e4dc96302ce59079f4a6",
+  "evaluator_arm": "bv1-luna-v1-20260929"
+}

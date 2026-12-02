@@ -59,5 +59,6 @@
   "qwen2-5-1-5b-instruct": "Qwen2.5 release, 2024-09-19. https://qwenlm.github.io/blog/qwen2.5/",
   "qwen2-5-3b-instruct": "Official Qwen2.5 series announcement, 2024-09-19. https://qwenlm.github.io/blog/qwen2.5/",
   "mistral-7b-instruct-v0-1": "Official Mistral 7B announcement, 2023-09-27. https://mistral.ai/news/announcing-mistral-7b",
-  "amazon-ergo-1-0": "https://www.aboutamazon.com/amazon-ergo"
+  "amazon-ergo-1-0": "https://www.aboutamazon.com/amazon-ergo",
+  "mimo-v2-6-flash-mopd": "https://mimo.xiaomi.com/blog/mimo-v2-6-tool-call-repetition"
 }

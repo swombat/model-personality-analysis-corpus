@@ -1,0 +1,12 @@
+{
+  "model": "xiaomi/mimo-v2.6-flash-mopd",
+  "slug": "mimo-v2-6-flash-mopd",
+  "label": "mimo-v2-6-flash-mopd-or-pin-featherless",
+  "family": "mimo",
+  "or_provider": "Featherless",
+  "quantization": "fp8",
+  "release_date": "2026-09-27",
+  "release_date_source": "https://mimo.xiaomi.com/blog/mimo-v2-6-tool-call-repetition",
+  "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/mimo-v2-6-flash-mopd-2026-09-27/endpoints.json",
+  "release_date_status": "sourced"
+}

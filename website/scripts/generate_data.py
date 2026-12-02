@@ -191,6 +191,7 @@ MODEL_SLUGS = {
     "qwen3-8-27b-medium": "qwen/qwen3.8-27b",
     "ternary-bonsai-2-27b-medium": "prism-ml/ternary-bonsai-2-27b",
     "mimo-v2-6-flash": "xiaomi/mimo-v2.6-flash",
+    "mimo-v2-6-flash-mopd": "xiaomi/mimo-v2.6-flash-mopd",
     "mimo-v2-6-pro": "xiaomi/mimo-v2.6-pro",
     "mimo-v2-6-pro-ultraspeed": "xiaomi/mimo-v2.6-pro-ultraspeed",
     "kimi-k2-0905": "moonshotai/kimi-k2-0905",
@@ -592,6 +593,8 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "Ternary Bonsai 2 27B (medium reasoning)"
     if slug == "mimo-v2-5-pro":
         return "MiMo-V2.5-Pro"
+    if slug == "mimo-v2-6-flash-mopd":
+        return "MiMo-V2.6-Flash-MOPD"
     if slug == "gpt-6-2-astra":
         return "GPT-6.2 Astra"
     if slug == "gpt-6-2-sol":

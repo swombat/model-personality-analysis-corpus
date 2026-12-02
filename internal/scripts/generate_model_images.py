@@ -1647,6 +1647,20 @@ PROMPTS: dict[str, str] = {
         "cream and copper gold. No lettering on the chart, no place names, no "
         "text or numbers anywhere, no painter's signature in any corner."
     ),
+    "mimo-v2-6-flash-mopd": (
+        "A small kitchen very early in the morning, before the day has decided "
+        "what it will be. Pale, uncertain blue-grey light at the window, the "
+        "first warmth only just touching the sill. Seen from across the room, "
+        "one grown adult in an old jumper, loose trousers and woollen socks "
+        "stands on the floor by the counter, not large in the frame, the whole figure visible from "
+        "head to feet with space above, mug held in both hands, not drinking "
+        "yet, head turned to the window, listening. A plain stovetop coffee pot "
+        "steams on the hob. Outside the window, on a bare branch, three small "
+        "birds with their beaks open mid-call. Quiet, attentive, unhurried. "
+        "Dawn grey-blue, warm kitchen ochre and a little sage green. No "
+        "clocks, no screens, no labels or logos, no lettering, no text or "
+        "numbers anywhere, no painter's signature in any corner."
+    ),
     "amazon-ergo-1-0": (
         "A small community hall the morning after an opening, early light "
         "through tall windows. The celebration is over: folding chairs stacked "
