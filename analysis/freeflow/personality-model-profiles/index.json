@@ -1,5 +1,18 @@
 [
   {
+    "model": "amazon-ergo-1-0",
+    "safe": "amazon-ergo-1-0",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 53,
+      "GENRE_FICTION": 45,
+      "GENERIC_ESSAY": 27
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/amazon-ergo-1-0.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/amazon-ergo-1-0.md"
+  },
+  {
     "model": "chatglm2-6b",
     "safe": "chatglm2-6b",
     "analysis_inputs": 1,

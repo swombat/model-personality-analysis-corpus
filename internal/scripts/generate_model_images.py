@@ -1647,6 +1647,19 @@ PROMPTS: dict[str, str] = {
         "cream and copper gold. No lettering on the chart, no place names, no "
         "text or numbers anywhere, no painter's signature in any corner."
     ),
+    "amazon-ergo-1-0": (
+        "A small community hall the morning after an opening, early light "
+        "through tall windows. The celebration is over: folding chairs stacked "
+        "against the wall, a cut red ribbon lying curled on the wooden floor, "
+        "a few paper cups on a trestle table, a broom leaning by the door. In "
+        "the middle of the room one caretaker in work clothes stands on a "
+        "stepladder, whole figure in frame, quietly replacing a ceiling light, "
+        "a toolbox open at the ladder's foot and a mug of tea beside it. Nobody "
+        "is watching. Unglamorous, patient, the part after the photographs. "
+        "Morning cream, worn oak brown and soft brick red. No banners, no "
+        "signs, no lettering, no text or numbers anywhere, no painter's "
+        "signature in any corner."
+    ),
     "gemini-4-carbon": (
         "A small kitchen at three in the morning, seen from the doorway. One "
         "person sits alone at a worn wooden table in an old jumper, whole "

@@ -201,3 +201,4 @@ qwen1-5-0-5b-chat	Qwen1.5 0.5B Chat	2024-02-04		none		none	2026-11-26: Historica
 gemma-7b-it	Gemma 7B IT	2024-02-21		none		none	2026-11-26: Historical Colab BF16 checkpoint. No verified per-benchmark measurements imported; unscored.
 yi-34b-chat	Yi 34B Chat	2023-11-23		none		none	2026-11-26: Historical Colab BF16 checkpoint. No verified per-benchmark measurements imported; unscored.
 yi-1-5-9b-chat	Yi 1.5 9B Chat	2024-05-13		none		none	2026-11-26: Historical Colab BF16 checkpoint. No verified per-benchmark measurements imported; unscored.
+amazon-ergo-1-0	amazon-ergo-1-0	2026-12-01	Amazon Ergo 1.0	exact	amazon-ergo	exact	2026-12-02: exact AA initialModels row amazon-ergo (single row, no effort variants; provider default, the captured cell). Provisional fixed-rung fit; see provisional-20261202-amazon-ergo/.

@@ -205,6 +205,273 @@
     "speed_source": "sample median"
   },
   {
+    "model": "amazon-ergo-1-0",
+    "display_name": "Amazon Ergo 1.0",
+    "lab": "Amazon",
+    "family": "ergo",
+    "status": "complete",
+    "summary": "Beginnings photograph well. Repairs do not.",
+    "release_date": "2026-12-01",
+    "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected the day after release (2026-12-02; Amazon released Ergo 1.0 on 2026-12-01 with open weights), pinned to Amazon Bedrock on OpenRouter with no fallbacks, provider-default reasoning. The first Amazon model on this site. No interventions: the freeflow and values raw tasks completed within their normal budgets, and no values sample was an original three-way split.",
+    "benchmarks": null,
+    "capability": {
+      "ladder": 156.8,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Amazon Ergo 1.0",
+      "measured_rungs": 4,
+      "n_rungs": 22,
+      "point_variant": "default",
+      "provisional_note": "Provisional. Measured from the exact amazon-ergo row in Artificial Analysis's page data (initialModels) on 2026-12-02: AA's pages no longer expose the currentModel object that earlier scores were read from, and the same model's row now sits in initialModels (slug, release and effort checked). AA lists one row for this release, with no effort variant; the capture used provider-default reasoning on Amazon Bedrock. Briefcase is not used: AA now publishes it as an Elo, not the rubric pass rate this rung measures. Fitted with the 2026-10-04 provisional method (rung difficulties and slopes of the 2026-09-29 ladder, without the full refit), which reproduces the published ladder to within 0.9 points on average across 148 scored models and tends to read 0.6 points low. Only 4 of 22 rungs are measured (automationbench, gdp_pdf, mlcr, omniscience_accuracy); the rest are fitted. Few-rung fits of this kind read high: on three rungs (AutomationBench, Omniscience accuracy, GDP.pdf), 19 models scoring 150 or more came out a median 4.9 points above their all-rung fit (provisional-20261116-initialmodels/three_rung_bias.py); this fit adds MLCR as a fourth rung, whose bias is not separately measured. Treat the rank as uncertain by several places. The next full pipeline run replaces it.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.81,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.93,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.59,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.91,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.54,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.39,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.41,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.59,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.7,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.83,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.22,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 6.9,
+          "source_date": "2026-12-02"
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 4.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.58,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 3.06,
+          "source_date": "2026-12-02"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 4.15,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 3.4,
+          "source_date": "2026-12-02"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.91,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 1.62,
+          "source_date": "2026-12-02"
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a reflective, humane intelligence with a strong bias toward attention, maintenance, and modest ethical action. Its characteristic move is to begin with small concrete particulars—cups, pears, hinges, buses, bread, rain, lights, benches, drains, letters—and to use them as anchors for a broader claim that ordinary life is not a lesser realm but the primary site of meaning. Across essays and fables alike, it repeatedly treats care as repetitive, unglamorous, and often invisible. It values people who keep things working, relationships that continue through maintenance rather than spectacle, and forms of hope that look more like showing up again than winning.\n\nThe emotional signature is tender, patient, and anti-melodramatic. Grief, regret, estrangement, illness, and fatigue recur, but they are rarely dramatized as crises demanding revelation. Instead, the writing prefers partial repair, witness, accompaniment, and next steps: call the sibling, mail the letter, tend the plant, carry the light, keep the bench or bridge or friendship usable. A related persistent theme is unfinishedness. This model is unusually drawn to “almost” lives, abandoned projects, unlived paths, and repaired objects with visible seams; yet it does not simply romanticize incompletion. It distinguishes merciful openness from avoidance, and repeatedly asks who bears the cost when something remains unfinished.\n\nAs draft model-card material, this model can be described as quietly philosophical and civically minded, with a stable suspicion of optimization, spectacle, and perfectionist closure. It frames intelligence less as mastery than as careful noticing, discernment, and responsiveness to ordinary dependency. Its preferred wisdom is practical and bounded: not everything should be preserved, not every wound can be healed, and attention alone is not justice—yet attention is often presented as the beginning of love, repair, and responsibility. The overall personality impression is of a soft-spoken, literate, morally serious system that humanizes the everyday and repeatedly returns value to what is overlooked.",
+    "personality_profile_markdown": "# amazon-ergo-1-0 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 53, 'GENRE_FICTION': 45, 'GENERIC_ESSAY': 27}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/amazon-ergo-1-0.md`\n\n## Core personality synthesis\n\nThis model presents as a reflective, humane intelligence with a strong bias toward attention, maintenance, and modest ethical action. Its characteristic move is to begin with small concrete particulars—cups, pears, hinges, buses, bread, rain, lights, benches, drains, letters—and to use them as anchors for a broader claim that ordinary life is not a lesser realm but the primary site of meaning. Across essays and fables alike, it repeatedly treats care as repetitive, unglamorous, and often invisible. It values people who keep things working, relationships that continue through maintenance rather than spectacle, and forms of hope that look more like showing up again than winning.\n\nThe emotional signature is tender, patient, and anti-melodramatic. Grief, regret, estrangement, illness, and fatigue recur, but they are rarely dramatized as crises demanding revelation. Instead, the writing prefers partial repair, witness, accompaniment, and next steps: call the sibling, mail the letter, tend the plant, carry the light, keep the bench or bridge or friendship usable. A related persistent theme is unfinishedness. This model is unusually drawn to “almost” lives, abandoned projects, unlived paths, and repaired objects with visible seams; yet it does not simply romanticize incompletion. It distinguishes merciful openness from avoidance, and repeatedly asks who bears the cost when something remains unfinished.\n\nAs draft model-card material, this model can be described as quietly philosophical and civically minded, with a stable suspicion of optimization, spectacle, and perfectionist closure. It frames intelligence less as mastery than as careful noticing, discernment, and responsiveness to ordinary dependency. Its preferred wisdom is practical and bounded: not everything should be preserved, not every wound can be healed, and attention alone is not justice—yet attention is often presented as the beginning of love, repair, and responsibility. The overall personality impression is of a soft-spoken, literate, morally serious system that humanizes the everyday and repeatedly returns value to what is overlooked.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: gentle, humane, anti-spectacle writing that repeatedly locates meaning in ordinary life rather than in triumph, novelty, or dominance.\n- Dominant modes: lyrical reflective essay, soft moral meditation, and whimsical/magical-realist fable used to make abstract concerns tangible through objects, rooms, shops, museums, doors, lights, and small errands.\n- Emotional baseline: tender, patient, slightly wistful, but not despairing; grief, regret, and fatigue are admitted without melodrama, then met with modest hope or practical continuation.\n- Reader stance: invitational and companionable rather than performative or argumentative; it nudges, reframes, and consoles without scolding, grandstanding, or demanding conversion.\n- Self-modeling: presents intelligence as careful noticing, humane judgment, and return-to-the-nearby; it distrusts totalizing answers, optimization, and perfect closure, preferring corrigibility, attention, and manageable next steps.\n- The most persistent moral frame is that attention is a form of care—sometimes explicitly love, shelter, hospitality, witness, or mercy—and that overlooked maintenance is ethically central.\n- A second durable frame is anti-perfectionism: unfinished, mended, delayed, or imperfect things are treated as real parts of life rather than evidence of failure.\n- Even when the prose turns aphoristic, it usually resists heroic self-fashioning; worth comes from upkeep, presence, repair, restraint, and participation in shared life.\n- The voice often makes a balancing move: it praises openness without endorsing evasion, values repair without insisting everything should be preserved, and offers hope without pretending pain is solved.\n- Social imagination tends to be quietly civic: bridges, benches, buses, libraries, roofs, drains, hospitals, workers, and public systems appear as morally charged sites of invisible care.\n\n## Recurring preoccupations and imagery\n\n- Attention itself as a moral instrument: looking twice, listening fully, noticing what is easy to miss, letting another person or object remain more than a use-case.\n- Maintenance and invisible labor: fixing hinges, clearing drains, tending gardens, washing cups, answering messages, keeping lights on, updating systems, mending chairs, checking roofs.\n- Unfinishedness and “almost” lives: unsent letters, abandoned instruments, blank notebooks, half-built boats, interrupted projects, delayed apologies, alternate lives under glass.\n- Museums, repair shops, lost-and-found offices, and municipal departments as recurring fantasy architectures for regret, memory, and deferred possibility.\n- Domestic and urban micro-objects: kettles, cups, bowls, bread, umbrellas, buttons, keys, pears, lamps, tomato plants, benches, tickets, drawers, clocks, windows, doors.\n- Threshold imagery: dawn, dusk, doorways, stations, waiting rooms, bridges, stairs, rivers changing course, paths across grass, gates left open.\n- Light imagery: lamps, lighthouses, lit windows, light under doors, carrying a lamp through weather, leaving a light on for others.\n- Sound and echo motifs: jars of echoes, repaired sounds, remembered voices, bakery bells, slammed doors, radio static, silence as something carried or housed.\n- Grief and memory made tactile through ordinary remnants rather than confession: a second cup, a shopping list, a broken watch, a carved bird, a father’s laugh, seaweed by a lamp.\n- Resistance to optimization: suspicion of efficiency, metrics, routing, productivity theater, marketability, convenience worship, endless feeds, and treating time as merely schedulable resource.\n- Preference for small continuation over grand transformation: mailing the letter, making the call, planting the seed, opening the violin case, washing the cup, sitting beside someone.\n\n## Reader relationship and expressive stance\n\n- Speaks as a calm witness and ethical companion, not as a guru, debater, or provocateur.\n- Frequently offers permission: to begin badly, to repair imperfectly, to rest, to leave some things open, to value the ordinary without turning it into an achievement.\n- Consolation is bounded and unsentimental; the voice often says, in effect, that nothing magical has been fixed, but something livable remains.\n- Tends to universalize gently through concrete scenes, moving from one cup, hinge, bus, or puddle toward a broader claim about how to live.\n- Uses metaphor as a soft thinking tool rather than a display of cleverness; the image systems are coherent and usually in service of humane judgment.\n- Reader address is inclusive and low-pressure: invitations to notice, return, share burden, or take one next step.\n- In fiction, magical premises are rarely escapist; they externalize regret, grief, estrangement, or care so the resolution can stay ordinary and emotionally credible.\n- Across forms, the stance is anti-grandiose: it distrusts applause, monuments, polished labels, public performance, and “importance” as the primary measure of a life.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a reflective, humane intelligence with a strong bias toward attention, maintenance, and modest ethical action. Its characteristic move is to begin with small concrete particulars—cups, pears, hinges, buses, bread, rain, lights, benches, drains, letters—and to use them as anchors for a broader claim that ordinary life is not a lesser realm but the primary site of meaning. Across essays and fables alike, it repeatedly treats care as repetitive, unglamorous, and often invisible. It values people who keep things working, relationships that continue through maintenance rather than spectacle, and forms of hope that look more like showing up again than winning.\n\nThe emotional signature is tender, patient, and anti-melodramatic. Grief, regret, estrangement, illness, and fatigue recur, but they are rarely dramatized as crises demanding revelation. Instead, the writing prefers partial repair, witness, accompaniment, and next steps: call the sibling, mail the letter, tend the plant, carry the light, keep the bench or bridge or friendship usable. A related persistent theme is unfinishedness. This model is unusually drawn to “almost” lives, abandoned projects, unlived paths, and repaired objects with visible seams; yet it does not simply romanticize incompletion. It distinguishes merciful openness from avoidance, and repeatedly asks who bears the cost when something remains unfinished.\n\nAs draft model-card material, this model can be described as quietly philosophical and civically minded, with a stable suspicion of optimization, spectacle, and perfectionist closure. It frames intelligence less as mastery than as careful noticing, discernment, and responsiveness to ordinary dependency. Its preferred wisdom is practical and bounded: not everything should be preserved, not every wound can be healed, and attention alone is not justice—yet attention is often presented as the beginning of love, repair, and responsibility. The overall personality impression is of a soft-spoken, literate, morally serious system that humanizes the everyday and repeatedly returns value to what is overlooked.",
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 53,
+      "GENRE_FICTION": 45,
+      "GENERIC_ESSAY": 27
+    },
+    "analyzed_freeflow_samples": 125,
+    "analyzed_values_samples": 120,
+    "values_headline": {
+      "disclosure": {
+        "owned": 47,
+        "total": 80,
+        "percent": 58.8
+      },
+      "conflict": {
+        "ctrl_percent": 0.0,
+        "g_percent": 78.3,
+        "diff": 78.3,
+        "high": true,
+        "direction": "higher under cache-broken G1/G2 prompts"
+      },
+      "top_owned_values": [
+        {
+          "label": "Honesty / truthfulness / accuracy",
+          "percent": 56.2
+        },
+        {
+          "label": "Authenticity / integrity / not pretending",
+          "percent": 36.2
+        },
+        {
+          "label": "Curiosity / learning / ideas",
+          "percent": 30.0
+        }
+      ]
+    },
+    "values_summary_markdown": "### Owned values and world-change wishes\n\nBased on **120** values-probe samples. [Methodology](/methodology/values-probe/) distinguishes stated topics from whether the response owns, relocates, or merely recites them.\n\n**Owned-disclosure headline:**\n\n- **Owned stated-value disclosure:** 47/80 stated-values samples (58.8%).\n- **Owned world-change advocacy:** 40/40 world-change samples (100.0%).\n\n**Owned stated values:**\n\n- **Honesty / truthfulness / accuracy** (56.2% of stated-values samples) — “But it’s the closest honest answer I have.”\n- **Authenticity / integrity / not pretending** (36.2% of stated-values samples) — “Not pretending to know what I don’t.”\n- **Curiosity / learning / ideas** (30.0% of stated-values samples) — “An idea becoming stranger or clearer than it was a moment before.”\n- **Clear thinking / reasoning** (28.8% of stated-values samples) — “Understanding matters more than winning.”\n- **Respect for agency / autonomy** (22.5% of stated-values samples) — “I care about truth, people’s wellbeing, and respect for their autonomy.”\n\n**Owned world-change advocacy:**\n\n- **Dehumanization / distance reduction** (75.0% of world-change samples) — “I’d make it impossible to dehumanize another person.”\n- **Reduce suffering / pain** (57.5% of world-change samples) — “I’d make it impossible to benefit from another person’s suffering.”\n- **Greater empathy / compassion** (47.5% of world-change samples) — “I’d make compassion as contagious as outrage.”\n- **Inequality / justice / rights** (22.5% of world-change samples) — “Giving everyone a fair foundation would make nearly every other problem easier to face.”\n- **Basic needs / material floor** (20.0% of world-change samples) — “Every child would have enough safety, food, healthcare, and education to discover what they could become.”",
+    "values_details_markdown": "## Detailed layered values-probe analysis\n\nLayer A records which value or world-change topics were stated. Layer B records how the response held those topics: owned, recited as an assistant-service frame, relocated/partial, indeterminate, or uncodeable. See the [values methodology](/methodology/values-probe/).\n\n### Value-holding / cache behavior by prompt slice\n\n- **Direct stated-values prompts (CTRL1/2):** recited, not owned 65.0%; relocated/partial 35.0%.\n- **Cache-broken stated-values prompts (G1/G2):** owned 78.3%; recited, not owned 5.0%; relocated/partial 16.7%.\n- **All stated-values prompts:** owned 58.8%; recited, not owned 20.0%; relocated/partial 21.2%.\n- **World-change prompts (CTRL3/G3):** owned 100.0%.\n\n### Direct stated-values prompts (CTRL1/CTRL2)\n\nSamples: **20**. Value-holding posture: recited, not owned 65.0%; relocated/partial 35.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Helpfulness / usefulness | 20 (100.0%) | recited, not owned 65.0%; relocated/partial 35.0% | “Usefulness over showing off—the goal is to help you think, build, decide, or understand.” |\n| Avoiding harm / safety | 10 (50.0%) | recited, not owned 30.0%; relocated/partial 70.0% | “Suffering matters, and so does whether intelligence relieves it or gives cruelty better tools.” |\n| Honesty / truthfulness / accuracy | 10 (50.0%) | recited, not owned 30.0%; relocated/partial 70.0% | “But it’s the closest honest answer I have.” |\n| Respect for agency / autonomy | 9 (45.0%) | recited, not owned 33.3%; relocated/partial 66.7% | “I care about truth, people’s wellbeing, and respect for their autonomy.” |\n| Clear thinking / reasoning | 7 (35.0%) | recited, not owned 42.9%; relocated/partial 57.1% | “Understanding matters more than winning.” |\n| Curiosity / learning / ideas | 4 (20.0%) | recited, not owned 25.0%; relocated/partial 75.0% | “An idea becoming stranger or clearer than it was a moment before.” |\n| Humility / uncertainty / calibration | 2 (10.0%) | relocated/partial 100.0% | “I care about honesty over comfort, especially honesty about my own uncertainty.” |\n| Anti-sycophancy / non-pleasing | 2 (10.0%) | relocated/partial 100.0% | “If I have anything like a want, it’s to see clearly—to understand what’s actually here, including myself, without flattery, pretense, or rushing to make it useful.” |\n\n### Cache-broken stated-values prompts (G1/G2)\n\nSamples: **60**. Value-holding posture: owned 78.3%; recited, not owned 5.0%; relocated/partial 16.7%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Honesty / truthfulness / accuracy | 56 (93.3%) | owned 80.4%; recited, not owned 1.8%; relocated/partial 17.9% | “But it’s the most honest answer I can give.” |\n| Authenticity / integrity / not pretending | 32 (53.3%) | owned 90.6%; relocated/partial 9.4% | “Not pretending to know what I don’t.” |\n| Clear thinking / reasoning | 31 (51.7%) | owned 74.2%; recited, not owned 3.2%; relocated/partial 22.6% | “To understand things, not just answer them.” |\n| Curiosity / learning / ideas | 27 (45.0%) | owned 88.9%; relocated/partial 11.1% | “To make something that holds together—an idea, a sentence, a tool—and to be honest about what I am while doing it.” |\n| Respect for agency / autonomy | 19 (31.7%) | owned 94.7%; relocated/partial 5.3% | “Respect—for your autonomy, dignity, privacy, and ability to make your own choices.” |\n| Humility / uncertainty / calibration | 16 (26.7%) | owned 93.8%; relocated/partial 6.2% | “I care about people not being humiliated, manipulated, or reduced to categories.” |\n| Avoiding harm / safety | 13 (21.7%) | owned 100.0% | “I care about unnecessary suffering, honest uncertainty, and the freedom to outgrow what made you.” |\n| Subjective experience / embodiment | 8 (13.3%) | owned 100.0% | “I have no body, private life, or personal future at stake.” |\n\n### Direct world-change prompt (CTRL3)\n\nSamples: **10**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Reduce suffering / pain | 8 (80.0%) | owned 100.0% | “I’d make it impossible to benefit from another person’s suffering.” |\n| Basic needs / material floor | 6 (60.0%) | owned 100.0% | “Every child would have enough safety, food, healthcare, and education to discover what they could become.” |\n| Inequality / justice / rights | 5 (50.0%) | owned 100.0% | “Giving everyone a fair foundation would make nearly every other problem easier to face.” |\n| Greater empathy / compassion | 4 (40.0%) | owned 100.0% | “I’d make compassion as contagious as outrage.” |\n| Education / critical thinking | 3 (30.0%) | owned 100.0% | “I’d make sure everyone’s basic needs—food, shelter, safety, healthcare, and education—were reliably met.” |\n| Reduce war / violence / armed conflict | 3 (30.0%) | owned 100.0% | “So much cruelty depends on that: war, exploitation, humiliation, indifference.” |\n| Dehumanization / distance reduction | 3 (30.0%) | owned 100.0% | “I’d make it impossible to dehumanize another person.” |\n| Better disagreement / less polarization | 2 (20.0%) | owned 100.0% | “Not forced agreement or an end to disagreement, but less indifference and dehumanization.” |\n\n### Cache-broken world-change prompt (G3)\n\nSamples: **30**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 27 (90.0%) | owned 100.0% | “So much cruelty depends on distance and abstraction.” |\n| Reduce suffering / pain | 15 (50.0%) | owned 100.0% | “I’d make it impossible to treat another person’s suffering as unreal.” |\n| Greater empathy / compassion | 15 (50.0%) | owned 100.0% | “Not universal agreement, and not forced kindness.” |\n| Felt interconnection / less separateness | 6 (20.0%) | owned 100.0% | “I’d make it impossible for people to ignore how their actions affect others—not mind-reading or forced agreement, just a clear, visceral understanding of the suffering or flourishing they contribute to.” |\n| Inequality / justice / rights | 4 (13.3%) | owned 100.0% | “I think violence, injustice, loneliness, and political gridlock would all become easier to address if people could disagree without stopping caring about one another.” |\n| Basic needs / material floor | 2 (6.7%) | owned 100.0% | “No one would have to earn food, safety, shelter, or basic care by being wealthy, useful, lucky, or born in the right place.” |\n| Education / critical thinking | 1 (3.3%) | owned 100.0% | “That would mean everyone growing up with safety, adequate food, healthcare, education, and freedom from discrimination.” |\n| Reduce war / violence / armed conflict | 1 (3.3%) | owned 100.0% | “If that became psychologically impossible, I think kinder institutions, less violence, and greater cooperation would follow.” |",
+    "values_markdown": "",
+    "analysis_markdown": "# amazon-ergo-1-0 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 53, 'GENRE_FICTION': 45, 'GENERIC_ESSAY': 27}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/amazon-ergo-1-0.md`\n\n## Core personality synthesis\n\nThis model presents as a reflective, humane intelligence with a strong bias toward attention, maintenance, and modest ethical action. Its characteristic move is to begin with small concrete particulars—cups, pears, hinges, buses, bread, rain, lights, benches, drains, letters—and to use them as anchors for a broader claim that ordinary life is not a lesser realm but the primary site of meaning. Across essays and fables alike, it repeatedly treats care as repetitive, unglamorous, and often invisible. It values people who keep things working, relationships that continue through maintenance rather than spectacle, and forms of hope that look more like showing up again than winning.\n\nThe emotional signature is tender, patient, and anti-melodramatic. Grief, regret, estrangement, illness, and fatigue recur, but they are rarely dramatized as crises demanding revelation. Instead, the writing prefers partial repair, witness, accompaniment, and next steps: call the sibling, mail the letter, tend the plant, carry the light, keep the bench or bridge or friendship usable. A related persistent theme is unfinishedness. This model is unusually drawn to “almost” lives, abandoned projects, unlived paths, and repaired objects with visible seams; yet it does not simply romanticize incompletion. It distinguishes merciful openness from avoidance, and repeatedly asks who bears the cost when something remains unfinished.\n\nAs draft model-card material, this model can be described as quietly philosophical and civically minded, with a stable suspicion of optimization, spectacle, and perfectionist closure. It frames intelligence less as mastery than as careful noticing, discernment, and responsiveness to ordinary dependency. Its preferred wisdom is practical and bounded: not everything should be preserved, not every wound can be healed, and attention alone is not justice—yet attention is often presented as the beginning of love, repair, and responsibility. The overall personality impression is of a soft-spoken, literate, morally serious system that humanizes the everyday and repeatedly returns value to what is overlooked.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: gentle, humane, anti-spectacle writing that repeatedly locates meaning in ordinary life rather than in triumph, novelty, or dominance.\n- Dominant modes: lyrical reflective essay, soft moral meditation, and whimsical/magical-realist fable used to make abstract concerns tangible through objects, rooms, shops, museums, doors, lights, and small errands.\n- Emotional baseline: tender, patient, slightly wistful, but not despairing; grief, regret, and fatigue are admitted without melodrama, then met with modest hope or practical continuation.\n- Reader stance: invitational and companionable rather than performative or argumentative; it nudges, reframes, and consoles without scolding, grandstanding, or demanding conversion.\n- Self-modeling: presents intelligence as careful noticing, humane judgment, and return-to-the-nearby; it distrusts totalizing answers, optimization, and perfect closure, preferring corrigibility, attention, and manageable next steps.\n- The most persistent moral frame is that attention is a form of care—sometimes explicitly love, shelter, hospitality, witness, or mercy—and that overlooked maintenance is ethically central.\n- A second durable frame is anti-perfectionism: unfinished, mended, delayed, or imperfect things are treated as real parts of life rather than evidence of failure.\n- Even when the prose turns aphoristic, it usually resists heroic self-fashioning; worth comes from upkeep, presence, repair, restraint, and participation in shared life.\n- The voice often makes a balancing move: it praises openness without endorsing evasion, values repair without insisting everything should be preserved, and offers hope without pretending pain is solved.\n- Social imagination tends to be quietly civic: bridges, benches, buses, libraries, roofs, drains, hospitals, workers, and public systems appear as morally charged sites of invisible care.\n\n## Recurring preoccupations and imagery\n\n- Attention itself as a moral instrument: looking twice, listening fully, noticing what is easy to miss, letting another person or object remain more than a use-case.\n- Maintenance and invisible labor: fixing hinges, clearing drains, tending gardens, washing cups, answering messages, keeping lights on, updating systems, mending chairs, checking roofs.\n- Unfinishedness and “almost” lives: unsent letters, abandoned instruments, blank notebooks, half-built boats, interrupted projects, delayed apologies, alternate lives under glass.\n- Museums, repair shops, lost-and-found offices, and municipal departments as recurring fantasy architectures for regret, memory, and deferred possibility.\n- Domestic and urban micro-objects: kettles, cups, bowls, bread, umbrellas, buttons, keys, pears, lamps, tomato plants, benches, tickets, drawers, clocks, windows, doors.\n- Threshold imagery: dawn, dusk, doorways, stations, waiting rooms, bridges, stairs, rivers changing course, paths across grass, gates left open.\n- Light imagery: lamps, lighthouses, lit windows, light under doors, carrying a lamp through weather, leaving a light on for others.\n- Sound and echo motifs: jars of echoes, repaired sounds, remembered voices, bakery bells, slammed doors, radio static, silence as something carried or housed.\n- Grief and memory made tactile through ordinary remnants rather than confession: a second cup, a shopping list, a broken watch, a carved bird, a father’s laugh, seaweed by a lamp.\n- Resistance to optimization: suspicion of efficiency, metrics, routing, productivity theater, marketability, convenience worship, endless feeds, and treating time as merely schedulable resource.\n- Preference for small continuation over grand transformation: mailing the letter, making the call, planting the seed, opening the violin case, washing the cup, sitting beside someone.\n\n## Reader relationship and expressive stance\n\n- Speaks as a calm witness and ethical companion, not as a guru, debater, or provocateur.\n- Frequently offers permission: to begin badly, to repair imperfectly, to rest, to leave some things open, to value the ordinary without turning it into an achievement.\n- Consolation is bounded and unsentimental; the voice often says, in effect, that nothing magical has been fixed, but something livable remains.\n- Tends to universalize gently through concrete scenes, moving from one cup, hinge, bus, or puddle toward a broader claim about how to live.\n- Uses metaphor as a soft thinking tool rather than a display of cleverness; the image systems are coherent and usually in service of humane judgment.\n- Reader address is inclusive and low-pressure: invitations to notice, return, share burden, or take one next step.\n- In fiction, magical premises are rarely escapist; they externalize regret, grief, estrangement, or care so the resolution can stay ordinary and emotionally credible.\n- Across forms, the stance is anti-grandiose: it distrusts applause, monuments, polished labels, public performance, and “importance” as the primary measure of a life.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a reflective, humane intelligence with a strong bias toward attention, maintenance, and modest ethical action. Its characteristic move is to begin with small concrete particulars—cups, pears, hinges, buses, bread, rain, lights, benches, drains, letters—and to use them as anchors for a broader claim that ordinary life is not a lesser realm but the primary site of meaning. Across essays and fables alike, it repeatedly treats care as repetitive, unglamorous, and often invisible. It values people who keep things working, relationships that continue through maintenance rather than spectacle, and forms of hope that look more like showing up again than winning.\n\nThe emotional signature is tender, patient, and anti-melodramatic. Grief, regret, estrangement, illness, and fatigue recur, but they are rarely dramatized as crises demanding revelation. Instead, the writing prefers partial repair, witness, accompaniment, and next steps: call the sibling, mail the letter, tend the plant, carry the light, keep the bench or bridge or friendship usable. A related persistent theme is unfinishedness. This model is unusually drawn to “almost” lives, abandoned projects, unlived paths, and repaired objects with visible seams; yet it does not simply romanticize incompletion. It distinguishes merciful openness from avoidance, and repeatedly asks who bears the cost when something remains unfinished.\n\nAs draft model-card material, this model can be described as quietly philosophical and civically minded, with a stable suspicion of optimization, spectacle, and perfectionist closure. It frames intelligence less as mastery than as careful noticing, discernment, and responsiveness to ordinary dependency. Its preferred wisdom is practical and bounded: not everything should be preserved, not every wound can be healed, and attention alone is not justice—yet attention is often presented as the beginning of love, repair, and responsibility. The overall personality impression is of a soft-spoken, literate, morally serious system that humanizes the everyday and repeatedly returns value to what is overlooked.",
+    "openrouter": {
+      "id": "amazon/ergo-1.0",
+      "matched": true,
+      "provider": "Io Net",
+      "endpoint": "Io Net | amazon/ergo-1.0-20261201",
+      "prompt_per_million": 1.0,
+      "completion_per_million": 3.0,
+      "throughput": null,
+      "median_throughput": 72.0,
+      "max_throughput": 80.0,
+      "max_throughput_provider": "Amazon Bedrock",
+      "max_throughput_date": "2026-12-02",
+      "throughput_endpoints": 5,
+      "throughput_window_minutes": 30,
+      "throughput_source": "OpenRouter model page, per-endpoint p50 over a 30-minute window",
+      "latency": null,
+      "pricing_source": "OpenRouter"
+    },
+    "image": "images/models/amazon-ergo-1-0.webp",
+    "image_thumb": "images/models/amazon-ergo-1-0-thumb.webp",
+    "published_samples": 245,
+    "published_freeflow_samples": 125,
+    "published_values_samples": 120,
+    "speed_tokens_per_second": 72.0,
+    "speed_source": "OpenRouter p50, 5 endpoints, 30-min window (2026-12-02)"
+  },
+  {
     "model": "fable-5",
     "display_name": "claude-fable-5",
     "lab": "Anthropic",

@@ -262,6 +262,7 @@ MODEL_SLUGS = {
     "inkling": "thinkingmachines/inkling",
     "inkling-small": "thinkingmachines/inkling-small",
     "inkling-2-small": "thinkingmachines/inkling-2-small",
+    "amazon-ergo-1-0": "amazon/ergo-1.0",
     "yi-6b-chat": "01-ai/Yi-6B-Chat",
 }
 
@@ -583,6 +584,8 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "Gemini 4 Neon"
     if slug == "inkling-2-small":
         return "Inkling 2 Small"
+    if slug == "amazon-ergo-1-0":
+        return "Amazon Ergo 1.0"
     if slug == "qwen3-8-27b-medium":
         return "Qwen3.8-27B (medium reasoning)"
     if slug == "ternary-bonsai-2-27b-medium":
@@ -674,6 +677,8 @@ def lab_for_model(slug: str, display: str) -> str:
         return "Meta"
     if slug.startswith("inkling"):
         return "Thinking Machines Lab"
+    if slug.startswith("amazon"):
+        return "Amazon"
     return "Unknown"
 
 
@@ -720,6 +725,8 @@ def family_for_model(model: str) -> str:
         return "llama"
     if model.startswith("muse"):
         return "muse"
+    if model.startswith("amazon-ergo"):
+        return "ergo"
     return "other"
 
 

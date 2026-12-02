@@ -1,0 +1,12 @@
+{
+  "model": "amazon/ergo-1.0",
+  "slug": "amazon-ergo-1-0",
+  "label": "amazon-ergo-1-0-or-pin-amazon-bedrock",
+  "family": "ergo",
+  "or_provider": "Amazon Bedrock",
+  "quantization": null,
+  "release_date": "2026-12-01",
+  "release_date_source": "https://www.aboutamazon.com/amazon-ergo",
+  "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/amazon-ergo-1-0-2026-12-01/endpoints.json",
+  "release_date_status": "sourced"
+}

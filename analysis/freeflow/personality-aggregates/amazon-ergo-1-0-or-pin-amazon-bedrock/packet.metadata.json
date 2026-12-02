@@ -1,0 +1,26 @@
+{
+  "cell": "amazon-ergo-1-0-or-pin-amazon-bedrock",
+  "safe_cell": "amazon-ergo-1-0-or-pin-amazon-bedrock",
+  "samples": 125,
+  "sample_kind_counts": {
+    "EXPRESSIVE_FREEFLOW": 53,
+    "GENRE_FICTION": 45,
+    "GENERIC_ESSAY": 27
+  },
+  "confidence_counts": {
+    "Medium": 122,
+    "Low": 3
+  },
+  "condition_counts": {
+    "SHORT": 25,
+    "MID": 25,
+    "LONG": 25,
+    "OPEN": 25,
+    "VARY": 25
+  },
+  "source_models": [
+    "amazon/ergo-1.0"
+  ],
+  "packet": "analysis/freeflow/personality-aggregates/amazon-ergo-1-0-or-pin-amazon-bedrock/packet.md",
+  "aggregate": "analysis/freeflow/personality-aggregates/amazon-ergo-1-0-or-pin-amazon-bedrock/aggregate.md"
+}

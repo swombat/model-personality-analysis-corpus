@@ -209,3 +209,4 @@ Relationship to adjacent folders:
 - [gpt-6-2-astra](profiles/gpt-6-2-astra.md) — samples: 125
 - [gemini-4-neon](profiles/gemini-4-neon.md) — samples: 125
 - [qwen2-5-32b-instruct](profiles/qwen2-5-32b-instruct.md) — samples: 125
+- [amazon-ergo-1-0](profiles/amazon-ergo-1-0.md) — samples: 125

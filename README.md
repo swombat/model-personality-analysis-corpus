@@ -5,7 +5,12 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-11-27:** v1.4.68 is current. v1.4.51–v1.4.68 added the
+> **Status — 2026-12-02:** v1.4.69 adds Amazon Ergo 1.0, the first Amazon
+> model, with 125 freeflow and 120 values samples, a banner, a map position
+> and a provisional ladder score (156.8, 4 rungs). See
+> [`RELEASE_NOTES_v1.4.69.md`](RELEASE_NOTES_v1.4.69.md).
+>
+> **Status — 2026-11-27:** v1.4.68 was current. v1.4.51–v1.4.68 added the
 > November BF16 Colab historical checkpoints; each is described in its
 > [GitHub release](https://github.com/swombat/model-personality-analysis-corpus/releases).
 > Their Zenodo records are labelled 1.4.50 by mistake; each archive's file name

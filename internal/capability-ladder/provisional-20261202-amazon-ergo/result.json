@@ -1,0 +1,23 @@
+{
+  "amazon-ergo-1-0": {
+    "aa_slug": "amazon-ergo",
+    "effort": null,
+    "intelligence_index": 38.0205690673569,
+    "ladder": 156.8,
+    "n": 4,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "automationbench": 0.6904749317975004,
+      "gdp_pdf": 0.162,
+      "mlcr": 0.305555555555556,
+      "omniscience_accuracy": 0.34
+    },
+    "same_release_rows": [
+      [
+        null,
+        "amazon-ergo"
+      ]
+    ],
+    "theta": 162.5
+  }
+}

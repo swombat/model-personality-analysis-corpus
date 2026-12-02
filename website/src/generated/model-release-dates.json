@@ -220,5 +220,6 @@
   "qwen2-1-5b-instruct": "2024-06-07",
   "qwen2-5-1-5b-instruct": "2024-09-19",
   "qwen2-5-3b-instruct": "2024-09-19",
-  "mistral-7b-instruct-v0-1": "2023-09-27"
+  "mistral-7b-instruct-v0-1": "2023-09-27",
+  "amazon-ergo-1-0": "2026-12-01"
 }

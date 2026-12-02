@@ -1,5 +1,13 @@
 [
   {
+    "model": "amazon-ergo-1-0",
+    "safe": "amazon-ergo-1-0",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/amazon-ergo-1-0.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "chatglm2-6b",
     "safe": "chatglm2-6b",
     "variants": 1,

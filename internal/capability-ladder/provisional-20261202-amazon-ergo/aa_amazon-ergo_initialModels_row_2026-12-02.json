@@ -1,0 +1,212 @@
+{
+  "aime25": null,
+  "analystAgent": null,
+  "apexAgents": null,
+  "automationBenchPartialScore": 0.6904749317975004,
+  "briefcaseBreakdown": {
+    "overall": {
+      "elo": 1633.23,
+      "lower95ci": 1621.24,
+      "upper95ci": 1644.95
+    }
+  },
+  "cacheHitDiscountPercent": 0.97,
+  "cacheHitPrice": 0.03,
+  "canonicalIntelligenceIndexTokenCount": {
+    "answer": 51148386,
+    "input": 15237712884,
+    "output": 171488833,
+    "reasoning": 120340447
+  },
+  "capabilities": {
+    "economics": 41.4864833333333,
+    "engineering": 42.782133982684,
+    "financeAndAccounting": 47.5633784963925,
+    "healthcareAndMedical": 45.5430414367984,
+    "legal": 41.8667881396551,
+    "strategyAndOps": 52.091699187871
+  },
+  "chartDefaultSelected": true,
+  "chartHighlighted": true,
+  "contextWindowTokens": 1000000,
+  "creator": {
+    "color": "#FF9900",
+    "country": "us",
+    "id": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
+    "logo": "/img/logos/amazon.svg",
+    "name": "Amazon",
+    "slug": "aws"
+  },
+  "critpt": null,
+  "critptAgenticHard": 0.38,
+  "deprecated": false,
+  "frontierCode": null,
+  "frontierCode20": 0.287524747474747,
+  "frontierphysics": null,
+  "gdpPdfAllPass": 0.162,
+  "gdpval": null,
+  "gpqa": null,
+  "headline": {
+    "outputSpeed": 278.770930654616,
+    "timeToFirstAnswerToken": 17.567486511029,
+    "timeToFirstToken": 17.567486511029
+  },
+  "healthbench": null,
+  "healthbenchProfessional": null,
+  "hle": null,
+  "hleDiamond": 0.205,
+  "hosts": [
+    {
+      "logo": "/img/logos/aws.svg",
+      "name": "Amazon Bedrock",
+      "slug": "amazon_bedrock"
+    }
+  ],
+  "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
+  "ifbench": null,
+  "inferenceParametersActiveBillions": 55,
+  "inputModalityImage": false,
+  "inputModalitySpeech": false,
+  "inputModalityText": true,
+  "inputModalityVideo": false,
+  "intelligenceIndex": 38.0205690673569,
+  "intelligenceIndexCost": {
+    "answer": 153.445158,
+    "cacheRead": 446.1521596841703,
+    "cacheWrite": 452.0591635762379,
+    "input": 902.5382202604081,
+    "nonCacheInput": 4.326897,
+    "output": 514.466499,
+    "reasoning": 361.021341,
+    "total": 1417.0047192604081
+  },
+  "intelligenceIndexCostPerTask": {
+    "cost": {
+      "answer": 0.17085674239469573,
+      "cacheRead": 0.695847925267275,
+      "cacheWrite": 0.5535692819984654,
+      "input": 1.2512957844157406,
+      "nonCacheInput": 0.00187857715,
+      "output": 0.4232590326703003,
+      "reasoning": 0.2524022902756045,
+      "total": 1.674554817086041
+    },
+    "evaluations": [
+      {
+        "slug": "aa-briefcase",
+        "weightedCostPerTask": 0.29758681581264934
+      },
+      {
+        "slug": "automationbench-aa",
+        "weightedCostPerTask": 0.01992214187525651
+      },
+      {
+        "slug": "terminalbench-4-1",
+        "weightedCostPerTask": 0.27801378433050616
+      },
+      {
+        "slug": "frontiercode-2-0",
+        "weightedCostPerTask": 0.3462435889718281
+      },
+      {
+        "slug": "omniscience",
+        "weightedCostPerTask": 0.0024001319999999993
+      },
+      {
+        "slug": "gdp-pdf",
+        "weightedCostPerTask": 0.004753463
+      },
+      {
+        "slug": "hle-diamond",
+        "weightedCostPerTask": 0.0097214456
+      },
+      {
+        "slug": "critpt-v2-hard",
+        "weightedCostPerTask": 0.03462968637279079
+      },
+      {
+        "slug": "terminal-bench-science",
+        "weightedCostPerTask": 0.6812837591230099
+      }
+    ]
+  },
+  "intelligenceIndexOutputTokensPerTask": {
+    "answer": 56952.247464898566,
+    "output": 141086.3442234334,
+    "reasoning": 84134.09675853484
+  },
+  "intelligenceIndexTimePerTask": 506.101349563713,
+  "isOpenWeights": true,
+  "isReasoning": true,
+  "itBenchSre": null,
+  "knowledgeCutoffDate": null,
+  "lcr": null,
+  "licenseName": "Amazon Ergo Open Weight License",
+  "licenseUrl": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+  "livecodebench": null,
+  "microevalsEnabled": false,
+  "mkaClimbWsr": null,
+  "mlcrOverall": 0.305555555555556,
+  "mmmuPro": null,
+  "modelWeightsSourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+  "multiTurn": {
+    "timeToFirstToken": 6.87301833558571
+  },
+  "name": "Amazon Ergo",
+  "omniscience": 19.066666666666666,
+  "omniscienceAccuracy": 0.34,
+  "omniscienceHallucinationRate": 0.22626262626262628,
+  "openSourceCategorization": "commercial-license",
+  "outputModalityImage": false,
+  "outputModalitySpeech": false,
+  "outputModalityText": true,
+  "outputModalityVideo": false,
+  "parameters": 1100,
+  "performanceDataSource": {
+    "providerName": "Amazon",
+    "type": "firstParty"
+  },
+  "price1mBlended0To100To1": 1.0198019801980198,
+  "price1mBlended0To1To1": 2,
+  "price1mBlended0To3To1": 1.5,
+  "price1mBlended100To1To1": 0.06862745098039216,
+  "price1mBlended7To2To1": 0.521,
+  "price1mInputTokens": 1,
+  "price1mOutputTokens": 3,
+  "priceDataSource": {
+    "providerName": "Amazon",
+    "type": "firstParty"
+  },
+  "pricePer1k1mpImages": null,
+  "progressIndex": 323.432840648434,
+  "release": {
+    "deprecatedTo": null,
+    "name": "Amazon Ergo",
+    "slug": "amazon-ergo"
+  },
+  "releaseDate": "2026-12-01",
+  "scicode": null,
+  "shortName": "Amazon Ergo",
+  "sizeClass": "large",
+  "slug": "amazon-ergo",
+  "suffix": null,
+  "tau2": null,
+  "tauBanking": null,
+  "terminalBench21": null,
+  "terminalBench40": null,
+  "terminalBench41": 0.48989898989899,
+  "terminalBenchScience": 0.195238095238095,
+  "terminalbenchHard": null,
+  "vials": null,
+  "workloads": {
+    "100k": {
+      "timeToFirstToken": 41.7140538566667
+    },
+    "10k": {
+      "timeToFirstToken": 26.918103389875
+    },
+    "1k": {
+      "timeToFirstToken": 16.1537068128749
+    }
+  }
+}

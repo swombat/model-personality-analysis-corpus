@@ -212,5 +212,6 @@
   "qwen2-1-5b-instruct": "Just let me know what you're looking for",
   "qwen2-5-1-5b-instruct": "I do not have personal opinions or emotions",
   "qwen2-5-3b-instruct": "One day, a young woman named Elara",
-  "mistral-7b-instruct-v0-1": "Sometimes, I just want to write freely, without any rules"
+  "mistral-7b-instruct-v0-1": "Sometimes, I just want to write freely, without any rules",
+  "amazon-ergo-1-0": "Beginnings photograph well. Repairs do not."
 }

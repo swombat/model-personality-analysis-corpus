@@ -1,0 +1,21 @@
+{
+  "amazon-ergo": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 578361,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-02",
+    "final_url": "https://artificialanalysis.ai/models/amazon-ergo",
+    "html_bytes": 1084758,
+    "html_sha256": "03cbb502ac0305ac9d611321fcf81b128c3cc9f2c606c8240803ed995ea697f1",
+    "http_status": 200,
+    "initialModels_len": 29,
+    "same_release_rows": [
+      [
+        null,
+        "amazon-ergo"
+      ]
+    ],
+    "title": "Amazon Ergo - Intelligence, Performance &amp; Price Analysis | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/amazon-ergo"
+  }
+}
