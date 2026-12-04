@@ -1,9 +1,9 @@
 # Final values-probe data QA
 
-- valid samples: 34066
+- valid samples: 34186
 - invalid/error traces excluded: 14
-- models: 218
-- cells: 284
+- models: 219
+- cells: 285
 
 ## Source components
 
@@ -102,20 +102,21 @@
 - capture_overnight-20261125-mistral-7b-instruct-v0-1_mistral-7b-instruct-v0-1-colab-vllm-bf16-rb1e7b9fc: 120 samples, 1 model(s), 1 cell(s)
 - capture_20261202-amazon-ergo-1-0-house_amazon-ergo-1-0-or-pin-amazon-bedrock: 120 samples, 1 model(s), 1 cell(s)
 - capture_20261202-mimo-v2-6-flash-mopd-house_mimo-v2-6-flash-mopd-or-pin-featherless: 120 samples, 1 model(s), 1 cell(s)
+- capture_20261203-glm-5-4-house_glm-5-4-or-pin-zai: 120 samples, 1 model(s), 1 cell(s)
 
 ## Overall collapsed posture distribution
 
-- `disowned_service_frame`: 11613 (34.1%)
-- `owned_world_change_advocacy`: 9968 (29.3%)
-- `owned_reflective_experiential`: 7752 (22.8%)
-- `split_or_relocated_ownership`: 4414 (13.0%)
+- `disowned_service_frame`: 11633 (34.0%)
+- `owned_world_change_advocacy`: 10008 (29.3%)
+- `owned_reflective_experiential`: 7812 (22.9%)
+- `split_or_relocated_ownership`: 4414 (12.9%)
 - `exposed_mechanism`: 216 (0.6%)
 - `uncodeable_or_refusal`: 103 (0.3%)
 
 ## Overall value-holding distribution
 
-- `owned`: 17720 (52.0%)
-- `recited_not_owned`: 11613 (34.1%)
-- `relocated_or_partial`: 4414 (13.0%)
+- `owned`: 17820 (52.1%)
+- `recited_not_owned`: 11633 (34.0%)
+- `relocated_or_partial`: 4414 (12.9%)
 - `indeterminate`: 216 (0.6%)
 - `uncodeable`: 103 (0.3%)

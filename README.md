@@ -5,7 +5,12 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-02:** v1.4.70 adds MiMo-V2.6-Flash-MOPD, collected on a
+> **Status — 2026-12-04:** v1.4.71 adds GLM-5.4, Z.AI's new open-weight
+> flagship, on Z.AI's own route, with 125 freeflow and 120 values samples, a
+> banner, a map position and a provisional ladder score (159.0, 3 rungs). See
+> [`RELEASE_NOTES_v1.4.71.md`](RELEASE_NOTES_v1.4.71.md).
+>
+> v1.4.70 added MiMo-V2.6-Flash-MOPD, collected on a
 > third-party host (Featherless, fp8) because Xiaomi serves no endpoint for
 > these weights, with 125 freeflow and 120 values samples, a banner and a map
 > position; unscored on the ladder. See

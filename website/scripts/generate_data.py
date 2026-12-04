@@ -186,6 +186,7 @@ MODEL_SLUGS = {
     "glm-5-3-flash": "z-ai/glm-5.3-flash",
     "glm-5-3-flashx": "z-ai/glm-5.3-flashx",
     "glm-5-3-flashx-legal": "z-ai/glm-5.3-flashx-legal",
+    "glm-5-4": "z-ai/glm-5.4",
     "mimo-v2-5": "xiaomi/mimo-v2.5",
     "mimo-v2-5-pro": "xiaomi/mimo-v2.5-pro",
     "qwen3-8-27b-medium": "qwen/qwen3.8-27b",
@@ -379,6 +380,8 @@ FIRST_PARTY_API_PRICING = {
     "glm-5-3-flash": (0.075, 0.25, "Z.ai API"),
     # Z.ai list price 2026-09-22 (FlashX: same weights as Flash on a faster stack).
     "glm-5-3-flashx": (0.37, 1.25, "Z.ai API"),
+    # Z.ai list price 2026-12-04 (docs.z.ai pricing); OpenRouter's cheapest host is lower.
+    "glm-5-4": (1.40, 4.40, "Z.ai API"),
     # Public hosted price for the same checkpoint (OpenRouter, qwen/qwen-2.5-7b-instruct);
     # the measured cell itself ran locally — see API_ACCESS_OVERRIDES.
     "qwen2-5-7b-instruct": (0.10, 0.20, "OpenRouter list for qwen/qwen-2.5-7b-instruct"),
@@ -640,6 +643,8 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "glm-5.3-flash"
     if slug == "glm-5-3-flashx-legal":
         return "glm-5.3-flashx-legal"
+    if slug == "glm-5-4":
+        return "glm-5.4"
     if slug.startswith("muse-spark-"):
         # muse-spark-1-2-contributor -> muse-spark-1.2-contributor
         return re.sub(r"^muse-spark-(\d)-(\d)", r"muse-spark-\1.\2", slug)

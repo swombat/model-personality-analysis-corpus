@@ -424,6 +424,14 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "glm-5-4",
+    "safe": "glm-5-4",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/glm-5-4.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "glm-5.1",
     "safe": "glm-5.1",
     "variants": 16,

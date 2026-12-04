@@ -222,5 +222,6 @@
   "qwen2-5-3b-instruct": "2024-09-19",
   "mistral-7b-instruct-v0-1": "2023-09-27",
   "amazon-ergo-1-0": "2026-12-01",
-  "mimo-v2-6-flash-mopd": "2026-09-27"
+  "mimo-v2-6-flash-mopd": "2026-09-27",
+  "glm-5-4": "2026-12-02"
 }

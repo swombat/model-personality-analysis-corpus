@@ -1661,6 +1661,21 @@ PROMPTS: dict[str, str] = {
         "clocks, no screens, no labels or logos, no lettering, no text or "
         "numbers anywhere, no painter's signature in any corner."
     ),
+    "glm-5-4": (
+        "Late dusk at the back door of an ordinary house, the door just "
+        "opened, warm lamplight spilling onto a wet flagstone step. Seen from "
+        "slightly behind and to one side, one grown adult in a cardigan, "
+        "trousers and house slippers has stepped half outside, not large in "
+        "the frame, the whole figure visible from head to feet with space "
+        "above, head tipped back, looking up. High overhead, across a deep "
+        "blue evening sky with the last band of apricot at the horizon, a long "
+        "loose skein of migrating shorebirds crosses from one edge of the "
+        "picture to the other, far too many to count, already passing. A first "
+        "evening star. Rain clouds gathering low at one side, the air about to "
+        "smell of rain. Quiet, astonished, unhurried. Deep dusk blue, apricot "
+        "and warm lamp gold. No text or numbers anywhere, no lettering, no "
+        "painter's signature in any corner."
+    ),
     "amazon-ergo-1-0": (
         "A small community hall the morning after an opening, early light "
         "through tall windows. The celebration is over: folding chairs stacked "

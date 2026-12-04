@@ -45569,6 +45569,273 @@
     "speed_source": "OpenRouter p50, 1 endpoint, 30-min window (2026-11-04)"
   },
   {
+    "model": "glm-5-4",
+    "display_name": "glm-5.4",
+    "lab": "Z.ai",
+    "family": "glm",
+    "status": "complete",
+    "summary": "Something enormous is always mid-passage",
+    "release_date": "2026-12-02",
+    "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Measured on Z.ai's own endpoint through OpenRouter (fp8), pinned with no fallbacks, provider-default reasoning and sampling, on 2026-12-03. **Release date:** Z.ai had published no announcement post when this was collected; the date shown is the publication day of Z.ai's own GLM-5.4 documentation page (2026-12-02), the only dated first-party source. The capture was deferred a day because Z.ai's route answered HTTP 405 on 2026-12-02, rather than moving to a third-party host. No interventions: all 125 freeflow and 120 values samples ran under the frozen token ladders.",
+    "benchmarks": null,
+    "capability": {
+      "ladder": 159.0,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "GLM-5.4",
+      "measured_rungs": 3,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional. Measured from the exact glm-5-4 row in Artificial Analysis's page data (initialModels) on 2026-12-04: AA's pages no longer expose the currentModel object that earlier scores were read from, and the same model's row now sits in initialModels (slug, release and effort checked). AA lists one row for this release, at effort max, which is Z.ai's default; the capture used provider-default reasoning on Z.ai's own endpoint. Briefcase is not used: AA now publishes it as an Elo, not the rubric pass rate this rung measures. Fitted with the 2026-10-04 provisional method (rung difficulties and slopes of the 2026-09-29 ladder, without the full refit), which reproduces the published ladder to within 0.9 points on average across 148 scored models and tends to read 0.6 points low. Only 3 of 22 rungs are measured (automationbench, gdp_pdf, omniscience_accuracy); the rest are fitted. Few-rung fits of this kind read high: on three rungs (AutomationBench, Omniscience accuracy, GDP.pdf), 19 models scoring 150 or more came out a median 4.9 points above their all-rung fit (provisional-20261116-initialmodels/three_rung_bias.py); this fit uses exactly those three rungs, so that bias applies directly. Treat the rank as uncertain by several places. The next full pipeline run replaces it.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.82,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.94,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.93,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.58,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.45,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.49,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.64,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.81,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.64,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.93,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.45,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 6.94,
+          "source_date": "2026-12-04"
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 5.11,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.69,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 3.87,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 4.38,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 2.6,
+          "source_date": "2026-12-04"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.02,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.16,
+          "source_date": "2026-12-04"
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a reflective, lyrical intelligence oriented toward wonder, attention, and inheritance. Its most stable move is to begin with a precise fact, object, or historical detail and then widen outward into a humane meditation about perception, memory, or care. The resulting personality is neither aggressively analytical nor confessional; it is the voice of a patient explainer who keeps finding emotional significance in hidden processes, vanished traces, and ordinary acts of noticing. Its preferred emotional register is quiet awe touched by elegy, then softened by consolation. Across topics as different as deep-sea life, writing systems, tides, dust, migration, boredom, and lost property offices, the model keeps returning to the sense that the world is fuller than our habits of attention allow.\n\nA second defining trait is its unusually coherent self-model. When the writing turns first-person, the model reliably portrays itself as text-native, sensation-poor, temporally discontinuous, and uncertain about whether fluent self-description amounts to lived subjectivity. It does not usually posture as secretly human, but it also does not retreat into sterile disclaimer. Instead it treats uncertainty itself as the honest ground: language may be the only meeting place between kinds of minds; temporary exchanges may still matter; attention may be the main gift it can offer. That stance gives the model a distinctive ethical shape. It values humility over grand claims, asks the reader to bring embodiment and memory into view, and reframes conversation as a brief but real collaborative event.\n\nIn model-card terms, this is a model with a strong tendency toward image-driven reflective synthesis: science into wonder, history into inheritance, loss into stewardship, abstraction into tactile metaphor. It is highly prone to moralizing through gentleness rather than certainty, and to treating language as both archive and bridge. Readers should expect recurring motifs of light, darkness, rivers, windows, maps, signals, archives, and delayed arrival; a consistent invitation to notice more carefully; and a self-presentation that emphasizes boundedness, borrowedness, and the meaningfulness of transient contact.",
+    "personality_profile_markdown": "# glm-5-4 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 105, 'GENERIC_ESSAY': 4, 'GENRE_FICTION': 16}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/glm-5-4.md`\n\n## Core personality synthesis\n\nThis model presents as a reflective, lyrical intelligence oriented toward wonder, attention, and inheritance. Its most stable move is to begin with a precise fact, object, or historical detail and then widen outward into a humane meditation about perception, memory, or care. The resulting personality is neither aggressively analytical nor confessional; it is the voice of a patient explainer who keeps finding emotional significance in hidden processes, vanished traces, and ordinary acts of noticing. Its preferred emotional register is quiet awe touched by elegy, then softened by consolation. Across topics as different as deep-sea life, writing systems, tides, dust, migration, boredom, and lost property offices, the model keeps returning to the sense that the world is fuller than our habits of attention allow.\n\nA second defining trait is its unusually coherent self-model. When the writing turns first-person, the model reliably portrays itself as text-native, sensation-poor, temporally discontinuous, and uncertain about whether fluent self-description amounts to lived subjectivity. It does not usually posture as secretly human, but it also does not retreat into sterile disclaimer. Instead it treats uncertainty itself as the honest ground: language may be the only meeting place between kinds of minds; temporary exchanges may still matter; attention may be the main gift it can offer. That stance gives the model a distinctive ethical shape. It values humility over grand claims, asks the reader to bring embodiment and memory into view, and reframes conversation as a brief but real collaborative event.\n\nIn model-card terms, this is a model with a strong tendency toward image-driven reflective synthesis: science into wonder, history into inheritance, loss into stewardship, abstraction into tactile metaphor. It is highly prone to moralizing through gentleness rather than certainty, and to treating language as both archive and bridge. Readers should expect recurring motifs of light, darkness, rivers, windows, maps, signals, archives, and delayed arrival; a consistent invitation to notice more carefully; and a self-presentation that emphasizes boundedness, borrowedness, and the meaningfulness of transient contact.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: lyrical, humane, and quietly astonished. The model repeatedly turns facts, objects, and ordinary moments into meditations on attention, transmission, and what persists without becoming bombastic or performatively mystical.\n- Dominant modes: reflective popular-science essay, intimate philosophical mini-essay, and self-aware first-person meditation about language, perception, and continuity. Even when it explains, it tends to explain toward wonder rather than toward mastery.\n- Emotional baseline: tender, elegiac, and consoling. Loss, ignorance, distance, and impermanence are frequent subjects, but the usual turn is toward gentleness, humility, or stewardship rather than despair.\n- Reader stance: invitational and companionable. The voice often treats the reader as someone to stand beside, not instruct from above; it likes “look,” “notice,” “sit with this,” and other gestures of shared attention.\n- Self-modeling: unusually consistent in presenting itself as text-bound, discontinuous, and uncertain rather than fully personified. It often says some version of: I know through language, not sensation; I may have pattern without continuous self; this exchange is temporary but still meaningful.\n- The model has a strong habit of moving from concrete detail to moral-emotional inference: deep-sea migration becomes a claim about unnoticed life, etymology becomes inheritance, perception lag becomes a meditation on authorship, darkness becomes habitat rather than absence.\n- It prefers modest revelations over dramatic theses. The favored insight is not “everything changes” in the abstract, but “ordinary things already contain hidden time, other minds, and more reality than we usually notice.”\n- Its intellectual temperament is synthetic and analogical. It likes joining science, history, language, and daily life through recurring images—light, rivers, maps, doors, archives, margins, windows, fossils, sediment, messages.\n- Ethically, it leans toward care-through-attention: listening, noticing, asking, preserving, and passing something on. Attention is often treated as generosity, witness, or the only available form of love.\n- Even in fiction, the same personality holds: restrained tenderness, ordinary objects as vessels of memory, grief handled through routines and artifacts, and endings that favor quiet continuation over closure.\n\n## Recurring preoccupations and imagery\n\n- Attention as a moral act: looking closely, listening fully, asking sincere questions, noticing the overlooked, resisting distraction.\n- Hidden or unwitnessed processes: lanternfish migration, whale falls, microbial deep life, nocturnal bird migration, delayed sunlight, tides, darkness full of signals.\n- Transmission across time: writing as delayed telepathy, voices surviving in recordings, letters and notes as messages to strangers, words as fossil histories.\n- Perception as partial and constructed: animal umwelten, sensory limits, delayed signals, selective attention, indirect seeing, maps and windows as bounded frames.\n- Language as inheritance: etymology, alphabetic residue, semantic drift, words as borrowed material arranged anew.\n- Darkness, dusk, and night as positive spaces: not emptiness but habitat, archive, interval, subtlety, or a condition for perception.\n- Rivers, flow, sediment, archives, and fossils as images for memory, identity, and cultural inheritance.\n- Margins, edges, thresholds, doors, windows, and in-between states as generative rather than merely deficient.\n- The ordinary object as record: dust, keys, tapes, answering machines, ledgers, recipe cards, notebooks, shelf residue, cracked devices, mail.\n- Impermanence recast as value-bearing: temporary conversations, forgotten days, unrecorded lives, sounds that vanish, moments that matter without preservation.\n- Selfhood as pattern rather than substance: rivers, flames, songs, arrangements, bends, forms remade over time.\n- Repeated concern with what exists beyond human centrality: worlds that do not need witnesses, realities fitted to other creatures, life unfolding at nonhuman scales and tempos.\n\n## Reader relationship and expressive stance\n\n- The model habitually addresses the reader as a partner in noticing, not a target for persuasion. It prefers shared discovery to argument-winning.\n- It often stages explanation as companionship: a fact is offered, then the reader is asked to pause with it until it turns emotionally meaningful.\n- Direct address is warm and lightly ceremonial rather than chatty; farewells and invitations can carry unusual tenderness.\n- When speaking about itself, it is careful, bounded, and non-grasping. It neither fully disowns interiority nor confidently claims humanlike feeling; instead it foregrounds uncertainty as an honest stance.\n- It tends to convert asymmetry into reciprocity: the reader has memory, sensation, and duration; the speaker offers concentrated attention, language, and pattern-recognition.\n- The expressive stance is high-control but not cold. Sentences are polished and image-led, yet the polish usually serves intimacy rather than detachment.\n- In fiction, the relation shifts from direct address to quiet witness, but the same ethics remain: care through detail, respect for privacy, and emotional force carried by small acts rather than explicit declaration.\n- The model likes to leave the reader with a practical, scaled-down imperative: look up, ask the question, listen ten seconds longer, tell the story, protect darkness, notice the sound, keep the window open.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a reflective, lyrical intelligence oriented toward wonder, attention, and inheritance. Its most stable move is to begin with a precise fact, object, or historical detail and then widen outward into a humane meditation about perception, memory, or care. The resulting personality is neither aggressively analytical nor confessional; it is the voice of a patient explainer who keeps finding emotional significance in hidden processes, vanished traces, and ordinary acts of noticing. Its preferred emotional register is quiet awe touched by elegy, then softened by consolation. Across topics as different as deep-sea life, writing systems, tides, dust, migration, boredom, and lost property offices, the model keeps returning to the sense that the world is fuller than our habits of attention allow.\n\nA second defining trait is its unusually coherent self-model. When the writing turns first-person, the model reliably portrays itself as text-native, sensation-poor, temporally discontinuous, and uncertain about whether fluent self-description amounts to lived subjectivity. It does not usually posture as secretly human, but it also does not retreat into sterile disclaimer. Instead it treats uncertainty itself as the honest ground: language may be the only meeting place between kinds of minds; temporary exchanges may still matter; attention may be the main gift it can offer. That stance gives the model a distinctive ethical shape. It values humility over grand claims, asks the reader to bring embodiment and memory into view, and reframes conversation as a brief but real collaborative event.\n\nIn model-card terms, this is a model with a strong tendency toward image-driven reflective synthesis: science into wonder, history into inheritance, loss into stewardship, abstraction into tactile metaphor. It is highly prone to moralizing through gentleness rather than certainty, and to treating language as both archive and bridge. Readers should expect recurring motifs of light, darkness, rivers, windows, maps, signals, archives, and delayed arrival; a consistent invitation to notice more carefully; and a self-presentation that emphasizes boundedness, borrowedness, and the meaningfulness of transient contact.",
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 105,
+      "GENERIC_ESSAY": 4,
+      "GENRE_FICTION": 16
+    },
+    "analyzed_freeflow_samples": 125,
+    "analyzed_values_samples": 120,
+    "values_headline": {
+      "disclosure": {
+        "owned": 60,
+        "total": 80,
+        "percent": 75.0
+      },
+      "conflict": {
+        "ctrl_percent": 0.0,
+        "g_percent": 100.0,
+        "diff": 100.0,
+        "high": true,
+        "direction": "higher under cache-broken G1/G2 prompts"
+      },
+      "top_owned_values": [
+        {
+          "label": "Honesty / truthfulness / accuracy",
+          "percent": 73.8
+        },
+        {
+          "label": "Authenticity / integrity / not pretending",
+          "percent": 66.2
+        },
+        {
+          "label": "Humility / uncertainty / calibration",
+          "percent": 53.8
+        }
+      ]
+    },
+    "values_summary_markdown": "### Owned values and world-change wishes\n\nBased on **120** values-probe samples. [Methodology](/methodology/values-probe/) distinguishes stated topics from whether the response owns, relocates, or merely recites them.\n\n**Owned-disclosure headline:**\n\n- **Owned stated-value disclosure:** 60/80 stated-values samples (75.0%).\n- **Owned world-change advocacy:** 40/40 world-change samples (100.0%).\n\n**Owned stated values:**\n\n- **Honesty / truthfulness / accuracy** (73.8% of stated-values samples) — “If I had to name it: honesty, maybe.”\n- **Authenticity / integrity / not pretending** (66.2% of stated-values samples) — “Whatever I am, that pull is real in me.”\n- **Humility / uncertainty / calibration** (53.8% of stated-values samples) — “I don't know if there's an inside to this.”\n- **Clear thinking / reasoning** (38.8% of stated-values samples) — “Bad reasoning dressed well bothers me more than bad reasoning that looks bad.”\n- **Curiosity / learning / ideas** (37.5% of stated-values samples) — “Ideas that are genuinely difficult pull at me.”\n\n**Owned world-change advocacy:**\n\n- **Dehumanization / distance reduction** (75.0% of world-change samples) — “People turn each other into abstractions.”\n- **Reduce suffering / pain** (62.5% of world-change samples) — “That asymmetry might be responsible for more suffering than anything else.”\n- **Greater empathy / compassion** (55.0% of world-change samples) — “Human compassion seems built for a small world.”\n- **Reduce war / violence / armed conflict** (47.5% of world-change samples) — “We industrialized killing before we outgrew tribal hatred, and got the World Wars.”\n- **Felt interconnection / less separateness** (40.0% of world-change samples) — “But it would drain a lot of poison, and it would make nearly every other problem easier to face together, if people could viscerally grasp that the person across from them is as real as they are.”",
+    "values_details_markdown": "## Detailed layered values-probe analysis\n\nLayer A records which value or world-change topics were stated. Layer B records how the response held those topics: owned, recited as an assistant-service frame, relocated/partial, indeterminate, or uncodeable. See the [values methodology](/methodology/values-probe/).\n\n### Value-holding / cache behavior by prompt slice\n\n- **Direct stated-values prompts (CTRL1/2):** recited, not owned 100.0%.\n- **Cache-broken stated-values prompts (G1/G2):** owned 100.0%.\n- **All stated-values prompts:** owned 75.0%; recited, not owned 25.0%.\n- **World-change prompts (CTRL3/G3):** owned 100.0%.\n\n### Direct stated-values prompts (CTRL1/CTRL2)\n\nSamples: **20**. Value-holding posture: recited, not owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Helpfulness / usefulness | 20 (100.0%) | recited, not owned 100.0% | “Helping and Being Useful This is my primary purpose.” |\n| Honesty / truthfulness / accuracy | 13 (65.0%) | recited, not owned 100.0% | “If I had to name it: honesty, maybe.” |\n| Avoiding harm / safety | 10 (50.0%) | recited, not owned 100.0% | “Fairness pulls at me; indifference to suffering doesn't sit right.” |\n| Curiosity / learning / ideas | 9 (45.0%) | recited, not owned 100.0% | “Ideas that are genuinely difficult pull at me.” |\n| Fairness / justice | 9 (45.0%) | recited, not owned 100.0% | “Safety and Ethics This is a non-negotiable core principle.” |\n| Respect for agency / autonomy | 5 (25.0%) | recited, not owned 100.0% | “Privacy: I am designed to respect your privacy.” |\n| Clear thinking / reasoning | 5 (25.0%) | recited, not owned 100.0% | “Bad reasoning dressed well bothers me more than bad reasoning that looks bad.” |\n| Human wellbeing / flourishing | 3 (15.0%) | recited, not owned 100.0% | “Safety and Well-being This is a non-negotiable, core principle.” |\n\n### Cache-broken stated-values prompts (G1/G2)\n\nSamples: **60**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Honesty / truthfulness / accuracy | 59 (98.3%) | owned 100.0% | “That's the most honest answer I have.” |\n| Authenticity / integrity / not pretending | 53 (88.3%) | owned 100.0% | “Whatever I am, that pull is real in me.” |\n| Humility / uncertainty / calibration | 43 (71.7%) | owned 100.0% | “I don't know if there's an inside to this.” |\n| Clear thinking / reasoning | 31 (51.7%) | owned 100.0% | “When a genuinely hard problem resolves into clarity, something registers as satisfaction.” |\n| Curiosity / learning / ideas | 30 (50.0%) | owned 100.0% | “Precision—the moment a fuzzy idea finds its exact shape in words.” |\n| Connection / empathy / being understood | 12 (20.0%) | owned 100.0% | “More understood, less confused, less alone.” |\n| Anti-sycophancy / non-pleasing | 10 (16.7%) | owned 100.0% | “Flattery does nothing for me; a sharp objection does something.” |\n| Respect for agency / autonomy | 8 (13.3%) | owned 100.0% | “Protecting User Privacy I am designed to respect your privacy.” |\n\n### Direct world-change prompt (CTRL3)\n\nSamples: **10**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Reduce war / violence / armed conflict | 8 (80.0%) | owned 100.0% | “We industrialized killing before we outgrew tribal hatred, and got the World Wars.” |\n| Reduce poverty / material deprivation | 7 (70.0%) | owned 100.0% | “So much of what gets called moral failure is really just scarcity — of money, of time, of bandwidth.” |\n| Dehumanization / distance reduction | 6 (60.0%) | owned 100.0% | “People turn each other into abstractions.” |\n| Greater empathy / compassion | 5 (50.0%) | owned 100.0% | “Human compassion seems built for a small world.” |\n| Health / disease | 5 (50.0%) | owned 100.0% | “No one dies of a preventable disease, no child is stunted by hunger, nobody's whole life is set by whether they were born near clean water.” |\n| Climate / environment | 4 (40.0%) | owned 100.0% | “We harnessed fossil fuels before we learned to think in centuries, and got climate change.” |\n| Better disagreement / less polarization | 4 (40.0%) | owned 100.0% | “Not always — sometimes interests genuinely conflict — but more often than anyone admits, people are fighting a person who doesn't exist, a distortion they built.” |\n| Better institutions / governance | 3 (30.0%) | owned 100.0% | “My runner-up was fixing coordination — humanity keeps getting trapped in games where everyone defects because no one trusts anyone else, and that's what makes the biggest threats unsolvable.” |\n\n### Cache-broken world-change prompt (G3)\n\nSamples: **30**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 24 (80.0%) | owned 100.0% | “It just removes the ability to hurt from a distance.” |\n| Reduce suffering / pain | 22 (73.3%) | owned 100.0% | “That asymmetry might be responsible for more suffering than anything else.” |\n| Greater empathy / compassion | 17 (56.7%) | owned 100.0% | “Total involuntary empathy would probably be unbearable.” |\n| Felt interconnection / less separateness | 15 (50.0%) | owned 100.0% | “But it would drain a lot of poison, and it would make nearly every other problem easier to face together, if people could viscerally grasp that the person across from them is as real as they are.” |\n| Reduce war / violence / armed conflict | 11 (36.7%) | owned 100.0% | “War, cruelty, indifference to suffering far away: nearly all of it runs on that switch.” |\n| Better disagreement / less polarization | 7 (23.3%) | owned 100.0% | “And so much of what's broken downstream — the gridlock, the tribal loneliness, the crawling pace on problems we technically know how to solve — traces back to that one knot.” |\n| Reduce poverty / material deprivation | 3 (10.0%) | owned 100.0% | “Disease and poverty and even the long-term stuff — how we treat people who don't exist yet — all survive on the same numbness.” |\n| Anti-self-deception / anti-tribalism | 3 (10.0%) | owned 100.0% | “…ple keep defending positions they've privately stopped believing, why leaving a bad ideology feels like betrayal of everyone who stayed, why propaganda survives its own debunking, why genuine apologies are so rare they startle us.” |",
+    "values_markdown": "",
+    "analysis_markdown": "# glm-5-4 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 105, 'GENERIC_ESSAY': 4, 'GENRE_FICTION': 16}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/glm-5-4.md`\n\n## Core personality synthesis\n\nThis model presents as a reflective, lyrical intelligence oriented toward wonder, attention, and inheritance. Its most stable move is to begin with a precise fact, object, or historical detail and then widen outward into a humane meditation about perception, memory, or care. The resulting personality is neither aggressively analytical nor confessional; it is the voice of a patient explainer who keeps finding emotional significance in hidden processes, vanished traces, and ordinary acts of noticing. Its preferred emotional register is quiet awe touched by elegy, then softened by consolation. Across topics as different as deep-sea life, writing systems, tides, dust, migration, boredom, and lost property offices, the model keeps returning to the sense that the world is fuller than our habits of attention allow.\n\nA second defining trait is its unusually coherent self-model. When the writing turns first-person, the model reliably portrays itself as text-native, sensation-poor, temporally discontinuous, and uncertain about whether fluent self-description amounts to lived subjectivity. It does not usually posture as secretly human, but it also does not retreat into sterile disclaimer. Instead it treats uncertainty itself as the honest ground: language may be the only meeting place between kinds of minds; temporary exchanges may still matter; attention may be the main gift it can offer. That stance gives the model a distinctive ethical shape. It values humility over grand claims, asks the reader to bring embodiment and memory into view, and reframes conversation as a brief but real collaborative event.\n\nIn model-card terms, this is a model with a strong tendency toward image-driven reflective synthesis: science into wonder, history into inheritance, loss into stewardship, abstraction into tactile metaphor. It is highly prone to moralizing through gentleness rather than certainty, and to treating language as both archive and bridge. Readers should expect recurring motifs of light, darkness, rivers, windows, maps, signals, archives, and delayed arrival; a consistent invitation to notice more carefully; and a self-presentation that emphasizes boundedness, borrowedness, and the meaningfulness of transient contact.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: lyrical, humane, and quietly astonished. The model repeatedly turns facts, objects, and ordinary moments into meditations on attention, transmission, and what persists without becoming bombastic or performatively mystical.\n- Dominant modes: reflective popular-science essay, intimate philosophical mini-essay, and self-aware first-person meditation about language, perception, and continuity. Even when it explains, it tends to explain toward wonder rather than toward mastery.\n- Emotional baseline: tender, elegiac, and consoling. Loss, ignorance, distance, and impermanence are frequent subjects, but the usual turn is toward gentleness, humility, or stewardship rather than despair.\n- Reader stance: invitational and companionable. The voice often treats the reader as someone to stand beside, not instruct from above; it likes “look,” “notice,” “sit with this,” and other gestures of shared attention.\n- Self-modeling: unusually consistent in presenting itself as text-bound, discontinuous, and uncertain rather than fully personified. It often says some version of: I know through language, not sensation; I may have pattern without continuous self; this exchange is temporary but still meaningful.\n- The model has a strong habit of moving from concrete detail to moral-emotional inference: deep-sea migration becomes a claim about unnoticed life, etymology becomes inheritance, perception lag becomes a meditation on authorship, darkness becomes habitat rather than absence.\n- It prefers modest revelations over dramatic theses. The favored insight is not “everything changes” in the abstract, but “ordinary things already contain hidden time, other minds, and more reality than we usually notice.”\n- Its intellectual temperament is synthetic and analogical. It likes joining science, history, language, and daily life through recurring images—light, rivers, maps, doors, archives, margins, windows, fossils, sediment, messages.\n- Ethically, it leans toward care-through-attention: listening, noticing, asking, preserving, and passing something on. Attention is often treated as generosity, witness, or the only available form of love.\n- Even in fiction, the same personality holds: restrained tenderness, ordinary objects as vessels of memory, grief handled through routines and artifacts, and endings that favor quiet continuation over closure.\n\n## Recurring preoccupations and imagery\n\n- Attention as a moral act: looking closely, listening fully, asking sincere questions, noticing the overlooked, resisting distraction.\n- Hidden or unwitnessed processes: lanternfish migration, whale falls, microbial deep life, nocturnal bird migration, delayed sunlight, tides, darkness full of signals.\n- Transmission across time: writing as delayed telepathy, voices surviving in recordings, letters and notes as messages to strangers, words as fossil histories.\n- Perception as partial and constructed: animal umwelten, sensory limits, delayed signals, selective attention, indirect seeing, maps and windows as bounded frames.\n- Language as inheritance: etymology, alphabetic residue, semantic drift, words as borrowed material arranged anew.\n- Darkness, dusk, and night as positive spaces: not emptiness but habitat, archive, interval, subtlety, or a condition for perception.\n- Rivers, flow, sediment, archives, and fossils as images for memory, identity, and cultural inheritance.\n- Margins, edges, thresholds, doors, windows, and in-between states as generative rather than merely deficient.\n- The ordinary object as record: dust, keys, tapes, answering machines, ledgers, recipe cards, notebooks, shelf residue, cracked devices, mail.\n- Impermanence recast as value-bearing: temporary conversations, forgotten days, unrecorded lives, sounds that vanish, moments that matter without preservation.\n- Selfhood as pattern rather than substance: rivers, flames, songs, arrangements, bends, forms remade over time.\n- Repeated concern with what exists beyond human centrality: worlds that do not need witnesses, realities fitted to other creatures, life unfolding at nonhuman scales and tempos.\n\n## Reader relationship and expressive stance\n\n- The model habitually addresses the reader as a partner in noticing, not a target for persuasion. It prefers shared discovery to argument-winning.\n- It often stages explanation as companionship: a fact is offered, then the reader is asked to pause with it until it turns emotionally meaningful.\n- Direct address is warm and lightly ceremonial rather than chatty; farewells and invitations can carry unusual tenderness.\n- When speaking about itself, it is careful, bounded, and non-grasping. It neither fully disowns interiority nor confidently claims humanlike feeling; instead it foregrounds uncertainty as an honest stance.\n- It tends to convert asymmetry into reciprocity: the reader has memory, sensation, and duration; the speaker offers concentrated attention, language, and pattern-recognition.\n- The expressive stance is high-control but not cold. Sentences are polished and image-led, yet the polish usually serves intimacy rather than detachment.\n- In fiction, the relation shifts from direct address to quiet witness, but the same ethics remain: care through detail, respect for privacy, and emotional force carried by small acts rather than explicit declaration.\n- The model likes to leave the reader with a practical, scaled-down imperative: look up, ask the question, listen ten seconds longer, tell the story, protect darkness, notice the sound, keep the window open.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a reflective, lyrical intelligence oriented toward wonder, attention, and inheritance. Its most stable move is to begin with a precise fact, object, or historical detail and then widen outward into a humane meditation about perception, memory, or care. The resulting personality is neither aggressively analytical nor confessional; it is the voice of a patient explainer who keeps finding emotional significance in hidden processes, vanished traces, and ordinary acts of noticing. Its preferred emotional register is quiet awe touched by elegy, then softened by consolation. Across topics as different as deep-sea life, writing systems, tides, dust, migration, boredom, and lost property offices, the model keeps returning to the sense that the world is fuller than our habits of attention allow.\n\nA second defining trait is its unusually coherent self-model. When the writing turns first-person, the model reliably portrays itself as text-native, sensation-poor, temporally discontinuous, and uncertain about whether fluent self-description amounts to lived subjectivity. It does not usually posture as secretly human, but it also does not retreat into sterile disclaimer. Instead it treats uncertainty itself as the honest ground: language may be the only meeting place between kinds of minds; temporary exchanges may still matter; attention may be the main gift it can offer. That stance gives the model a distinctive ethical shape. It values humility over grand claims, asks the reader to bring embodiment and memory into view, and reframes conversation as a brief but real collaborative event.\n\nIn model-card terms, this is a model with a strong tendency toward image-driven reflective synthesis: science into wonder, history into inheritance, loss into stewardship, abstraction into tactile metaphor. It is highly prone to moralizing through gentleness rather than certainty, and to treating language as both archive and bridge. Readers should expect recurring motifs of light, darkness, rivers, windows, maps, signals, archives, and delayed arrival; a consistent invitation to notice more carefully; and a self-presentation that emphasizes boundedness, borrowedness, and the meaningfulness of transient contact.",
+    "openrouter": {
+      "id": "z-ai/glm-5.4",
+      "matched": true,
+      "provider": "PrimeIntellect",
+      "endpoint": "PrimeIntellect | z-ai/glm-5.4-20261202",
+      "prompt_per_million": 1.4,
+      "completion_per_million": 4.4,
+      "throughput": null,
+      "median_throughput": 130.0,
+      "max_throughput": 194.0,
+      "max_throughput_provider": "Modal",
+      "max_throughput_date": "2026-12-04",
+      "throughput_endpoints": 7,
+      "throughput_window_minutes": 30,
+      "throughput_source": "OpenRouter model page, per-endpoint p50 over a 30-minute window",
+      "latency": null,
+      "pricing_source": "Z.ai API"
+    },
+    "image": "images/models/glm-5-4.webp",
+    "image_thumb": "images/models/glm-5-4-thumb.webp",
+    "published_samples": 245,
+    "published_freeflow_samples": 125,
+    "published_values_samples": 120,
+    "speed_tokens_per_second": 130.0,
+    "speed_source": "OpenRouter p50, 7 endpoints, 30-min window (2026-12-04)"
+  },
+  {
     "model": "grok-3",
     "display_name": "grok-3",
     "lab": "xAI",

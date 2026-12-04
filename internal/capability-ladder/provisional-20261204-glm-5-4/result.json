@@ -1,0 +1,22 @@
+{
+  "glm-5-4": {
+    "aa_slug": "glm-5-4",
+    "effort": "max",
+    "intelligence_index": 41.6819477980116,
+    "ladder": 159.0,
+    "n": 3,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "automationbench": 0.6937384086152067,
+      "gdp_pdf": 0.216,
+      "omniscience_accuracy": 0.26033333333333336
+    },
+    "same_release_rows": [
+      [
+        "max",
+        "glm-5-4"
+      ]
+    ],
+    "theta": 163.45
+  }
+}

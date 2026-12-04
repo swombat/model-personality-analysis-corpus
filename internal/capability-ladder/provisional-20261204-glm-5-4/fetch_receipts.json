@@ -1,0 +1,21 @@
+{
+  "glm-5-4": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 578220,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-04",
+    "final_url": "https://artificialanalysis.ai/models/glm-5-4",
+    "html_bytes": 975606,
+    "html_sha256": "789ae198972a97afd9079fa6d93e0c7cd97352f9ee8faa4b7ef4a24759917a14",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "same_release_rows": [
+      [
+        "max",
+        "glm-5-4"
+      ]
+    ],
+    "title": "GLM-5.4 - Intelligence, Performance &amp; Price Analysis | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/glm-5-4"
+  }
+}

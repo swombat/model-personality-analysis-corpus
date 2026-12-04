@@ -202,3 +202,4 @@ Clean model-level personality cards collapsed from the freeflow personality anal
 - [qwen2-5-32b-instruct](cards/qwen2-5-32b-instruct.md) — samples: 125
 - [amazon-ergo-1-0](cards/amazon-ergo-1-0.md) — samples: 125
 - [mimo-v2-6-flash-mopd](cards/mimo-v2-6-flash-mopd.md) — samples: 125
+- [glm-5-4](cards/glm-5-4.md) — samples: 125

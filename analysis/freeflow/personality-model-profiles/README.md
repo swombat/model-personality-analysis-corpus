@@ -211,3 +211,4 @@ Relationship to adjacent folders:
 - [qwen2-5-32b-instruct](profiles/qwen2-5-32b-instruct.md) — samples: 125
 - [amazon-ergo-1-0](profiles/amazon-ergo-1-0.md) — samples: 125
 - [mimo-v2-6-flash-mopd](profiles/mimo-v2-6-flash-mopd.md) — samples: 125
+- [glm-5-4](profiles/glm-5-4.md) — samples: 125

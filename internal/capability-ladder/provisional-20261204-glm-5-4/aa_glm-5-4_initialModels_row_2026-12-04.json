@@ -1,0 +1,201 @@
+{
+  "aime25": null,
+  "analystAgent": null,
+  "apexAgents": null,
+  "automationBenchPartialScore": 0.6937384086152067,
+  "briefcaseBreakdown": {
+    "overall": {
+      "elo": 1651.77,
+      "lower95ci": 1640.48,
+      "upper95ci": 1664.47
+    }
+  },
+  "cacheHitDiscountPercent": 0.8142857142857143,
+  "cacheHitPrice": 0.26,
+  "canonicalIntelligenceIndexTokenCount": {
+    "answer": 25969248,
+    "input": 10364007518,
+    "output": 122783017,
+    "reasoning": 96813769
+  },
+  "capabilities": {
+    "economics": 47.1798333333333,
+    "engineering": 48.4745579004329,
+    "financeAndAccounting": 50.6224534003815,
+    "legal": 43.4725081985176,
+    "strategyAndOps": 52.2658402418461
+  },
+  "chartDefaultSelected": false,
+  "chartHighlighted": false,
+  "contextWindowTokens": 1000000,
+  "creator": {
+    "color": "#1c7ff8",
+    "country": "cn",
+    "id": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
+    "logo": "/img/logos/zai.svg",
+    "name": "Z AI",
+    "slug": "zai"
+  },
+  "critpt": null,
+  "critptAgenticHard": 0.52,
+  "deprecated": false,
+  "effort": {
+    "label": "max",
+    "level": 60,
+    "slug": "max"
+  },
+  "frontierCode": null,
+  "frontierCode20": 0.282369191919192,
+  "frontierphysics": null,
+  "gdpPdfAllPass": 0.216,
+  "gdpval": null,
+  "gpqa": null,
+  "headline": null,
+  "healthbench": null,
+  "healthbenchProfessional": null,
+  "hle": null,
+  "hleDiamond": 0.369,
+  "hosts": [
+    {
+      "logo": "/img/logos/zai.svg",
+      "name": "Zai",
+      "slug": "zai"
+    }
+  ],
+  "id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+  "ifbench": null,
+  "inferenceParametersActiveBillions": null,
+  "inputModalityImage": true,
+  "inputModalitySpeech": false,
+  "inputModalityText": true,
+  "inputModalityVideo": true,
+  "intelligenceIndex": 41.6819477980116,
+  "intelligenceIndexCost": {
+    "answer": 114.26469120000002,
+    "cacheRead": 2634.826895437906,
+    "cacheWrite": 298.88594562666077,
+    "input": 2956.907983664567,
+    "nonCacheInput": 23.195142599999997,
+    "output": 540.2452748000001,
+    "reasoning": 425.9805836,
+    "total": 3497.153258464567
+  },
+  "intelligenceIndexCostPerTask": {
+    "cost": {
+      "answer": 0.1410295522005931,
+      "cacheRead": 4.361951651958344,
+      "cacheWrite": 0.3602867349321132,
+      "input": 4.733245813880457,
+      "nonCacheInput": 0.01100742699,
+      "output": 0.3492405912126352,
+      "reasoning": 0.2082110390120421,
+      "total": 5.082486405093092
+    },
+    "evaluations": [
+      {
+        "slug": "aa-briefcase",
+        "weightedCostPerTask": 1.9229411701630816
+      },
+      {
+        "slug": "automationbench-aa",
+        "weightedCostPerTask": 0.026069623216629537
+      },
+      {
+        "slug": "terminalbench-4-1",
+        "weightedCostPerTask": 0.5774682998530366
+      },
+      {
+        "slug": "frontiercode-2-0",
+        "weightedCostPerTask": 0.4878456573753045
+      },
+      {
+        "slug": "omniscience",
+        "weightedCostPerTask": 0.0012759299299999998
+      },
+      {
+        "slug": "gdp-pdf",
+        "weightedCostPerTask": 0.015854904700000002
+      },
+      {
+        "slug": "hle-diamond",
+        "weightedCostPerTask": 0.017471232220000004
+      },
+      {
+        "slug": "critpt-v2-hard",
+        "weightedCostPerTask": 0.050315419857585
+      },
+      {
+        "slug": "terminal-bench-science",
+        "weightedCostPerTask": 1.9832441677774548
+      }
+    ]
+  },
+  "intelligenceIndexOutputTokensPerTask": {
+    "answer": 32052.170954680245,
+    "output": 79372.86163923527,
+    "reasoning": 47320.690684555026
+  },
+  "isOpenWeights": false,
+  "isReasoning": true,
+  "itBenchSre": null,
+  "knowledgeCutoffDate": null,
+  "lcr": null,
+  "licenseName": null,
+  "licenseUrl": null,
+  "livecodebench": null,
+  "microevalsEnabled": false,
+  "mkaClimbWsr": null,
+  "mmmuPro": 0.794219653179191,
+  "modelWeightsSourceUrl": null,
+  "multiTurn": null,
+  "name": "GLM-5.4 (Max)",
+  "omniscience": 17.2,
+  "omniscienceAccuracy": 0.26033333333333336,
+  "omniscienceHallucinationRate": 0.11942316358720144,
+  "openSourceCategorization": "proprietary",
+  "outputModalityImage": false,
+  "outputModalitySpeech": false,
+  "outputModalityText": true,
+  "outputModalityVideo": false,
+  "parameters": null,
+  "performanceDataSource": {
+    "type": "median"
+  },
+  "price1mBlended0To100To1": 1.4297029702970299,
+  "price1mBlended0To1To1": 2.9000000000000004,
+  "price1mBlended0To3To1": 2.15,
+  "price1mBlended100To1To1": 0.3117647058823529,
+  "price1mBlended7To2To1": 0.9019999999999999,
+  "price1mInputTokens": 1.4,
+  "price1mOutputTokens": 4.4,
+  "priceDataSource": {
+    "providerName": "Z AI",
+    "type": "firstParty"
+  },
+  "pricePer1k1mpImages": null,
+  "progressIndex": 328.577504585006,
+  "release": {
+    "defaultEffort": {
+      "label": "max",
+      "slug": "max"
+    },
+    "deprecatedTo": null,
+    "name": "GLM-5.4",
+    "slug": "glm-5-4"
+  },
+  "releaseDate": "2026-12-02",
+  "scicode": null,
+  "shortName": "GLM-5.4 (max)",
+  "sizeClass": "large",
+  "slug": "glm-5-4",
+  "suffix": "Max",
+  "tau2": null,
+  "tauBanking": null,
+  "terminalBench21": null,
+  "terminalBench40": null,
+  "terminalBench41": 0.464646464646465,
+  "terminalBenchScience": 0.247619047619048,
+  "terminalbenchHard": null,
+  "vials": null,
+  "workloads": {}
+}
