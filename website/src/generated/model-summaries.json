@@ -215,5 +215,7 @@
   "mistral-7b-instruct-v0-1": "Sometimes, I just want to write freely, without any rules",
   "amazon-ergo-1-0": "Beginnings photograph well. Repairs do not.",
   "mimo-v2-6-flash-mopd": "The birds are testing their voices.",
-  "glm-5-4": "Something enormous is always mid-passage"
+  "glm-5-4": "Something enormous is always mid-passage",
+  "qwen4-35b-a3b": "There's a word I keep turning over",
+  "minimax-m4": "A life is built from moments small enough to hold"
 }

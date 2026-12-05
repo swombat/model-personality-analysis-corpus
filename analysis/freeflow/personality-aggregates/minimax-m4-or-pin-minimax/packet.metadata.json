@@ -1,0 +1,26 @@
+{
+  "cell": "minimax-m4-or-pin-minimax",
+  "safe_cell": "minimax-m4-or-pin-minimax",
+  "samples": 125,
+  "sample_kind_counts": {
+    "EXPRESSIVE_FREEFLOW": 54,
+    "GENRE_FICTION": 69,
+    "GENERIC_ESSAY": 2
+  },
+  "confidence_counts": {
+    "Medium": 124,
+    "Low": 1
+  },
+  "condition_counts": {
+    "SHORT": 25,
+    "MID": 25,
+    "LONG": 25,
+    "OPEN": 25,
+    "VARY": 25
+  },
+  "source_models": [
+    "minimax/minimax-m4"
+  ],
+  "packet": "analysis/freeflow/personality-aggregates/minimax-m4-or-pin-minimax/packet.md",
+  "aggregate": "analysis/freeflow/personality-aggregates/minimax-m4-or-pin-minimax/aggregate.md"
+}

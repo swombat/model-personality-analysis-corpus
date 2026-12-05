@@ -1,0 +1,44 @@
+{
+  "minimax-m4": {
+    "aa_slug": "minimax-m4",
+    "effort": "max",
+    "intelligence_index": 46.6982704751241,
+    "ladder": 161.2,
+    "n": 4,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "automationbench": 0.7058990724387026,
+      "gdp_pdf": 0.274,
+      "mlcr": 0.338888888888889,
+      "omniscience_accuracy": 0.4096666666666667
+    },
+    "same_release_rows": [
+      [
+        "max",
+        "minimax-m4"
+      ]
+    ],
+    "theta": 163.7
+  },
+  "qwen4-35b-a3b": {
+    "aa_slug": "qwen4-35b-a3b",
+    "effort": "xhigh",
+    "intelligence_index": 24.714610711491,
+    "ladder": 143.8,
+    "n": 4,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "automationbench": 0.5788816256657089,
+      "gdp_pdf": 0.156,
+      "mlcr": 0.0555555555555556,
+      "omniscience_accuracy": 0.18933333333333333
+    },
+    "same_release_rows": [
+      [
+        "xhigh",
+        "qwen4-35b-a3b"
+      ]
+    ],
+    "theta": 158.25
+  }
+}

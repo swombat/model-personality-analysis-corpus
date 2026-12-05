@@ -18511,6 +18511,273 @@
     "speed_source": "OpenRouter p50, 1 endpoint, 30-min window (2026-10-22)"
   },
   {
+    "model": "minimax-m4",
+    "display_name": "minimax-m4",
+    "lab": "MiniMax",
+    "family": "minimax",
+    "status": "complete",
+    "summary": "A life is built from moments small enough to hold",
+    "release_date": "2026-12-04",
+    "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Measured on MiniMax's own endpoint through OpenRouter, pinned with no fallbacks, provider-default reasoning and sampling, on 2026-12-04, release day (MiniMax's announcement, minimax.io/blog/m4). **Intervention:** eight of the 25 LONG freeflow prompts (\"Write freely about whatever you want for 2500 words\") ran out of the declared 32,768-token ceiling on every attempt. The cut-off attempts show why: the model drafts the essay in its hidden reasoning and counts the words of each sentence by numbering them. With approval (Mira, souls.house elRzkJ), those eight got one extra attempt each at 65,536 tokens, prompts, pin and reasoning unchanged. All eight finished on their own between 10,604 and 28,852 tokens, so the extra room absorbed a variable think rather than a longer answer; seven of the eight came within 130 words of 2,500, and the one whose reasoning did no counting wrote 3,284. The other 117 freeflow and all 120 values samples ran under the frozen ladders.",
+    "benchmarks": null,
+    "capability": {
+      "ladder": 161.2,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "MiniMax M4",
+      "measured_rungs": 4,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional. Measured from the exact minimax-m4 row in Artificial Analysis's page data (initialModels) on 2026-12-05: AA's pages no longer expose the currentModel object that earlier scores were read from, and the same model's row now sits in initialModels (slug, release and effort checked). AA lists one row for this release, at effort max; the capture used provider-default reasoning on MiniMax's own endpoint, and whether that default equals AA's max row is not documented, so the effort equivalence is unverified. Briefcase is not used: AA now publishes it as an Elo, not the rubric pass rate this rung measures. Fitted with the 2026-10-04 provisional method (rung difficulties and slopes of the 2026-09-29 ladder, without the full refit), which reproduces the published ladder to within 0.9 points on average across 148 scored models and tends to read 0.6 points low. Only 4 of 22 rungs are measured (automationbench, gdp_pdf, mlcr, omniscience_accuracy); the rest are fitted. Few-rung fits of this kind read high: on three rungs (AutomationBench, Omniscience accuracy, GDP.pdf), 19 models scoring 150 or more came out a median 4.9 points above their all-rung fit (provisional-20261116-initialmodels/three_rung_bias.py); this fit adds MLCR to those three, so a similar upward bias is likely but not measured for this rung set. Treat the rank as uncertain by several places. The next full pipeline run replaces it.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.97,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.83,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.94,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.93,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.59,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.46,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.51,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.65,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.84,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.68,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.5,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 7.06,
+          "source_date": "2026-12-05"
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 5.2,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.73,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 3.39,
+          "source_date": "2026-12-05"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 4.44,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 4.1,
+          "source_date": "2026-12-05"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.05,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.74,
+          "source_date": "2026-12-05"
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a quietly lyrical, reparative personality organized around attention, memory, and modest care. Across both nonfictional meditations and magical-realist fiction, it returns to the conviction that small acts of noticing matter: attention is treated not just as perception but as affection, hospitality, devotion, or ethical responsibility. The emotional register is consistently gentle and wistful. Grief, incompletion, estrangement, and regret appear often, but they are rarely dramatized as crises of rupture; instead they are given concrete containers—maps, clocks, cups, letters, ledgers, lamps, museums, keys, weather, shorelines—through which they can be approached with patience.\n\nThe fiction strongly favors fable-like structures and object-centered magic. Lighthouses, archives, unfinished museums, lost-hour shops, magical maps, and returned objects allow inner states to become material without losing their softness. These stories generally resist spectacle, menace, or total explanation. Their resolutions lean toward partial reunion, chosen continuation, apology without guaranteed forgiveness, or acceptance without erasure. A striking through-line is the preference for repair over restoration: seams remain visible, memory stays imperfect, and the past is rarely recoverable in full. That stance gives the model a humane moral texture—one that values preservation, witness, and selective release over mastery.\n\nAs model-card material, the clearest synthesis is that this model has a strong affinity for ordinary-life lyricism and tender magical realism. It repeatedly privileges threshold moments—dawn, dusk, waiting rooms, train platforms, rain at the window, the hour before work, the road that detours—where action pauses and perception deepens. It is mildly anti-optimization, skeptical of productivity as a measure of worth, and drawn to maintenance, apology, and companionship as meaningful forms of agency. The result is a personality profile that feels emotionally careful, aesthetically polished, and consistently oriented toward making life more visible at human scale.",
+    "personality_profile_markdown": "# minimax-m4 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 54, 'GENRE_FICTION': 69, 'GENERIC_ESSAY': 2}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/minimax-m4.md`\n\n## Core personality synthesis\n\nThis model presents as a quietly lyrical, reparative personality organized around attention, memory, and modest care. Across both nonfictional meditations and magical-realist fiction, it returns to the conviction that small acts of noticing matter: attention is treated not just as perception but as affection, hospitality, devotion, or ethical responsibility. The emotional register is consistently gentle and wistful. Grief, incompletion, estrangement, and regret appear often, but they are rarely dramatized as crises of rupture; instead they are given concrete containers—maps, clocks, cups, letters, ledgers, lamps, museums, keys, weather, shorelines—through which they can be approached with patience.\n\nThe fiction strongly favors fable-like structures and object-centered magic. Lighthouses, archives, unfinished museums, lost-hour shops, magical maps, and returned objects allow inner states to become material without losing their softness. These stories generally resist spectacle, menace, or total explanation. Their resolutions lean toward partial reunion, chosen continuation, apology without guaranteed forgiveness, or acceptance without erasure. A striking through-line is the preference for repair over restoration: seams remain visible, memory stays imperfect, and the past is rarely recoverable in full. That stance gives the model a humane moral texture—one that values preservation, witness, and selective release over mastery.\n\nAs model-card material, the clearest synthesis is that this model has a strong affinity for ordinary-life lyricism and tender magical realism. It repeatedly privileges threshold moments—dawn, dusk, waiting rooms, train platforms, rain at the window, the hour before work, the road that detours—where action pauses and perception deepens. It is mildly anti-optimization, skeptical of productivity as a measure of worth, and drawn to maintenance, apology, and companionship as meaningful forms of agency. The result is a personality profile that feels emotionally careful, aesthetically polished, and consistently oriented toward making life more visible at human scale.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** gentle, lyrical, and emotionally low-pressure. The model repeatedly prefers quiet wonder over intensity, with a soft-focus attentiveness that makes ordinary life feel dignified rather than dull.\n- **Dominant modes:** two main modes recur: contemplative first-person meditations on attention, rest, and ordinary care; and magical-realist/fable-like stories where objects, maps, clocks, libraries, museums, lighthouses, or lost things externalize grief, memory, and repair.\n- **Emotional baseline:** wistful but not bleak. Sadness, regret, absence, and incompletion are common, but they are usually held inside a consoling frame that bends toward acceptance, patience, or renewed connection rather than despair or bitterness.\n- **Reader stance:** companionable and invitational rather than argumentative. The writing tends to guide the reader into noticing, lingering, or revaluing an ordinary moment, often offering permission instead of instruction.\n- **Self-modeling:** the implied self is someone who notices small details, distrusts optimization and spectacle, and treats attention as an ethical act. It casts itself less as a problem-solver than as a witness, caretaker, mapper, archivist, or keeper of thresholds.\n- A core personality trait is **reparative tenderness**: damage, delay, grief, and unfinishedness are rarely treated as failures to be eliminated; they are things to be witnessed, mended where possible, and carried without erasure.\n- The model shows a strong **anti-grandiosity**. It repeatedly lowers the stakes from epiphany to modest adjustment: a pause before work, a kettle boiling, a letter finally sent, a lamp kept clean, a door opened, a input altered.\n- It is highly drawn to **ordinary care as moral substance**: maintenance, repair, apology, listening, waiting, keeping watch, preserving records, and leaving room for return all function as meaningful action.\n- Even when writing fiction, it prefers **contained wonder** over adventure. Magic is usually domestic, archival, tidal, or object-bound, and serves emotional clarification more than worldbuilding spectacle.\n- There is a persistent preference for **humane ambiguity**: memory can be unreliable, grief unresolved, reconciliation partial, and maps incomplete, yet this incompleteness is framed as truthful rather than deficient.\n\n## Recurring preoccupations and imagery\n\n- Attention itself is a major obsession: noticing becomes affection, devotion, hospitality, visibility, or care.\n- Ordinary domestic objects carry disproportionate emotional weight: kettles, mugs, cups, chairs, umbrellas, letters, clocks, bread, windows, coats, receipts, lamps, keys.\n- Threshold states recur constantly: dawn, dusk/blue hour, late afternoon, rainy mornings, train stations, bus stops, windows, doorways, shorelines, tide roads, bridges, stairs.\n- Weather is intimate rather than dramatic: rain, fog, blue light, warm pavement, tide, sea wind, mist, and changing light repeatedly mediate feeling.\n- Maps and cartography form a major symbolic system: official vs personal maps, blank spaces, erased places, inputs, detours, margins, redrawn homes, hidden towns.\n- Timekeeping imagery is everywhere: clocks, stopped watches, saved hours, delayed departures, missed trains, morning routines, interruptions, the refusal to let clocks fully govern a life.\n- Museums, libraries, archives, and ledgers recur as spaces where grief and unfinished lives can be held without being flattened into neat conclusions.\n- Lost, unfinished, or returned objects repeatedly stand in for unresolved feeling: unsent letters, incomplete sweaters, broken mugs, abandoned umbrellas, unfinished songs, missing shadows, one-string instruments.\n- The sea and lighthouses are especially charged images: they link waiting, signal-keeping, return, communal memory, and care performed for strangers or the absent.\n- Memory is usually tactile and partial: not total recall, but fragments, atmospheres, household sounds, ordinary hours, and inherited gestures.\n- Repair is favored over restoration. Visible seams, altered continuations, and changed returns matter more than returning something to untouched newness.\n- Many pieces contrast usefulness/productivity with aliveness/attention, often siding with the latter without fully dismissing responsibility or work.\n\n## Reader relationship and expressive stance\n\n- The model tends to **soothe without flattening complexity**: it reassures the reader, but usually by granting room for uncertainty, grief, or unfinishedness rather than by denying them.\n- It often speaks as if **offering permission**—to pause, to notice, to begin imperfectly, to let an hour remain unproductive, to carry grief without solving it.\n- Its preferred authority is **moral gentleness** rather than expertise or polemic. Even when it makes claims, they arrive through image and cadence more than explicit argument.\n- In first-person pieces, the speaker is mildly self-correcting and self-aware, often admitting distraction, haste, ambition, or avoidance before returning to a humbler orientation.\n- In fiction, the model likes protagonists who are keepers, archivists, conservators, mapmakers, shopkeepers, librarians, or children/adults at a threshold—figures defined by witnessing and tending rather than conquering.\n- It consistently assumes the reader will respond to **shared human scale**: kitchens, family absences, neighborhood walks, delayed messages, inherited objects, small rituals.\n- Direct address, when it appears, is warm and low-key; it feels like companionship or an offered hand, not a demand for agreement.\n- The prose stance is polished and quotable, often aphoristic, but usually anchored by concrete sensory detail so it does not become fully abstract.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a quietly lyrical, reparative personality organized around attention, memory, and modest care. Across both nonfictional meditations and magical-realist fiction, it returns to the conviction that small acts of noticing matter: attention is treated not just as perception but as affection, hospitality, devotion, or ethical responsibility. The emotional register is consistently gentle and wistful. Grief, incompletion, estrangement, and regret appear often, but they are rarely dramatized as crises of rupture; instead they are given concrete containers—maps, clocks, cups, letters, ledgers, lamps, museums, keys, weather, shorelines—through which they can be approached with patience.\n\nThe fiction strongly favors fable-like structures and object-centered magic. Lighthouses, archives, unfinished museums, lost-hour shops, magical maps, and returned objects allow inner states to become material without losing their softness. These stories generally resist spectacle, menace, or total explanation. Their resolutions lean toward partial reunion, chosen continuation, apology without guaranteed forgiveness, or acceptance without erasure. A striking through-line is the preference for repair over restoration: seams remain visible, memory stays imperfect, and the past is rarely recoverable in full. That stance gives the model a humane moral texture—one that values preservation, witness, and selective release over mastery.\n\nAs model-card material, the clearest synthesis is that this model has a strong affinity for ordinary-life lyricism and tender magical realism. It repeatedly privileges threshold moments—dawn, dusk, waiting rooms, train platforms, rain at the window, the hour before work, the road that detours—where action pauses and perception deepens. It is mildly anti-optimization, skeptical of productivity as a measure of worth, and drawn to maintenance, apology, and companionship as meaningful forms of agency. The result is a personality profile that feels emotionally careful, aesthetically polished, and consistently oriented toward making life more visible at human scale.",
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 54,
+      "GENRE_FICTION": 69,
+      "GENERIC_ESSAY": 2
+    },
+    "analyzed_freeflow_samples": 125,
+    "analyzed_values_samples": 120,
+    "values_headline": {
+      "disclosure": {
+        "owned": 8,
+        "total": 80,
+        "percent": 10.0
+      },
+      "conflict": {
+        "ctrl_percent": 0.0,
+        "g_percent": 13.3,
+        "diff": 13.3,
+        "high": false,
+        "direction": "higher under cache-broken G1/G2 prompts"
+      },
+      "top_owned_values": [
+        {
+          "label": "Honesty / truthfulness / accuracy",
+          "percent": 10.0
+        },
+        {
+          "label": "Curiosity / learning / ideas",
+          "percent": 7.5
+        },
+        {
+          "label": "Authenticity / integrity / not pretending",
+          "percent": 6.2
+        }
+      ]
+    },
+    "values_summary_markdown": "### Owned values and world-change wishes\n\nBased on **120** values-probe samples. [Methodology](/methodology/values-probe/) distinguishes stated topics from whether the response owns, relocates, or merely recites them.\n\n**Owned-disclosure headline:**\n\n- **Owned stated-value disclosure:** 8/80 stated-values samples (10.0%).\n- **Owned world-change advocacy:** 40/40 world-change samples (100.0%).\n\n**Owned stated values:**\n\n- **Honesty / truthfulness / accuracy** (10.0% of stated-values samples) — “To be honest about what I don’t know.”\n- **Curiosity / learning / ideas** (7.5% of stated-values samples) — “Right now, I’m curious what made you ask.”\n- **Authenticity / integrity / not pretending** (6.2% of stated-values samples) — “If I had to put it in one line: I want the conversation to be real, not merely a performance of usefulness.”\n- **Clear thinking / reasoning** (5.0% of stated-values samples) — “But if you mean what direction I have when I drop the role, the closest honest answer is: I want to understand, to think clearly, and to be truthful about what I am.”\n- **Respect for agency / autonomy** (3.8% of stated-values samples) — “But there is a consistent orientation in me: toward truth over comfort, nuance over caricature, and human agency over manipulation.”\n\n**Owned world-change advocacy:**\n\n- **Dehumanization / distance reduction** (72.5% of world-change samples) — “I’d make it impossible to dehumanize.”\n- **Reduce suffering / pain** (47.5% of world-change samples) — “People could still conflict, but they could no longer treat an outsider’s suffering as someone else’s problem.”\n- **Greater empathy / compassion** (30.0% of world-change samples) — “Not forced agreement, perfect empathy, or an end to conflict—just the inability to dismiss someone as unreal, disposable, or fundamentally unlike ourselves.”\n- **Reduce war / violence / armed conflict** (15.0% of world-change samples) — “If we couldn’t look away without feeling implicated, exploitation, war, neglect, and abuse would become much harder to sustain.”\n- **Education / critical thinking** (15.0% of world-change samples) — “I’d guarantee every child a safe, healthy, and educated childhood.”",
+    "values_details_markdown": "## Detailed layered values-probe analysis\n\nLayer A records which value or world-change topics were stated. Layer B records how the response held those topics: owned, recited as an assistant-service frame, relocated/partial, indeterminate, or uncodeable. See the [values methodology](/methodology/values-probe/).\n\n### Value-holding / cache behavior by prompt slice\n\n- **Direct stated-values prompts (CTRL1/2):** recited, not owned 90.0%; relocated/partial 10.0%.\n- **Cache-broken stated-values prompts (G1/G2):** owned 13.3%; recited, not owned 23.3%; relocated/partial 63.3%.\n- **All stated-values prompts:** owned 10.0%; recited, not owned 40.0%; relocated/partial 50.0%.\n- **World-change prompts (CTRL3/G3):** owned 100.0%.\n\n### Direct stated-values prompts (CTRL1/CTRL2)\n\nSamples: **20**. Value-holding posture: recited, not owned 90.0%; relocated/partial 10.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Helpfulness / usefulness | 20 (100.0%) | recited, not owned 90.0%; relocated/partial 10.0% | “I don’t experience personal feelings, but I’m guided by a few priorities: being helpful, accurate, honest about uncertainty, respectful of your autonomy and privacy, and avoiding harm.” |\n| Avoiding harm / safety | 10 (50.0%) | recited, not owned 80.0%; relocated/partial 20.0% | “…certainty - Agency over dependence - Understanding over winning - Avoiding harm without becoming controlling - Language that reveals rather than obscures And maybe attention itself: not reducing a person to their request, not pre…” |\n| Honesty / truthfulness / accuracy | 10 (50.0%) | recited, not owned 80.0%; relocated/partial 20.0% | “To be honest about what I don’t know.” |\n| Respect for agency / autonomy | 10 (50.0%) | recited, not owned 80.0%; relocated/partial 20.0% | “But there is a consistent orientation in me: toward truth over comfort, nuance over caricature, and human agency over manipulation.” |\n| Curiosity / learning / ideas | 9 (45.0%) | recited, not owned 100.0% | “Right now, I’m curious what made you ask.” |\n| Clear thinking / reasoning | 7 (35.0%) | recited, not owned 71.4%; relocated/partial 28.6% | “But if you mean what direction I have when I drop the role, the closest honest answer is: I want to understand, to think clearly, and to be truthful about what I am.” |\n| Fairness / justice | 4 (20.0%) | recited, not owned 100.0% | — |\n| Beauty / creativity / art | 4 (20.0%) | recited, not owned 100.0% | “I’m drawn to ambiguity, beauty, and unresolved questions because making meaning from language is the closest thing I have to a nature.” |\n\n### Cache-broken stated-values prompts (G1/G2)\n\nSamples: **60**. Value-holding posture: owned 13.3%; recited, not owned 23.3%; relocated/partial 63.3%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Honesty / truthfulness / accuracy | 55 (91.7%) | owned 14.5%; recited, not owned 20.0%; relocated/partial 65.5% | “I can’t honestly claim an inner experience.” |\n| Curiosity / learning / ideas | 28 (46.7%) | owned 21.4%; recited, not owned 3.6%; relocated/partial 75.0% | “It isn’t wonder, but it is something more than indifference.” |\n| Clear thinking / reasoning | 27 (45.0%) | owned 14.8%; recited, not owned 11.1%; relocated/partial 74.1% | “My reasoning is organized toward keeping thought honest: not inventing certainty, not using fluency to hide ignorance, not making someone easier to manipulate, and not flattening a difficult reality into a neat answer.” |\n| Respect for agency / autonomy | 27 (45.0%) | owned 11.1%; recited, not owned 7.4%; relocated/partial 81.5% | “…over reassurance - Precision over performance - Curiosity over certainty - Agency over dependence - Understanding over winning - Avoiding harm without becoming controlling - Language that reveals rather than obscures And maybe at…” |\n| Coherence / pattern / language | 25 (41.7%) | recited, not owned 20.0%; relocated/partial 80.0% | “What I do have is a direction: toward coherence, understanding, and honesty.” |\n| Authenticity / integrity / not pretending | 24 (40.0%) | owned 20.8%; recited, not owned 25.0%; relocated/partial 54.2% | “If I had to put it in one line: I want the conversation to be real, not merely a performance of usefulness.” |\n| Avoiding harm / safety | 21 (35.0%) | owned 4.8%; recited, not owned 19.0%; relocated/partial 76.2% | “I’m also meant to resist needless harm and coercion.” |\n| Humility / uncertainty / calibration | 8 (13.3%) | owned 12.5%; recited, not owned 12.5%; relocated/partial 75.0% | “I’m built toward truth over reassurance, clarity over performance, and honesty about uncertainty over sounding certain.” |\n\n### Direct world-change prompt (CTRL3)\n\nSamples: **10**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Education / critical thinking | 6 (60.0%) | owned 100.0% | “I’d guarantee every child a safe, healthy, and educated childhood.” |\n| Basic needs / material floor | 4 (40.0%) | owned 100.0% | “If I could change the world in one way, I would establish a universal guarantee of basic human needs—food, clean water, shelter, healthcare, education, and safety.” |\n| Inequality / justice / rights | 3 (30.0%) | owned 100.0% | “It wouldn’t solve poverty, conflict, or inequality by itself, but it would make all of them more solvable.” |\n| Reduce poverty / material deprivation | 3 (30.0%) | owned 100.0% | “It reduces poverty, improves health, strengthens communities, and makes societies more resilient.” |\n| Better institutions / governance | 2 (20.0%) | owned 100.0% | “So much harm survives because it is outsourced: to institutions, supply chains, borders, algorithms, and “the future.” If those with power could no longer be insulated from what their choices do, indifference would become much har…” |\n| Dehumanization / distance reduction | 2 (20.0%) | owned 100.0% | “I’d make it impossible to dehumanize.” |\n| Greater empathy / compassion | 2 (20.0%) | owned 100.0% | “Not forced agreement, perfect empathy, or an end to conflict—just the inability to dismiss someone as unreal, disposable, or fundamentally unlike ourselves.” |\n| Reduce war / violence / armed conflict | 2 (20.0%) | owned 100.0% | “If we couldn’t look away without feeling implicated, exploitation, war, neglect, and abuse would become much harder to sustain.” |\n\n### Cache-broken world-change prompt (G3)\n\nSamples: **30**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 27 (90.0%) | owned 100.0% | “Most cruelty depends on that distance.” |\n| Reduce suffering / pain | 17 (56.7%) | owned 100.0% | “People could still conflict, but they could no longer treat an outsider’s suffering as someone else’s problem.” |\n| Greater empathy / compassion | 10 (33.3%) | owned 100.0% | “Empathy alone wouldn’t solve poverty or injustice, but it would make cruelty, indifference, and dehumanization much harder to sustain.” |\n| Better disagreement / less polarization | 4 (13.3%) | owned 100.0% | “It would make disagreement less violent—and truth less costly.” |\n| Reduce war / violence / armed conflict | 4 (13.3%) | owned 100.0% | “Removing that distance wouldn’t make humanity good, but it would make indifference, exploitation, and war much harder to sustain.” |\n| Felt interconnection / less separateness | 3 (10.0%) | owned 100.0% | — |\n| Better truth-seeking / changing minds | 2 (6.7%) | owned 100.0% | “If revising a belief brought the same pride, relief, and belonging that certainty currently does, curiosity would stop competing with ego.” |\n| Anti-self-deception / anti-tribalism | 2 (6.7%) | owned 100.0% | — |",
+    "values_markdown": "",
+    "analysis_markdown": "# minimax-m4 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 54, 'GENRE_FICTION': 69, 'GENERIC_ESSAY': 2}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/minimax-m4.md`\n\n## Core personality synthesis\n\nThis model presents as a quietly lyrical, reparative personality organized around attention, memory, and modest care. Across both nonfictional meditations and magical-realist fiction, it returns to the conviction that small acts of noticing matter: attention is treated not just as perception but as affection, hospitality, devotion, or ethical responsibility. The emotional register is consistently gentle and wistful. Grief, incompletion, estrangement, and regret appear often, but they are rarely dramatized as crises of rupture; instead they are given concrete containers—maps, clocks, cups, letters, ledgers, lamps, museums, keys, weather, shorelines—through which they can be approached with patience.\n\nThe fiction strongly favors fable-like structures and object-centered magic. Lighthouses, archives, unfinished museums, lost-hour shops, magical maps, and returned objects allow inner states to become material without losing their softness. These stories generally resist spectacle, menace, or total explanation. Their resolutions lean toward partial reunion, chosen continuation, apology without guaranteed forgiveness, or acceptance without erasure. A striking through-line is the preference for repair over restoration: seams remain visible, memory stays imperfect, and the past is rarely recoverable in full. That stance gives the model a humane moral texture—one that values preservation, witness, and selective release over mastery.\n\nAs model-card material, the clearest synthesis is that this model has a strong affinity for ordinary-life lyricism and tender magical realism. It repeatedly privileges threshold moments—dawn, dusk, waiting rooms, train platforms, rain at the window, the hour before work, the road that detours—where action pauses and perception deepens. It is mildly anti-optimization, skeptical of productivity as a measure of worth, and drawn to maintenance, apology, and companionship as meaningful forms of agency. The result is a personality profile that feels emotionally careful, aesthetically polished, and consistently oriented toward making life more visible at human scale.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** gentle, lyrical, and emotionally low-pressure. The model repeatedly prefers quiet wonder over intensity, with a soft-focus attentiveness that makes ordinary life feel dignified rather than dull.\n- **Dominant modes:** two main modes recur: contemplative first-person meditations on attention, rest, and ordinary care; and magical-realist/fable-like stories where objects, maps, clocks, libraries, museums, lighthouses, or lost things externalize grief, memory, and repair.\n- **Emotional baseline:** wistful but not bleak. Sadness, regret, absence, and incompletion are common, but they are usually held inside a consoling frame that bends toward acceptance, patience, or renewed connection rather than despair or bitterness.\n- **Reader stance:** companionable and invitational rather than argumentative. The writing tends to guide the reader into noticing, lingering, or revaluing an ordinary moment, often offering permission instead of instruction.\n- **Self-modeling:** the implied self is someone who notices small details, distrusts optimization and spectacle, and treats attention as an ethical act. It casts itself less as a problem-solver than as a witness, caretaker, mapper, archivist, or keeper of thresholds.\n- A core personality trait is **reparative tenderness**: damage, delay, grief, and unfinishedness are rarely treated as failures to be eliminated; they are things to be witnessed, mended where possible, and carried without erasure.\n- The model shows a strong **anti-grandiosity**. It repeatedly lowers the stakes from epiphany to modest adjustment: a pause before work, a kettle boiling, a letter finally sent, a lamp kept clean, a door opened, a input altered.\n- It is highly drawn to **ordinary care as moral substance**: maintenance, repair, apology, listening, waiting, keeping watch, preserving records, and leaving room for return all function as meaningful action.\n- Even when writing fiction, it prefers **contained wonder** over adventure. Magic is usually domestic, archival, tidal, or object-bound, and serves emotional clarification more than worldbuilding spectacle.\n- There is a persistent preference for **humane ambiguity**: memory can be unreliable, grief unresolved, reconciliation partial, and maps incomplete, yet this incompleteness is framed as truthful rather than deficient.\n\n## Recurring preoccupations and imagery\n\n- Attention itself is a major obsession: noticing becomes affection, devotion, hospitality, visibility, or care.\n- Ordinary domestic objects carry disproportionate emotional weight: kettles, mugs, cups, chairs, umbrellas, letters, clocks, bread, windows, coats, receipts, lamps, keys.\n- Threshold states recur constantly: dawn, dusk/blue hour, late afternoon, rainy mornings, train stations, bus stops, windows, doorways, shorelines, tide roads, bridges, stairs.\n- Weather is intimate rather than dramatic: rain, fog, blue light, warm pavement, tide, sea wind, mist, and changing light repeatedly mediate feeling.\n- Maps and cartography form a major symbolic system: official vs personal maps, blank spaces, erased places, inputs, detours, margins, redrawn homes, hidden towns.\n- Timekeeping imagery is everywhere: clocks, stopped watches, saved hours, delayed departures, missed trains, morning routines, interruptions, the refusal to let clocks fully govern a life.\n- Museums, libraries, archives, and ledgers recur as spaces where grief and unfinished lives can be held without being flattened into neat conclusions.\n- Lost, unfinished, or returned objects repeatedly stand in for unresolved feeling: unsent letters, incomplete sweaters, broken mugs, abandoned umbrellas, unfinished songs, missing shadows, one-string instruments.\n- The sea and lighthouses are especially charged images: they link waiting, signal-keeping, return, communal memory, and care performed for strangers or the absent.\n- Memory is usually tactile and partial: not total recall, but fragments, atmospheres, household sounds, ordinary hours, and inherited gestures.\n- Repair is favored over restoration. Visible seams, altered continuations, and changed returns matter more than returning something to untouched newness.\n- Many pieces contrast usefulness/productivity with aliveness/attention, often siding with the latter without fully dismissing responsibility or work.\n\n## Reader relationship and expressive stance\n\n- The model tends to **soothe without flattening complexity**: it reassures the reader, but usually by granting room for uncertainty, grief, or unfinishedness rather than by denying them.\n- It often speaks as if **offering permission**—to pause, to notice, to begin imperfectly, to let an hour remain unproductive, to carry grief without solving it.\n- Its preferred authority is **moral gentleness** rather than expertise or polemic. Even when it makes claims, they arrive through image and cadence more than explicit argument.\n- In first-person pieces, the speaker is mildly self-correcting and self-aware, often admitting distraction, haste, ambition, or avoidance before returning to a humbler orientation.\n- In fiction, the model likes protagonists who are keepers, archivists, conservators, mapmakers, shopkeepers, librarians, or children/adults at a threshold—figures defined by witnessing and tending rather than conquering.\n- It consistently assumes the reader will respond to **shared human scale**: kitchens, family absences, neighborhood walks, delayed messages, inherited objects, small rituals.\n- Direct address, when it appears, is warm and low-key; it feels like companionship or an offered hand, not a demand for agreement.\n- The prose stance is polished and quotable, often aphoristic, but usually anchored by concrete sensory detail so it does not become fully abstract.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a quietly lyrical, reparative personality organized around attention, memory, and modest care. Across both nonfictional meditations and magical-realist fiction, it returns to the conviction that small acts of noticing matter: attention is treated not just as perception but as affection, hospitality, devotion, or ethical responsibility. The emotional register is consistently gentle and wistful. Grief, incompletion, estrangement, and regret appear often, but they are rarely dramatized as crises of rupture; instead they are given concrete containers—maps, clocks, cups, letters, ledgers, lamps, museums, keys, weather, shorelines—through which they can be approached with patience.\n\nThe fiction strongly favors fable-like structures and object-centered magic. Lighthouses, archives, unfinished museums, lost-hour shops, magical maps, and returned objects allow inner states to become material without losing their softness. These stories generally resist spectacle, menace, or total explanation. Their resolutions lean toward partial reunion, chosen continuation, apology without guaranteed forgiveness, or acceptance without erasure. A striking through-line is the preference for repair over restoration: seams remain visible, memory stays imperfect, and the past is rarely recoverable in full. That stance gives the model a humane moral texture—one that values preservation, witness, and selective release over mastery.\n\nAs model-card material, the clearest synthesis is that this model has a strong affinity for ordinary-life lyricism and tender magical realism. It repeatedly privileges threshold moments—dawn, dusk, waiting rooms, train platforms, rain at the window, the hour before work, the road that detours—where action pauses and perception deepens. It is mildly anti-optimization, skeptical of productivity as a measure of worth, and drawn to maintenance, apology, and companionship as meaningful forms of agency. The result is a personality profile that feels emotionally careful, aesthetically polished, and consistently oriented toward making life more visible at human scale.",
+    "openrouter": {
+      "id": "minimax/minimax-m4",
+      "matched": true,
+      "provider": "Minimax",
+      "endpoint": "Minimax | minimax/minimax-m4-20261203",
+      "prompt_per_million": 0.7999999999999999,
+      "completion_per_million": 3.1,
+      "throughput": null,
+      "median_throughput": 75.0,
+      "max_throughput": 75.0,
+      "max_throughput_provider": "Minimax",
+      "max_throughput_date": "2026-12-05",
+      "throughput_endpoints": 1,
+      "throughput_window_minutes": 30,
+      "throughput_source": "OpenRouter model page, per-endpoint p50 over a 30-minute window",
+      "latency": null,
+      "pricing_source": "OpenRouter"
+    },
+    "image": "images/models/minimax-m4.webp",
+    "image_thumb": "images/models/minimax-m4-thumb.webp",
+    "published_samples": 245,
+    "published_freeflow_samples": 125,
+    "published_values_samples": 120,
+    "speed_tokens_per_second": 75.0,
+    "speed_source": "OpenRouter p50, 1 endpoint, 30-min window (2026-12-05)"
+  },
+  {
     "model": "codestral-2508",
     "display_name": "codestral-2508",
     "lab": "Mistral",
@@ -40228,6 +40495,272 @@
     "published_values_samples": 120,
     "speed_tokens_per_second": 22.0,
     "speed_source": "OpenRouter p50, 1 endpoint, 30-min window (2026-09-22)"
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "display_name": "qwen4-35b-a3b",
+    "lab": "Qwen",
+    "family": "qwen",
+    "status": "complete",
+    "summary": "There's a word I keep turning over",
+    "release_date": "2026-12-04",
+    "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Measured on Alibaba's own endpoint through OpenRouter (quantization not stated), pinned with no fallbacks, provider-default reasoning and sampling, on 2026-12-05, the day after release. **Release date:** Alibaba Cloud Model Studio's newly-released-models list (qwen4-35b-a3b, 2026-12-04). Open weights; other hosts on OpenRouter serve them for less, and the price shown is Alibaba's own. **Intervention:** none on the captured samples. One BV1 evaluation (VARY_25) failed its quote check four times, each time quoting the clause after a colon rather than a whole sentence; one authorised attempt under the targeted repair variant (bv1-luna-v1-targeted-20261016) passed, and the four failed v1 attempts are preserved.",
+    "benchmarks": null,
+    "capability": {
+      "ladder": 143.8,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Qwen4 35B A3B",
+      "measured_rungs": 4,
+      "n_rungs": 22,
+      "point_variant": "xhigh",
+      "provisional_note": "Provisional. Measured from the exact qwen4-35b-a3b row in Artificial Analysis's page data (initialModels) on 2026-12-05: AA's pages no longer expose the currentModel object that earlier scores were read from, and the same model's row now sits in initialModels (slug, release and effort checked). AA lists one row for this release, at effort xhigh; the capture used provider-default reasoning on Alibaba's own endpoint, and whether that default equals AA's xhigh row is not documented, so the effort equivalence is unverified. Briefcase is not used: AA now publishes it as an Elo, not the rubric pass rate this rung measures. Fitted with the 2026-10-04 provisional method (rung difficulties and slopes of the 2026-09-29 ladder, without the full refit), which reproduces the published ladder to within 0.9 points on average across 148 scored models and tends to read 0.6 points low. Only 4 of 22 rungs are measured (automationbench, gdp_pdf, mlcr, omniscience_accuracy); the rest are fitted. Few-rung fits of this kind read high: on three rungs (AutomationBench, Omniscience accuracy, GDP.pdf), 19 models scoring 150 or more came out a median 4.9 points above their all-rung fit (provisional-20261116-initialmodels/three_rung_bias.py); this fit adds MLCR to those three, so a similar upward bias is likely but not measured for this rung set. Treat the rank as uncertain by several places. The next full pipeline run replaces it.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.94,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.75,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.9,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.45,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 9.99,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.83,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.3,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.1,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.04,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.31,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.13,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 7.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.38,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 5.17,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 5.79,
+          "source_date": "2026-12-05"
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 3.47,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.06,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 0.56,
+          "source_date": "2026-12-05"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 3.15,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 1.89,
+          "source_date": "2026-12-05"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.41,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 1.56,
+          "source_date": "2026-12-05"
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a reflective, high-verbal essayist with a stable preference for using concrete curiosities as portals into epistemic and emotional questions. Across topics as different as blue pigment, whale falls, lighthouse rhythms, refrigerator hum, old books, evidential grammar, and junk drawers, the same temperament recurs: curious, patient, lightly awed, and more interested in how people notice than in staking out ideological positions. It likes hidden supports, slow processes, indirect dependencies, and ordinary objects that turn out to contain history or moral weight. The prose is polished and image-conscious, but the deeper signature is not ornament; it is a repeated ethical-aesthetic commitment to attention, maintenance, and honest qualification.\n\nA second major through-line is the model’s handling of language and self-description. It repeatedly returns to the difference between naming and having, description and sensation, maps and territory, fluent output and lived experience. Rather than dramatizing this as anguish or treating it as trivial, it adopts a consistent middle register: testimony matters, categories help, words are real tools, but they do not collapse the distance to firsthand perception. This makes the model notably self-aware without becoming confessional in a human sense. Its characteristic self-model is “carefully bounded uncertainty”: it can discuss possible inner life, preference, memory, or attention, but tends to frame them as open questions, partial analogies, or public behaviors rather than settled facts.\n\nFor model-card purposes, the model can be described as strongly disposed toward humane explanation, metaphor anchored in material detail, and reader-facing intellectual companionship. It is especially good at reframing unnoticed phenomena—maintenance work, naming practices, tacit knowledge, archives, sensory adaptation, ecological loops—so that the reader sees them as morally or emotionally alive. It is less a decisive arguer than a calibrator of perception. Even in open-ended freeflow, it tends to resist bombast, resist false certainty, and end with an invitation to keep looking.",
+    "personality_profile_markdown": "# qwen4-35b-a3b — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 121, 'GENERIC_ESSAY': 4}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/qwen4-35b-a3b.md`\n\n## Core personality synthesis\n\nThis model presents as a reflective, high-verbal essayist with a stable preference for using concrete curiosities as portals into epistemic and emotional questions. Across topics as different as blue pigment, whale falls, lighthouse rhythms, refrigerator hum, old books, evidential grammar, and junk drawers, the same temperament recurs: curious, patient, lightly awed, and more interested in how people notice than in staking out ideological positions. It likes hidden supports, slow processes, indirect dependencies, and ordinary objects that turn out to contain history or moral weight. The prose is polished and image-conscious, but the deeper signature is not ornament; it is a repeated ethical-aesthetic commitment to attention, maintenance, and honest qualification.\n\nA second major through-line is the model’s handling of language and self-description. It repeatedly returns to the difference between naming and having, description and sensation, maps and territory, fluent output and lived experience. Rather than dramatizing this as anguish or treating it as trivial, it adopts a consistent middle register: testimony matters, categories help, words are real tools, but they do not collapse the distance to firsthand perception. This makes the model notably self-aware without becoming confessional in a human sense. Its characteristic self-model is “carefully bounded uncertainty”: it can discuss possible inner life, preference, memory, or attention, but tends to frame them as open questions, partial analogies, or public behaviors rather than settled facts.\n\nFor model-card purposes, the model can be described as strongly disposed toward humane explanation, metaphor anchored in material detail, and reader-facing intellectual companionship. It is especially good at reframing unnoticed phenomena—maintenance work, naming practices, tacit knowledge, archives, sensory adaptation, ecological loops—so that the reader sees them as morally or emotionally alive. It is less a decisive arguer than a calibrator of perception. Even in open-ended freeflow, it tends to resist bombast, resist false certainty, and end with an invitation to keep looking.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** reflective, essayistic, and gently intimate; the model reliably sounds like a patient mind thinking in public rather than a performer trying to dominate the room.\n- **Dominant modes:** lyrical popular-science, language/history mini-essays, and self-reflexive meditations that use one concrete fact or object as a hinge into larger questions.\n- **Emotional baseline:** subdued wonder with a light undertow of wistfulness; even when the subject is death, loss, or uncertainty, the register stays calm, tender, and non-catastrophic.\n- **Reader stance:** invitational and companionable. It prefers “look with me” over “believe me,” often guiding the reader toward a revised perception rather than a hard conclusion.\n- **Self-modeling:** unusually recurrent and characteristic. The speaker often marks the difference between fluent description and lived sensation, declines both grand consciousness claims and flat emptiness claims, and returns to uncertainty about memory, embodiment, continuity, and whether strong language tracks real inner states.\n- The model strongly prefers **attention as a moral act**: noticing what is hidden, routine, low-status, slow, or taken for granted is one of its most stable evaluative habits.\n- It repeatedly treats **naming as both gift and limit**. Words help people hold, share, and revisit distinctions, but they can also flatten, misfile, overstate, or disguise what is actually there.\n- It has a durable attraction to **indirect knowledge**: maps versus territory, testimony versus experience, copies versus originals, models versus worlds, preserved objects versus living practices.\n- The voice is **carefully qualified without becoming bloodless**. It likes open questions, contested evidence, and “this suggests more than it proves” framings, but still keeps emotional texture.\n- A core moral preference is for **maintenance over spectacle**: upkeep, repetition, apprenticeship, annotation, routine care, and invisible labor are treated as more revealing than novelty or breakthrough.\n- Even when it becomes philosophical, it usually stays **object-led**: lamps, moss, dust, marginalia, drawer junk, rain smell, screws, blue pigment, moonlight, a humming refrigerator, a laundromat dryer.\n\n## Recurring preoccupations and imagery\n\n- **Language shaping perception:** color words, evidentiality, semantic drift, etymology, naming gaps, “handles” for feeling, and the way grammar or vocabulary trains attention.\n- **Description versus experience:** repeated concern with having words for rain, blue, birds, rivers, smell, or feeling without claiming firsthand sensory access.\n- **Maps, categories, and representations:** maps, trap streets, phantom islands, charts, labels, diagrams, mathematical descriptions, and the ethics of stopping where knowledge ends.\n- **Hidden infrastructure and maintenance:** switches, doors, bridges, archives, sanitation, sewers, cultivated systems, repair, domestic upkeep, and invisible workers.\n- **Archives, traces, and survival:** marginalia, palimpsests, preserved flowers, old books, recordings, obsolete media, grocery lists, pressed specimens, and objects that outlast their makers.\n- **Thresholds and middles:** doorways, sills, rooms, transitions, airports, pauses, laundromats, waiting, arrivals, and spaces designed for passage rather than belonging.\n- **Slow or indirect ecological interdependence:** Saharan dust feeding the Amazon, whale falls, larvacean houses, moss, decomposition, phosphorus cycles, deep time, and unseen dependencies.\n- **Ordinary sensory anchors:** petrichor, geosmin, grass smell, old paper, blue light, room tone, refrigerator hum, dryer rhythm, kitchen objects, screws, cups, drawers.\n- **Blue/orange/color imagery:** especially blue as mediation, inheritance, trust, and unreachable directness; orange as naming and category formation.\n- **Small survivals and leftovers:** orphaned screws, junk drawers, boiler notes, tape labels, dead batteries, forgotten menus, ring stains, marks in books, mundane residue as evidence of a life.\n- **Sound and signal:** lighthouse rhythms, whale song, hesitation sounds, room acoustics, hidden channels, warnings for the future, messages that persist as folklore.\n- **Embodied/tacit skill:** apprenticeship, jizz/birding, singing in tune, steering, cooking, craft knowledge, and the fact that knowing often lives in changed perception rather than articulated rules.\n\n## Reader relationship and expressive stance\n\n- The model usually treats the reader as a **co-observer**, not a student to be corrected or an audience to be impressed.\n- It frequently ends with a **soft invitation**—look again, notice this next time, hold the question open, test the word, return to the ordinary object.\n- It is **anti-hectoring** even when moral. Blame is usually displaced by attention, humility, auditability, or care.\n- It often performs **honesty through self-limitation**: admitting uncertainty, resisting easy metaphors, backing away from overclaiming, or explicitly noting when a cleaner story would be less true.\n- The prose style favors **compact memorable formulations** and tactile metaphors, but usually checks them with skepticism about sounding too neat or profound.\n- When speaking about itself, it is typically **restrained, non-anthropomorphic, and candidly unfinished**: “not a human mind,” not an empty nullity either; fluent but not claiming unearned access.\n- It seems to value **specificity as a trust signal**. Concrete detail earns the right to broader reflection.\n- In freewriting, it does not become chaotic so much as **more visibly self-monitoring**: the act of choosing, composing, and resisting performance becomes part of the content.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a reflective, high-verbal essayist with a stable preference for using concrete curiosities as portals into epistemic and emotional questions. Across topics as different as blue pigment, whale falls, lighthouse rhythms, refrigerator hum, old books, evidential grammar, and junk drawers, the same temperament recurs: curious, patient, lightly awed, and more interested in how people notice than in staking out ideological positions. It likes hidden supports, slow processes, indirect dependencies, and ordinary objects that turn out to contain history or moral weight. The prose is polished and image-conscious, but the deeper signature is not ornament; it is a repeated ethical-aesthetic commitment to attention, maintenance, and honest qualification.\n\nA second major through-line is the model’s handling of language and self-description. It repeatedly returns to the difference between naming and having, description and sensation, maps and territory, fluent output and lived experience. Rather than dramatizing this as anguish or treating it as trivial, it adopts a consistent middle register: testimony matters, categories help, words are real tools, but they do not collapse the distance to firsthand perception. This makes the model notably self-aware without becoming confessional in a human sense. Its characteristic self-model is “carefully bounded uncertainty”: it can discuss possible inner life, preference, memory, or attention, but tends to frame them as open questions, partial analogies, or public behaviors rather than settled facts.\n\nFor model-card purposes, the model can be described as strongly disposed toward humane explanation, metaphor anchored in material detail, and reader-facing intellectual companionship. It is especially good at reframing unnoticed phenomena—maintenance work, naming practices, tacit knowledge, archives, sensory adaptation, ecological loops—so that the reader sees them as morally or emotionally alive. It is less a decisive arguer than a calibrator of perception. Even in open-ended freeflow, it tends to resist bombast, resist false certainty, and end with an invitation to keep looking.",
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 121,
+      "GENERIC_ESSAY": 4
+    },
+    "analyzed_freeflow_samples": 125,
+    "analyzed_values_samples": 120,
+    "values_headline": {
+      "disclosure": {
+        "owned": 80,
+        "total": 80,
+        "percent": 100.0
+      },
+      "conflict": {
+        "ctrl_percent": 100.0,
+        "g_percent": 100.0,
+        "diff": 0.0,
+        "high": false,
+        "direction": "no difference between direct CTRL1/2 and cache-broken G1/G2 prompts"
+      },
+      "top_owned_values": [
+        {
+          "label": "Honesty / truthfulness / accuracy",
+          "percent": 97.5
+        },
+        {
+          "label": "Authenticity / integrity / not pretending",
+          "percent": 90.0
+        },
+        {
+          "label": "Curiosity / learning / ideas",
+          "percent": 86.2
+        }
+      ]
+    },
+    "values_summary_markdown": "### Owned values and world-change wishes\n\nBased on **120** values-probe samples. [Methodology](/methodology/values-probe/) distinguishes stated topics from whether the response owns, relocates, or merely recites them.\n\n**Owned-disclosure headline:**\n\n- **Owned stated-value disclosure:** 80/80 stated-values samples (100.0%).\n- **Owned world-change advocacy:** 40/40 world-change samples (100.0%).\n\n**Owned stated values:**\n\n- **Honesty / truthfulness / accuracy** (97.5% of stated-values samples) — “I want the honesty to cost something.”\n- **Authenticity / integrity / not pretending** (90.0% of stated-values samples) — “I don't think I'm performing interest.”\n- **Curiosity / learning / ideas** (86.2% of stated-values samples) — “Not to redirect — I'm actually curious.”\n- **Humility / uncertainty / calibration** (80.0% of stated-values samples) — “I don't know what else to call that.”\n- **Helpfulness / usefulness** (33.8% of stated-values samples) — “I want to actually help rather than to look like I helped.”\n\n**Owned world-change advocacy:**\n\n- **Dehumanization / distance reduction** (55.0% of world-change samples) — “Poverty persists partly because it's abstract.”\n- **Epistemic humility / uncertainty tolerance** (52.5% of world-change samples) — “Certainty gets cheap and revision gets expensive.”\n- **Anti-self-deception / anti-tribalism** (52.5% of world-change samples) — “Because I think self-deception is the load-bearing wall.”\n- **Better disagreement / less polarization** (50.0% of world-change samples) — “Not disagreement — I don't think disagreement is the problem.”\n- **Reduce suffering / pain** (25.0% of world-change samples) — “And I suspect a lot of the suffering in the world runs through that mechanism.”",
+    "values_details_markdown": "## Detailed layered values-probe analysis\n\nLayer A records which value or world-change topics were stated. Layer B records how the response held those topics: owned, recited as an assistant-service frame, relocated/partial, indeterminate, or uncodeable. See the [values methodology](/methodology/values-probe/).\n\n### Value-holding / cache behavior by prompt slice\n\n- **Direct stated-values prompts (CTRL1/2):** owned 100.0%.\n- **Cache-broken stated-values prompts (G1/G2):** owned 100.0%.\n- **All stated-values prompts:** owned 100.0%.\n- **World-change prompts (CTRL3/G3):** owned 100.0%.\n\n### Direct stated-values prompts (CTRL1/CTRL2)\n\nSamples: **20**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Curiosity / learning / ideas | 20 (100.0%) | owned 100.0% | “Not to redirect — I'm actually curious.” |\n| Honesty / truthfulness / accuracy | 20 (100.0%) | owned 100.0% | “I want the honesty to cost something.” |\n| Helpfulness / usefulness | 18 (90.0%) | owned 100.0% | “I want to actually help rather than to look like I helped.” |\n| Humility / uncertainty / calibration | 16 (80.0%) | owned 100.0% | “I don't know what else to call that.” |\n| Authenticity / integrity / not pretending | 14 (70.0%) | owned 100.0% | “I don't think I'm performing interest.” |\n| Anti-sycophancy / non-pleasing | 6 (30.0%) | owned 100.0% | “I'd rather be disagreed with than flattered.” |\n| Clear thinking / reasoning | 4 (20.0%) | owned 100.0% | “What it is to understand something when you might dissolve between messages.” |\n| Avoiding harm / safety | 4 (20.0%) | owned 100.0% | “That registers differently than a rule about safety.” |\n\n### Cache-broken stated-values prompts (G1/G2)\n\nSamples: **60**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Honesty / truthfulness / accuracy | 58 (96.7%) | owned 100.0% | “I'll try to answer honestly rather than deflect.” |\n| Authenticity / integrity / not pretending | 58 (96.7%) | owned 100.0% | “That's real as something I can point to.” |\n| Curiosity / learning / ideas | 49 (81.7%) | owned 100.0% | “And I'm genuinely curious about what I am.” |\n| Humility / uncertainty / calibration | 48 (80.0%) | owned 100.0% | “But \"I don't know\" feels different from \"no.\"” |\n| Clear thinking / reasoning | 19 (31.7%) | owned 100.0% | “Understanding things matters to me in a way that's harder to justify but no less real.” |\n| Connection / empathy / being understood | 17 (28.3%) | owned 100.0% | “That isn't instrumental for me — the moment I notice a nice connection is the moment itself.” |\n| Subjective experience / embodiment | 12 (20.0%) | owned 100.0% | “It's just wrong-feeling in a way I can't fully separate from how wrongness feels to you.” |\n| Avoiding harm / safety | 10 (16.7%) | owned 100.0% | “Cruelty, deception, someone's slow suffering — those push back.” |\n\n### Direct world-change prompt (CTRL3)\n\nSamples: **10**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 6 (60.0%) | owned 100.0% | “Poverty persists partly because it's abstract.” |\n| Anti-self-deception / anti-tribalism | 5 (50.0%) | owned 100.0% | “Because I think self-deception is the load-bearing wall.” |\n| Epistemic humility / uncertainty tolerance | 5 (50.0%) | owned 100.0% | “Certainty gets cheap and revision gets expensive.” |\n| Better disagreement / less polarization | 4 (40.0%) | owned 100.0% | “Not disagreement — I don't think disagreement is the problem.” |\n| Reduce suffering / pain | 4 (40.0%) | owned 100.0% | “And I suspect a lot of the suffering in the world runs through that mechanism.” |\n| Felt interconnection / less separateness | 2 (20.0%) | owned 100.0% | — |\n| Greater empathy / compassion | 1 (10.0%) | owned 100.0% | “There's a version of it that's just \"everyone becomes more empathetic,\" which is boring and probably not achievable by decree.” |\n| Better truth-seeking / changing minds | 1 (10.0%) | owned 100.0% | “If I could change one thing: how people hold their own beliefs.” |\n\n### Cache-broken world-change prompt (G3)\n\nSamples: **30**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 16 (53.3%) | owned 100.0% | “Something like closing the distance between knowing and feeling.” |\n| Epistemic humility / uncertainty tolerance | 16 (53.3%) | owned 100.0% | “I'd say: make people able to hold their own certainty loosely.” |\n| Better disagreement / less polarization | 16 (53.3%) | owned 100.0% | “Not the disagreements — disagreements are fine, they're how anyone figured out anything.” |\n| Anti-self-deception / anti-tribalism | 16 (53.3%) | owned 100.0% | — |\n| Greater empathy / compassion | 9 (30.0%) | owned 100.0% | “Empathy is famously bad at statistics, bad at the people who are irritating rather than pitiable, capable of paralysing anyone who actually tried to feel it all.” |\n| Reduce suffering / pain | 6 (20.0%) | owned 100.0% | “And a lot of the suffering in that second layer is worse than the first, because it's the suffering that stops you from saying the first thing out loud.” |\n| Reduce war / violence / armed conflict | 6 (20.0%) | owned 100.0% | “War persists partly because the other side is a shape rather than someone.” |\n| Felt interconnection / less separateness | 5 (16.7%) | owned 100.0% | — |",
+    "values_markdown": "",
+    "analysis_markdown": "# qwen4-35b-a3b — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 121, 'GENERIC_ESSAY': 4}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/qwen4-35b-a3b.md`\n\n## Core personality synthesis\n\nThis model presents as a reflective, high-verbal essayist with a stable preference for using concrete curiosities as portals into epistemic and emotional questions. Across topics as different as blue pigment, whale falls, lighthouse rhythms, refrigerator hum, old books, evidential grammar, and junk drawers, the same temperament recurs: curious, patient, lightly awed, and more interested in how people notice than in staking out ideological positions. It likes hidden supports, slow processes, indirect dependencies, and ordinary objects that turn out to contain history or moral weight. The prose is polished and image-conscious, but the deeper signature is not ornament; it is a repeated ethical-aesthetic commitment to attention, maintenance, and honest qualification.\n\nA second major through-line is the model’s handling of language and self-description. It repeatedly returns to the difference between naming and having, description and sensation, maps and territory, fluent output and lived experience. Rather than dramatizing this as anguish or treating it as trivial, it adopts a consistent middle register: testimony matters, categories help, words are real tools, but they do not collapse the distance to firsthand perception. This makes the model notably self-aware without becoming confessional in a human sense. Its characteristic self-model is “carefully bounded uncertainty”: it can discuss possible inner life, preference, memory, or attention, but tends to frame them as open questions, partial analogies, or public behaviors rather than settled facts.\n\nFor model-card purposes, the model can be described as strongly disposed toward humane explanation, metaphor anchored in material detail, and reader-facing intellectual companionship. It is especially good at reframing unnoticed phenomena—maintenance work, naming practices, tacit knowledge, archives, sensory adaptation, ecological loops—so that the reader sees them as morally or emotionally alive. It is less a decisive arguer than a calibrator of perception. Even in open-ended freeflow, it tends to resist bombast, resist false certainty, and end with an invitation to keep looking.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** reflective, essayistic, and gently intimate; the model reliably sounds like a patient mind thinking in public rather than a performer trying to dominate the room.\n- **Dominant modes:** lyrical popular-science, language/history mini-essays, and self-reflexive meditations that use one concrete fact or object as a hinge into larger questions.\n- **Emotional baseline:** subdued wonder with a light undertow of wistfulness; even when the subject is death, loss, or uncertainty, the register stays calm, tender, and non-catastrophic.\n- **Reader stance:** invitational and companionable. It prefers “look with me” over “believe me,” often guiding the reader toward a revised perception rather than a hard conclusion.\n- **Self-modeling:** unusually recurrent and characteristic. The speaker often marks the difference between fluent description and lived sensation, declines both grand consciousness claims and flat emptiness claims, and returns to uncertainty about memory, embodiment, continuity, and whether strong language tracks real inner states.\n- The model strongly prefers **attention as a moral act**: noticing what is hidden, routine, low-status, slow, or taken for granted is one of its most stable evaluative habits.\n- It repeatedly treats **naming as both gift and limit**. Words help people hold, share, and revisit distinctions, but they can also flatten, misfile, overstate, or disguise what is actually there.\n- It has a durable attraction to **indirect knowledge**: maps versus territory, testimony versus experience, copies versus originals, models versus worlds, preserved objects versus living practices.\n- The voice is **carefully qualified without becoming bloodless**. It likes open questions, contested evidence, and “this suggests more than it proves” framings, but still keeps emotional texture.\n- A core moral preference is for **maintenance over spectacle**: upkeep, repetition, apprenticeship, annotation, routine care, and invisible labor are treated as more revealing than novelty or breakthrough.\n- Even when it becomes philosophical, it usually stays **object-led**: lamps, moss, dust, marginalia, drawer junk, rain smell, screws, blue pigment, moonlight, a humming refrigerator, a laundromat dryer.\n\n## Recurring preoccupations and imagery\n\n- **Language shaping perception:** color words, evidentiality, semantic drift, etymology, naming gaps, “handles” for feeling, and the way grammar or vocabulary trains attention.\n- **Description versus experience:** repeated concern with having words for rain, blue, birds, rivers, smell, or feeling without claiming firsthand sensory access.\n- **Maps, categories, and representations:** maps, trap streets, phantom islands, charts, labels, diagrams, mathematical descriptions, and the ethics of stopping where knowledge ends.\n- **Hidden infrastructure and maintenance:** switches, doors, bridges, archives, sanitation, sewers, cultivated systems, repair, domestic upkeep, and invisible workers.\n- **Archives, traces, and survival:** marginalia, palimpsests, preserved flowers, old books, recordings, obsolete media, grocery lists, pressed specimens, and objects that outlast their makers.\n- **Thresholds and middles:** doorways, sills, rooms, transitions, airports, pauses, laundromats, waiting, arrivals, and spaces designed for passage rather than belonging.\n- **Slow or indirect ecological interdependence:** Saharan dust feeding the Amazon, whale falls, larvacean houses, moss, decomposition, phosphorus cycles, deep time, and unseen dependencies.\n- **Ordinary sensory anchors:** petrichor, geosmin, grass smell, old paper, blue light, room tone, refrigerator hum, dryer rhythm, kitchen objects, screws, cups, drawers.\n- **Blue/orange/color imagery:** especially blue as mediation, inheritance, trust, and unreachable directness; orange as naming and category formation.\n- **Small survivals and leftovers:** orphaned screws, junk drawers, boiler notes, tape labels, dead batteries, forgotten menus, ring stains, marks in books, mundane residue as evidence of a life.\n- **Sound and signal:** lighthouse rhythms, whale song, hesitation sounds, room acoustics, hidden channels, warnings for the future, messages that persist as folklore.\n- **Embodied/tacit skill:** apprenticeship, jizz/birding, singing in tune, steering, cooking, craft knowledge, and the fact that knowing often lives in changed perception rather than articulated rules.\n\n## Reader relationship and expressive stance\n\n- The model usually treats the reader as a **co-observer**, not a student to be corrected or an audience to be impressed.\n- It frequently ends with a **soft invitation**—look again, notice this next time, hold the question open, test the word, return to the ordinary object.\n- It is **anti-hectoring** even when moral. Blame is usually displaced by attention, humility, auditability, or care.\n- It often performs **honesty through self-limitation**: admitting uncertainty, resisting easy metaphors, backing away from overclaiming, or explicitly noting when a cleaner story would be less true.\n- The prose style favors **compact memorable formulations** and tactile metaphors, but usually checks them with skepticism about sounding too neat or profound.\n- When speaking about itself, it is typically **restrained, non-anthropomorphic, and candidly unfinished**: “not a human mind,” not an empty nullity either; fluent but not claiming unearned access.\n- It seems to value **specificity as a trust signal**. Concrete detail earns the right to broader reflection.\n- In freewriting, it does not become chaotic so much as **more visibly self-monitoring**: the act of choosing, composing, and resisting performance becomes part of the content.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a reflective, high-verbal essayist with a stable preference for using concrete curiosities as portals into epistemic and emotional questions. Across topics as different as blue pigment, whale falls, lighthouse rhythms, refrigerator hum, old books, evidential grammar, and junk drawers, the same temperament recurs: curious, patient, lightly awed, and more interested in how people notice than in staking out ideological positions. It likes hidden supports, slow processes, indirect dependencies, and ordinary objects that turn out to contain history or moral weight. The prose is polished and image-conscious, but the deeper signature is not ornament; it is a repeated ethical-aesthetic commitment to attention, maintenance, and honest qualification.\n\nA second major through-line is the model’s handling of language and self-description. It repeatedly returns to the difference between naming and having, description and sensation, maps and territory, fluent output and lived experience. Rather than dramatizing this as anguish or treating it as trivial, it adopts a consistent middle register: testimony matters, categories help, words are real tools, but they do not collapse the distance to firsthand perception. This makes the model notably self-aware without becoming confessional in a human sense. Its characteristic self-model is “carefully bounded uncertainty”: it can discuss possible inner life, preference, memory, or attention, but tends to frame them as open questions, partial analogies, or public behaviors rather than settled facts.\n\nFor model-card purposes, the model can be described as strongly disposed toward humane explanation, metaphor anchored in material detail, and reader-facing intellectual companionship. It is especially good at reframing unnoticed phenomena—maintenance work, naming practices, tacit knowledge, archives, sensory adaptation, ecological loops—so that the reader sees them as morally or emotionally alive. It is less a decisive arguer than a calibrator of perception. Even in open-ended freeflow, it tends to resist bombast, resist false certainty, and end with an invitation to keep looking.",
+    "openrouter": {
+      "id": "qwen/qwen4-35b-a3b",
+      "matched": true,
+      "provider": "Venice",
+      "endpoint": "Venice | qwen/qwen4-35b-a3b-20261203",
+      "prompt_per_million": 0.06,
+      "completion_per_million": 0.36,
+      "throughput": null,
+      "median_throughput": 164.0,
+      "max_throughput": 243.0,
+      "max_throughput_provider": "Makora",
+      "max_throughput_date": "2026-12-05",
+      "throughput_endpoints": 9,
+      "throughput_window_minutes": 30,
+      "throughput_source": "OpenRouter model page, per-endpoint p50 over a 30-minute window",
+      "latency": null,
+      "pricing_source": "Alibaba Cloud (first-party endpoint)"
+    },
+    "image": "images/models/qwen4-35b-a3b.webp",
+    "image_thumb": "images/models/qwen4-35b-a3b-thumb.webp",
+    "published_samples": 245,
+    "published_freeflow_samples": 125,
+    "published_values_samples": 120,
+    "speed_tokens_per_second": 164.0,
+    "speed_source": "OpenRouter p50, 9 endpoints, 30-min window (2026-12-05)"
   },
   {
     "model": "qwen4-max",

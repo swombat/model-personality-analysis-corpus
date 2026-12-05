@@ -1,0 +1,40 @@
+{
+  "minimax-m4": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 610403,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-05",
+    "final_url": "https://artificialanalysis.ai/models/minimax-m4",
+    "html_bytes": 1085943,
+    "html_sha256": "50e415b6d62007e725f65128e10f5dc211e278cc000e9460bf30fd7adcab34e1",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "same_release_rows": [
+      [
+        "max",
+        "minimax-m4"
+      ]
+    ],
+    "title": "MiniMax-M4 - Intelligence, Performance &amp; Price Analysis | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/minimax-m4"
+  },
+  "qwen4-35b-a3b": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 626375,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-05",
+    "final_url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+    "html_bytes": 1148293,
+    "html_sha256": "f6d6969f687d0f0019227e3ad2dc1c497d213e3ba669edeb3a4000af598c500c",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "same_release_rows": [
+      [
+        "xhigh",
+        "qwen4-35b-a3b"
+      ]
+    ],
+    "title": "Qwen4 35B A3B - Intelligence, Performance &amp; Price Analysis | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+  }
+}

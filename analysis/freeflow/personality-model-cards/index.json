@@ -1112,6 +1112,14 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "minimax-m4",
+    "safe": "minimax-m4",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/minimax-m4.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "ministral-14b-2512",
     "safe": "ministral-14b-2512",
     "variants": 1,
@@ -1525,6 +1533,14 @@
     "variants": 1,
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/qwen3-8-omni-flash.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "safe": "qwen4-35b-a3b",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/qwen4-35b-a3b.md",
     "difference_decision": "SINGLE_VARIANT"
   },
   {

@@ -207,12 +207,14 @@ MODEL_SLUGS = {
     "minimax-m2-7": "minimax/minimax-m2.7",
     "minimax-m3": "minimax/minimax-m3",
     "minimax-m3-1-flash": "minimax/minimax-m3.1-flash",
+    "minimax-m4": "minimax/minimax-m4",
     "qwen3-6-plus": "qwen/qwen3.6-plus",
     "qwen3-coder-plus": "qwen/qwen3-coder-plus",
     "qwen3-7-max": "qwen/qwen3.7-max",
     "qwen3-8-max": "qwen/qwen3.8-max",
     "qwen3-8-omni-flash": "qwen/qwen3.8-omni-flash",
     "qwen4-max": "qwen/qwen4-max",
+    "qwen4-35b-a3b": "qwen/qwen4-35b-a3b",
     "qwen3-7-flash": "qwen/qwen3.7-flash",
     "qwen3-5-plus-20260420": "qwen/qwen3.5-plus-20260420",
     "qwen3-6-flash": "qwen/qwen3.6-flash",
@@ -382,6 +384,9 @@ FIRST_PARTY_API_PRICING = {
     "glm-5-3-flashx": (0.37, 1.25, "Z.ai API"),
     # Z.ai list price 2026-12-04 (docs.z.ai pricing); OpenRouter's cheapest host is lower.
     "glm-5-4": (1.40, 4.40, "Z.ai API"),
+    # Alibaba's own endpoint on OpenRouter (qwen/qwen4-35b-a3b, provider Alibaba), 2026-12-05;
+    # third-party hosts of the open weights are cheaper.
+    "qwen4-35b-a3b": (0.06, 0.36, "Alibaba Cloud (first-party endpoint)"),
     # Public hosted price for the same checkpoint (OpenRouter, qwen/qwen-2.5-7b-instruct);
     # the measured cell itself ran locally — see API_ACCESS_OVERRIDES.
     "qwen2-5-7b-instruct": (0.10, 0.20, "OpenRouter list for qwen/qwen-2.5-7b-instruct"),

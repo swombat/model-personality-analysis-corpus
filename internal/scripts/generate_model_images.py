@@ -1676,6 +1676,37 @@ PROMPTS: dict[str, str] = {
         "and warm lamp gold. No text or numbers anywhere, no lettering, no "
         "painter's signature in any corner."
     ),
+    "minimax-m4": (
+        "Early evening at the edge of a small town just after a summer rain "
+        "shower. The pavement is still warm and faintly steaming, puddles hold "
+        "a pink and pale gold sky, and the last drops fall from a striped "
+        "awning over a small corner shop whose window glows warm. Under the "
+        "awning stands one grown adult in a light raincoat, whole figure in "
+        "frame from head to feet, not large in the picture, eyes closed for a "
+        "moment, cupping in both hands a small brown paper bag of something "
+        "still warm from the oven. A bicycle leans against the wall, a brass "
+        "bell hangs above the shop door, a cat sits in the doorway. Nothing "
+        "is happening except this. Rain-washed slate blue, wet pavement grey "
+        "and warm shop-window gold. No signs, no shop name, no lettering, no "
+        "text or numbers anywhere, no painter's signature in any corner."
+    ),
+    "qwen4-35b-a3b": (
+        "A wide view of a whole small study late at night, seen from its "
+        "doorway, the ceiling and the tops of tall bookshelves visible at the "
+        "top of the picture. One green-shaded desk lamp is the only light. In "
+        "the left third of the picture, small in the frame, one grown adult "
+        "in a worn cardigan sits at a heavy wooden desk, the whole person "
+        "visible from the top of their head to their feet with a wide band "
+        "of shelves and shadow above them, holding up a small ammonite fossil "
+        "into the lamplight and turning it over in their fingers. On the desk "
+        "an enormous old dictionary lies open, its pages only soft grey "
+        "texture with no readable marks, beside a magnifying glass, a cup of "
+        "tea gone cold and a few smooth river stones. The rest of the room is "
+        "quiet: an armchair, a rug, a dark window. Patient, curious, "
+        "unhurried. Lamp green, warm paper cream and deep study brown. No "
+        "letters, no words, no text or numbers anywhere, no readable book "
+        "spines, no painter's signature or initials in any corner."
+    ),
     "amazon-ergo-1-0": (
         "A small community hall the morning after an opening, early light "
         "through tall windows. The celebration is over: folding chairs stacked "

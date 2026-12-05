@@ -5,7 +5,14 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-04:** v1.4.71 adds GLM-5.4, Z.AI's new open-weight
+> **Status — 2026-12-05:** v1.4.72 adds MiniMax M4 (MiniMax's own route) and
+> Qwen4 35B A3B (Alibaba's own route), each with 125 freeflow and 120 values
+> samples, a banner, a map position and a provisional ladder score (161.2 and
+> 143.8, 4 rungs each). One intervention: eight MiniMax LONG samples got one
+> approved attempt at 65,536 tokens. See
+> [`RELEASE_NOTES_v1.4.72.md`](RELEASE_NOTES_v1.4.72.md).
+>
+> v1.4.71 added GLM-5.4, Z.AI's new open-weight
 > flagship, on Z.AI's own route, with 125 freeflow and 120 values samples, a
 > banner, a map position and a provisional ladder score (159.0, 3 rungs). See
 > [`RELEASE_NOTES_v1.4.71.md`](RELEASE_NOTES_v1.4.71.md).

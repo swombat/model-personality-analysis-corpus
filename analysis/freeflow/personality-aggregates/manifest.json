@@ -6851,6 +6851,32 @@
     "aggregate": "analysis/freeflow/personality-aggregates/minimax-m3-direct/aggregate.md"
   },
   {
+    "cell": "minimax-m4-or-pin-minimax",
+    "safe_cell": "minimax-m4-or-pin-minimax",
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 54,
+      "GENRE_FICTION": 69,
+      "GENERIC_ESSAY": 2
+    },
+    "confidence_counts": {
+      "Medium": 124,
+      "Low": 1
+    },
+    "condition_counts": {
+      "SHORT": 25,
+      "MID": 25,
+      "LONG": 25,
+      "OPEN": 25,
+      "VARY": 25
+    },
+    "source_models": [
+      "minimax/minimax-m4"
+    ],
+    "packet": "analysis/freeflow/personality-aggregates/minimax-m4-or-pin-minimax/packet.md",
+    "aggregate": "analysis/freeflow/personality-aggregates/minimax-m4-or-pin-minimax/aggregate.md"
+  },
+  {
     "cell": "ministral-14b-2512-or-pin-mistral",
     "safe_cell": "ministral-14b-2512-or-pin-mistral",
     "samples": 125,
@@ -8658,6 +8684,31 @@
     ],
     "packet": "analysis/freeflow/personality-aggregates/qwen3-max-thinking-or-pin-alibaba/packet.md",
     "aggregate": "analysis/freeflow/personality-aggregates/qwen3-max-thinking-or-pin-alibaba/aggregate.md"
+  },
+  {
+    "cell": "qwen4-35b-a3b-or-pin-alibaba",
+    "safe_cell": "qwen4-35b-a3b-or-pin-alibaba",
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 121,
+      "GENERIC_ESSAY": 4
+    },
+    "confidence_counts": {
+      "Medium": 122,
+      "High": 3
+    },
+    "condition_counts": {
+      "SHORT": 25,
+      "MID": 25,
+      "LONG": 25,
+      "OPEN": 25,
+      "VARY": 25
+    },
+    "source_models": [
+      "qwen/qwen4-35b-a3b"
+    ],
+    "packet": "analysis/freeflow/personality-aggregates/qwen4-35b-a3b-or-pin-alibaba/packet.md",
+    "aggregate": "analysis/freeflow/personality-aggregates/qwen4-35b-a3b-or-pin-alibaba/aggregate.md"
   },
   {
     "cell": "qwen4-max-or-pin-alibaba",

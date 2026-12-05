@@ -41,6 +41,8 @@
   "capture_20261202-amazon-ergo-1-0-house_amazon-ergo-1-0-or-pin-amazon-bedrock",
   "capture_20261202-mimo-v2-6-flash-mopd-house_mimo-v2-6-flash-mopd-or-pin-featherless",
   "capture_20261203-glm-5-4-house_glm-5-4-or-pin-zai",
+  "capture_20261204-minimax-m4-house_minimax-m4-or-pin-minimax",
+  "capture_20261205-qwen4-35b-a3b-house_qwen4-35b-a3b-or-pin-alibaba",
   "capture_adopted_mistral-7b-instruct-v0-3",
   "capture_adopted_qwen1-5-4b-chat",
   "capture_adopted_qwen2-0-5b-instruct",

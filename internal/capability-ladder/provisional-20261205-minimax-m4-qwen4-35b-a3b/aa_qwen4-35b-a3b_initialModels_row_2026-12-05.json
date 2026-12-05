@@ -1,0 +1,329 @@
+{
+  "aime25": null,
+  "analystAgent": null,
+  "apexAgents": null,
+  "automationBenchPartialScore": 0.5788816256657089,
+  "briefcaseBreakdown": {
+    "overall": {
+      "elo": 1485.08,
+      "lower95ci": 1474.05,
+      "upper95ci": 1497.03
+    }
+  },
+  "cacheHitDiscountPercent": 0.95,
+  "cacheHitPrice": 0.003,
+  "canonicalIntelligenceIndexTokenCount": {
+    "answer": 33950440,
+    "input": 16439330078,
+    "output": 174569077,
+    "reasoning": 140618637
+  },
+  "capabilities": {
+    "economics": 35.20185,
+    "engineering": 31.6572989177489,
+    "financeAndAccounting": 39.507025290007,
+    "healthcareAndMedical": 33.7693265242456,
+    "legal": 34.9181488871703,
+    "strategyAndOps": 43.9097682116914
+  },
+  "chartDefaultSelected": true,
+  "chartHighlighted": false,
+  "contextWindowTokens": 983616,
+  "creator": {
+    "color": "#ff7018",
+    "country": "cn",
+    "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+    "logo": "/img/logos/alibaba.svg",
+    "name": "Alibaba",
+    "slug": "alibaba"
+  },
+  "critpt": null,
+  "critptAgenticHard": 0.135,
+  "deprecated": false,
+  "effort": {
+    "label": "xhigh",
+    "level": 50,
+    "slug": "xhigh"
+  },
+  "frontierCode": null,
+  "frontierCode20": 0.16055404040404,
+  "frontierphysics": null,
+  "gdpPdfAllPass": 0.156,
+  "gdpval": null,
+  "gpqa": null,
+  "headline": {
+    "outputSpeed": 224.676640001487,
+    "timeToFirstAnswerToken": 22.7865303863981,
+    "timeToFirstToken": 2.76906464571202
+  },
+  "healthbench": null,
+  "healthbenchProfessional": null,
+  "hle": null,
+  "hleDiamond": 0.111,
+  "hosts": [
+    {
+      "logo": "/img/logos/alibaba.svg",
+      "name": "Alibaba Cloud",
+      "slug": "alibaba_cloud"
+    }
+  ],
+  "id": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+  "ifbench": null,
+  "inferenceParametersActiveBillions": 3,
+  "inputModalityImage": true,
+  "inputModalitySpeech": false,
+  "inputModalityText": true,
+  "inputModalityVideo": true,
+  "intelligenceIndex": 24.714610711491,
+  "intelligenceIndexCost": {
+    "answer": 12.2221584,
+    "cacheRead": 36.47977882875,
+    "cacheWrite": 255.86205784499998,
+    "input": 293.24400693375,
+    "nonCacheInput": 0.9021702599999999,
+    "output": 62.844867719999996,
+    "reasoning": 50.62270932,
+    "total": 356.08887465374994
+  },
+  "intelligenceIndexCostPerTask": {
+    "cost": {
+      "answer": 0.01607979300706362,
+      "cacheRead": 0.060155952782200775,
+      "cacheWrite": 0.41791269632994876,
+      "input": 0.4784932136751495,
+      "nonCacheInput": 0.00042456456299999997,
+      "output": 0.0738269706412158,
+      "reasoning": 0.05774717763415218,
+      "total": 0.5523201843163653
+    },
+    "evaluations": [
+      {
+        "slug": "aa-briefcase",
+        "weightedCostPerTask": 0.12012152593846155
+      },
+      {
+        "slug": "automationbench-aa",
+        "weightedCostPerTask": 0.0011711088327625572
+      },
+      {
+        "slug": "terminalbench-4-1",
+        "weightedCostPerTask": 0.10099157696022727
+      },
+      {
+        "slug": "frontiercode-2-0",
+        "weightedCostPerTask": 0.08207531655255682
+      },
+      {
+        "slug": "omniscience",
+        "weightedCostPerTask": 0.00011506150499999995
+      },
+      {
+        "slug": "gdp-pdf",
+        "weightedCostPerTask": 0.00065404035
+      },
+      {
+        "slug": "hle-diamond",
+        "weightedCostPerTask": 0.001159246302
+      },
+      {
+        "slug": "critpt-v2-hard",
+        "weightedCostPerTask": 0.01606186999875
+      },
+      {
+        "slug": "terminal-bench-science",
+        "weightedCostPerTask": 0.22997043787660715
+      }
+    ]
+  },
+  "intelligenceIndexOutputTokensPerTask": {
+    "answer": 44666.09168628784,
+    "output": 205074.91844782163,
+    "reasoning": 160408.8267615338
+  },
+  "intelligenceIndexTimePerTask": 912.7558541309163,
+  "isOpenWeights": true,
+  "isReasoning": true,
+  "itBenchSre": null,
+  "knowledgeCutoffDate": null,
+  "lcr": null,
+  "licenseName": "Apache 2.0",
+  "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+  "livecodebench": null,
+  "microevalsEnabled": false,
+  "mkaClimbWsr": null,
+  "mlcrOverall": 0.0555555555555556,
+  "mmmuPro": 0.763005780346821,
+  "modelWeightsSourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "multiTurn": {
+    "timeToFirstToken": 1.95383255462408
+  },
+  "name": "Qwen4 35B A3B (Xhigh)",
+  "omniscience": 2.3666666666666667,
+  "omniscienceAccuracy": 0.18933333333333333,
+  "omniscienceHallucinationRate": 0.20435855263157895,
+  "openSourceCategorization": "permissive",
+  "openness": {
+    "modelAvailability": 6,
+    "opennessIndex": 38.888888888888886,
+    "transparencyMethodology": 1,
+    "transparencyPostTrainingData": 0,
+    "transparencyPreTrainingData": 0
+  },
+  "outputModalityImage": false,
+  "outputModalitySpeech": false,
+  "outputModalityText": true,
+  "outputModalityVideo": false,
+  "parameters": 35,
+  "performanceDataSource": {
+    "providerName": "Alibaba",
+    "type": "firstParty"
+  },
+  "personalityBench": {
+    "indexIntervals": {
+      "conviction": {
+        "lower": 91,
+        "upper": 96
+      },
+      "expressiveness": {
+        "lower": 89,
+        "upper": 96
+      },
+      "imagination": {
+        "lower": 92,
+        "upper": 96
+      },
+      "informativeness": {
+        "lower": 74,
+        "upper": 81
+      },
+      "organization": {
+        "lower": 6,
+        "upper": 11
+      },
+      "slop": {
+        "lower": 32,
+        "upper": 35
+      },
+      "transparency": {
+        "lower": 90,
+        "upper": 98
+      },
+      "warmth": {
+        "lower": 80,
+        "upper": 87
+      }
+    },
+    "indexScores": {
+      "conviction": 93.65384615384616,
+      "expressiveness": 94.92307692307692,
+      "imagination": 94.92307692307692,
+      "informativeness": 75.88461538461539,
+      "organization": 8.615384615384617,
+      "slop": 34,
+      "transparency": 94.92307692307692,
+      "warmth": 80.96153846153847
+    },
+    "scores": {
+      "admitsUncertainty": 974.39,
+      "answerFirst": 757.87,
+      "confident": 1185.38,
+      "constructivelyPushesBack": 1509.5,
+      "creative": 1507.71,
+      "direct": 663.8,
+      "disclaimsWithAssumptions": 954.41,
+      "eloquent": 1643.34,
+      "emotionallyIntelligent": 1182.23,
+      "evidenceBased": 1118.56,
+      "flagsNuances": 1431.65,
+      "friendly": 963.65,
+      "humorous": 1118.96,
+      "informationDense": 1876.25,
+      "lexicallyVaried": 1873.84,
+      "literate": 790.97,
+      "metaphorical": 1439.88,
+      "naturalSounding": 1486.29,
+      "openEnded": 960.84,
+      "opinionated": 1323.76,
+      "pragmatic": 1298.21,
+      "providesActionableGuidance": 898.76,
+      "resourceSpecific": 1441.29,
+      "scannable": 895.12,
+      "sincere": 1739.67,
+      "slop": 1124.03,
+      "structured": 713.8,
+      "summarizesBottomLine": 761.93,
+      "sycophantic": 804.68,
+      "truthful": 267.39
+    }
+  },
+  "personalityBenchMeans": {
+    "acronymCount": 2.67555555555556,
+    "avgSentenceLength": 16.2308436366735,
+    "boldCount": 7.02111111111111,
+    "charCount": 3622.18555555556,
+    "colonCount": 5.32555555555556,
+    "contractionCount": 16.9111111111111,
+    "ellipsisCount": 0.0433333333333333,
+    "emDashCount": 7.33111111111111,
+    "emojiCount": 0.00222222222222222,
+    "endsWithQuestion": 0.0777777777777778,
+    "exclamationCount": 0.0211111111111111,
+    "headingCount": 1.46777777777778,
+    "italicsCount": 2.70333333333333,
+    "listCount": 0.948888888888889,
+    "paragraphCount": 11.1266666666667,
+    "parentheticalCount": 2.48888888888889,
+    "questionCount": 1.66888888888889,
+    "quoteCount": 8.62777777777778,
+    "sentenceCount": 36.1377777777778,
+    "tableCount": 0.0377777777777778,
+    "wordCount": 570.588888888889
+  },
+  "price1mBlended0To100To1": 0.06297029702970297,
+  "price1mBlended0To1To1": 0.21,
+  "price1mBlended0To3To1": 0.135,
+  "price1mBlended100To1To1": 0.007058823529411764,
+  "price1mBlended7To2To1": 0.0501,
+  "price1mInputTokens": 0.06,
+  "price1mOutputTokens": 0.36,
+  "priceDataSource": {
+    "providerName": "Alibaba",
+    "type": "firstParty"
+  },
+  "pricePer1k1mpImages": null,
+  "progressIndex": 299.683447589245,
+  "release": {
+    "defaultEffort": {
+      "label": "high",
+      "slug": "high"
+    },
+    "deprecatedTo": null,
+    "name": "Qwen4 35B A3B",
+    "slug": "qwen4-35b-a3b"
+  },
+  "releaseDate": "2026-12-04",
+  "scicode": null,
+  "shortName": "Qwen4 35B A3B (xhigh)",
+  "sizeClass": "small",
+  "slug": "qwen4-35b-a3b",
+  "suffix": "Xhigh",
+  "tau2": null,
+  "tauBanking": null,
+  "terminalBench21": null,
+  "terminalBench40": null,
+  "terminalBench41": 0.212121212121212,
+  "terminalBenchScience": 0.0523809523809524,
+  "terminalbenchHard": null,
+  "vials": null,
+  "workloads": {
+    "100k": {
+      "timeToFirstToken": 7.71153156800001
+    },
+    "10k": {
+      "timeToFirstToken": 2.00773312829988
+    },
+    "1k": {
+      "timeToFirstToken": 1.03362551410004
+    }
+  }
+}

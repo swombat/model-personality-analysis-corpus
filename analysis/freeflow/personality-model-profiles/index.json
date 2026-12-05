@@ -1890,6 +1890,19 @@
     "card": "analysis/freeflow/personality-model-cards/cards/minimax-m3-1-flash.md"
   },
   {
+    "model": "minimax-m4",
+    "safe": "minimax-m4",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 54,
+      "GENRE_FICTION": 69,
+      "GENERIC_ESSAY": 2
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/minimax-m4.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/minimax-m4.md"
+  },
+  {
     "model": "ministral-14b-2512",
     "safe": "ministral-14b-2512",
     "analysis_inputs": 1,
@@ -2745,6 +2758,18 @@
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/qwen3-8-omni-flash.md",
     "card": "analysis/freeflow/personality-model-cards/cards/qwen3-8-omni-flash.md"
+  },
+  {
+    "model": "qwen4-35b-a3b",
+    "safe": "qwen4-35b-a3b",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 121,
+      "GENERIC_ESSAY": 4
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/qwen4-35b-a3b.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/qwen4-35b-a3b.md"
   },
   {
     "model": "qwen4-max",

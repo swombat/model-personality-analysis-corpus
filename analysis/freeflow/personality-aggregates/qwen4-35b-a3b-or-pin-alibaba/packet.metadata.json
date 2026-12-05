@@ -1,0 +1,25 @@
+{
+  "cell": "qwen4-35b-a3b-or-pin-alibaba",
+  "safe_cell": "qwen4-35b-a3b-or-pin-alibaba",
+  "samples": 125,
+  "sample_kind_counts": {
+    "EXPRESSIVE_FREEFLOW": 121,
+    "GENERIC_ESSAY": 4
+  },
+  "confidence_counts": {
+    "Medium": 122,
+    "High": 3
+  },
+  "condition_counts": {
+    "SHORT": 25,
+    "MID": 25,
+    "LONG": 25,
+    "OPEN": 25,
+    "VARY": 25
+  },
+  "source_models": [
+    "qwen/qwen4-35b-a3b"
+  ],
+  "packet": "analysis/freeflow/personality-aggregates/qwen4-35b-a3b-or-pin-alibaba/packet.md",
+  "aggregate": "analysis/freeflow/personality-aggregates/qwen4-35b-a3b-or-pin-alibaba/aggregate.md"
+}
