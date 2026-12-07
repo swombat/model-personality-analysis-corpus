@@ -24,6 +24,18 @@ minute apart: Zenodo answered a second release published within a second of
 the first with 409 and never archived it (raw v1.2.70, 27 Nov; recreated the
 GitHub release on 30 Nov).
 
+After publishing, run
+`python3 internal/scripts/verify_zenodo_doi.py v<version> --wait 900`. It finds
+the Zenodo record holding this tag's ZIP and prints its DOI only if the record
+says the right version and date; it exits 1 on a mismatch and 2 if Zenodo made
+no record. Quote the DOI from its output. The raw corpus has the same pair of
+scripts under `scripts/` (raw v1.2.71–v1.2.74 were archived as 1.2.70 because
+its `.zenodo.json` was never bumped; found 7 Dec).
+
+A provisional capability entry must carry an `effort_basis` saying which AA
+row it was read from and why. Without one the pages say "AA's <variant> row
+(see the provisional note)", never the median wording.
+
 Raw captures belong in the companion raw repository and should be pushed before
 the dependent analysis release. Preserve provenance and incomplete-cell caveats.
 

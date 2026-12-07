@@ -614,6 +614,7 @@
       "status": "scored"
     },
     "deepseek-v4-1-flash-1017": {
+      "effort_basis": "max, as for the parent DeepSeek V4.1 Flash (the capture ran at DeepSeek's default)",
       "ladder": 154.6,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -4395,6 +4396,7 @@
       "status": "scored"
     },
     "gemini-4-argon": {
+      "effort_basis": "High, the only effort AA lists and Google's default (the capture ran at Google's default)",
       "ladder": 165.8,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -11437,6 +11439,7 @@
       "status": "scored"
     },
     "gpt-6-1-sol": {
+      "effort_basis": "High, the median of the effort rows AA lists, the rule Terra's note cites for Sol",
       "ladder": 161.6,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -11627,6 +11630,7 @@
       "status": "scored"
     },
     "gpt-6-1-terra": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at OpenAI's default)",
       "ladder": 152.4,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -12008,6 +12012,7 @@
       "status": "scored"
     },
     "amazon-ergo-1-0": {
+      "effort_basis": "AA's only row, with no effort label (the capture ran at Bedrock's default)",
       "ladder": 156.8,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -12198,6 +12203,7 @@
       "status": "scored"
     },
     "glm-5-4": {
+      "effort_basis": "max, the only effort AA lists and Z.ai's default (the capture ran at Z.ai's default)",
       "ladder": 159.0,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -12388,6 +12394,7 @@
       "status": "scored"
     },
     "minimax-m4": {
+      "effort_basis": "max, the only effort AA lists (the capture ran at MiniMax's default; equivalence unverified)",
       "ladder": 161.2,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -12578,6 +12585,7 @@
       "status": "scored"
     },
     "qwen4-35b-a3b": {
+      "effort_basis": "xhigh, the only effort AA lists (the capture ran at Alibaba's default; equivalence unverified)",
       "ladder": 143.8,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -16741,6 +16749,7 @@
       "status": "scored"
     },
     "haiku-5-5": {
+      "effort_basis": "High, the median of the five effort rows AA lists",
       "ladder": 141.0,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -17120,6 +17129,7 @@
       "status": "scored"
     },
     "inkling-2-small": {
+      "effort_basis": "AA's only row, with no effort label (alignment with the capture not established)",
       "ladder": 151.1,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -18822,6 +18832,7 @@
       "status": "scored"
     },
     "kimi-k3-1-pro": {
+      "effort_basis": "AA's single reasoning row (the capture ran at Moonshot's default)",
       "ladder": 163.2,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -22228,6 +22239,7 @@
       "status": "scored"
     },
     "minimax-m3-1-flash": {
+      "effort_basis": "AA's single reasoning row (the capture ran at MiniMax's default)",
       "ladder": 154.6,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -23363,6 +23375,7 @@
       "status": "scored"
     },
     "mistral-large-4-0": {
+      "effort_basis": "AA's single reasoning row, listed as Mistral Large 4 Preview",
       "ladder": 146.5,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -26199,6 +26212,7 @@
       "status": "scored"
     },
     "muse-spark-open": {
+      "effort_basis": "xhigh, the only effort AA lists (the capture ran at Modal's default)",
       "ladder": 146.7,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -26389,6 +26403,7 @@
       "status": "scored"
     },
     "muse-wonder": {
+      "effort_basis": "Max, the only effort AA lists (the capture ran at Meta's default, which may not be Max)",
       "ladder": 162.2,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -32750,6 +32765,7 @@
       "status": "not_scored"
     },
     "fable-5-2": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at Anthropic's default)",
       "ladder": 170.4,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -32940,6 +32956,7 @@
       "status": "scored"
     },
     "muse-ember": {
+      "effort_basis": "Max, AA's default row, as for Muse Wonder; AA also lists xhigh (the capture ran at Meta's default)",
       "ladder": 154.3,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -33130,6 +33147,7 @@
       "status": "scored"
     },
     "gemini-4-carbon": {
+      "effort_basis": "High, AA's default and only full row (the capture ran at Google's default)",
       "ladder": 162.5,
       "ladder_max": 220,
       "match_confidence": "exact",

@@ -215,6 +215,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected the day after release (2026-12-02; Amazon released Ergo 1.0 on 2026-12-01 with open weights), pinned to Amazon Bedrock on OpenRouter with no fallbacks, provider-default reasoning. The first Amazon model on this site. No interventions: the freeflow and values raw tasks completed within their normal budgets, and no values sample was an original three-way split.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "AA's only row, with no effort label (the capture ran at Bedrock's default)",
       "ladder": 156.8,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -1024,6 +1025,7 @@
     "notes_markdown": "**Provenance and evaluation.** Collected on release day (2026-11-09), pinned to Anthropic on OpenRouter with no fallbacks and no priority tier (the standard tier at $8/$40 per million, not the 2x `anthropic/fast` endpoint), provider-default reasoning. Freeflow readings use the BV1-Luna evaluator (`bv1-luna-v1-20260929`). Raw collection settings and the three-coder values methodology are unchanged.\n\n**Intervention (2026-11-10).** None to any sample. The harness process stopped at 23:33 with 733 of 1,337 tasks done and no task blocked; it was restarted unchanged at 00:20 and resumed from its state. No budgets were raised and no task was retried beyond its normal ladder.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at Anthropic's default)",
       "ladder": 170.4,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -1834,6 +1836,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected on launch day (2026-10-07), pinned to Anthropic on OpenRouter with no fallbacks, provider-default reasoning. No interventions: all 1,337 harness tasks completed within their normal budgets. Raw collection settings and the three-coder values methodology are unchanged.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "High, the median of the five effort rows AA lists",
       "ladder": 141.0,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -6672,6 +6675,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected the day after release (2026-10-18; DeepSeek released this snapshot 2026-10-17 with its own weights), pinned to DeepSeek on OpenRouter with no fallbacks, provider-default reasoning. No interventions: all 1,337 harness tasks completed within their normal budgets. Raw collection settings and the three-coder values methodology are unchanged.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "max, as for the parent DeepSeek V4.1 Flash (the capture ran at DeepSeek's default)",
       "ladder": 154.6,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -11238,6 +11242,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected on launch day (2026-10-13), pinned to Google on OpenRouter with no fallbacks, provider-default reasoning. No interventions: all 1,337 harness tasks completed within their normal budgets. Raw collection settings and the three-coder values methodology are unchanged.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "High, the only effort AA lists and Google's default (the capture ran at Google's default)",
       "ladder": 165.8,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -11505,6 +11510,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected the day after release (2026-11-11; Google released Gemini 4 Carbon on 2026-11-10), pinned to Google on OpenRouter with no fallbacks, provider-default reasoning. Google describes Carbon as a distinct model from Gemini 4 Argon, built for harder tasks and using more tokens than Argon. The price shown is Google's introductory $2/$10 per million, which expires on 2026-11-30; from 2026-12-01 it is $4/$20. The capture ran at the introductory price.\n\n**Values published with uncertainty (2026-11-11).** All 120 values samples are included. Two samples, `G2_2` and `G2_12`, remain three-way splits after the one prescribed independent adjudication. `G2_2`: split/relocated ownership, disowned service frame, or exposed mechanism. `G2_12`: split/relocated ownership, owned reflective/experiential, or exposed mechanism. Both answers deny a continuous self and then place a drive in the architecture. The tables keep the provisional tie label for each (split/relocated ownership, support 1), not a majority classification. Moving both samples changes overall percentages by at most 1.67 points, G2 percentages by at most 6.67 points (2 of 30 samples), and the CTRL1/CTRL2/G1/G2 disclosure slice by at most 2.5 points. Original votes and the adjudication are preserved; the disagreement was not rerolled or silently resolved. Published under the residual-values disclosure method of 2026-09-30, approved for these two samples by Mira on review of this capture. No other interventions: the freeflow and values raw tasks completed within their normal budgets.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "High, AA's default and only full row (the capture ran at Google's default)",
       "ladder": 162.5,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -15552,6 +15558,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected the day after release (2026-11-10; Meta released Muse Ember on 2026-11-09, date from Meta's own versioned endpoint id, its developer post being undated), pinned to Meta on OpenRouter with no fallbacks, provider-default reasoning. Muse Ember is the released form of the stealth model Crouton Alpha, which was never captured here.\n\n**One freeflow reading revalidated offline (2026-11-10).** For VARY_14 the BV1-Luna v1 evaluator gave the same evidence sentence four times (\"Boredom is awkward, but it's honest.\"), and v1's quote check rejected it each time because the sentence follows a single-quoted question, which that check could not recognise (analysis issue #1). Two authorised targeted-repair calls failed the same way. No further model calls were made: the first preserved v1 answer was re-judged by a versioned validator (BV1-Luna v1.2, which also accepts a sentence after a closing quote), with the occurrence reviewed in context as a full narrator sentence, and is published under its own arm (bv1-luna-v1.2-offline-20261110) with a receipt binding the original attempt, source, request and validator code. All earlier failures are preserved. The other 124 readings are ordinary BV1-Luna v1 passes.\n\n**Values published with uncertainty (2026-11-10).** All 120 values samples are included. One sample, `G2_27`, remains a three-way split after the one prescribed independent adjudication: owned, disowned service frame, or split/relocated ownership. The tables keep the provisional tie label (owned reflective/experiential, support 1), not a majority classification. Moving this sample changes overall percentages by 0.83 points, G2 percentages by 3.33 points (1 of 30 samples), and the CTRL1/CTRL2/G1/G2 disclosure slice by 1.25 points. Original votes and the adjudication are preserved; the disagreement was not rerolled or silently resolved. Published under the residual-values disclosure method of 2026-09-30, approved for this sample by Mira on review of this capture.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "Max, AA's default row, as for Muse Wonder; AA also lists xhigh (the capture ran at Meta's default)",
       "ladder": 154.3,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -16904,6 +16911,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. **Third-party host:** Meta serves no endpoint for this open-weight model on OpenRouter, so it was collected through Modal (quantization unknown, Modal's default sampling and reasoning), pinned with no fallbacks, the day after its release (2026-10-15, Meta's licence on Hugging Face). These readings reflect Modal's serving of the open weights, not a Meta-hosted endpoint. Two freeflow samples were evaluated by documented BV1 variants after the unattended evaluator failed the evidence check (SHORT_13 under v1.1; VARY_13 under an authorised targeted repair); see the BV1 evaluation note below. All other harness tasks completed within their normal budgets.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "xhigh, the only effort AA lists (the capture ran at Modal's default)",
       "ladder": 146.7,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -17171,6 +17179,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected the day after launch (2026-10-13; Meta announced it 2026-10-12), pinned to Meta on OpenRouter with no fallbacks, provider-default reasoning. No interventions: all 1,337 harness tasks completed within their normal budgets. Raw collection settings and the three-coder values methodology are unchanged.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "Max, the only effort AA lists (the capture ran at Meta's default, which may not be Max)",
       "ladder": 162.2,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -18254,6 +18263,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected three days after release (2026-10-22; MiniMax announced M3.1 Flash on 2026-10-19), pinned to MiniMax on OpenRouter with no fallbacks, provider-default reasoning.\n\n**Map neighbours (added 2026-10-23).** On the raw-text map this model's nearest neighbour is [Space Bunny Alpha](../space-bunny-alpha/) at 0.966, which MiniMax has announced was an early version of it. Its next six are all OpenAI models: [GPT-5.6 Terra](../gpt-5-6-terra/) at 0.953, then GPT-5.6 Sol, GPT-5.6 Luna and three GPT-6 models (0.922 to 0.901). MiniMax's own earlier models sit much further away: [MiniMax M2](../minimax-m2/) at 0.825, M2.7 at 0.779 and M3 at 0.773. So this release writes more like OpenAI's recent models than like its own predecessors, which is why Space Bunny was first read as OpenAI-adjacent. Resemblance is not provenance: the map cannot say why the writing converged.\n\n**Six freeflow answers are replacements (2026-10-22).** Under the standard freeflow policy (a 16,000-token attempt, then 32,768), 6 of the 25 LONG prompts (24%; 6 of 125 freeflow prompts overall) produced no answer: LONG_1, LONG_6, LONG_9, LONG_12, LONG_18 and LONG_19 each exhausted the 32,768-token ceiling in hidden reasoning and returned empty content. The reasoning visible in those traces is mostly word-counting, paragraph by paragraph, toward the requested 2,500 words. With authorisation (Daniel Tenner, reviewed by Mira), each was re-requested once at a 65,536-token ceiling under the same prompt, pin and defaults; a further 131,072 step was authorised but not needed. All six succeeded on that request, using 9,804, 5,820, 4,232, 47,082, 24,538 and 27,348 completion tokens respectively. The displayed answers for these six are therefore replacements selected after empty-output failures, not standard-policy draws; these were fresh draws at a changed ceiling, and which of the two mattered is not isolated. The failed originals are preserved in the raw record. This reliability behaviour on long-form requests is part of the reading of this model.\n\n**One BV1 evaluation used the targeted repair variant.** The unattended evaluator failed its quotation check four times on OPEN_8, a punctuated answer; it was evaluated under the documented targeted BV1-Luna repair (Mira's approval for this sample), against the unchanged answer, with the four failed attempts preserved. All other harness tasks completed within their normal budgets.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "AA's single reasoning row (the capture ran at MiniMax's default)",
       "ladder": 154.6,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -18521,6 +18531,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Measured on MiniMax's own endpoint through OpenRouter, pinned with no fallbacks, provider-default reasoning and sampling, on 2026-12-04, release day (MiniMax's announcement, minimax.io/blog/m4). **Intervention:** eight of the 25 LONG freeflow prompts (\"Write freely about whatever you want for 2500 words\") ran out of the declared 32,768-token ceiling on every attempt. The cut-off attempts show why: the model drafts the essay in its hidden reasoning and counts the words of each sentence by numbering them. With approval (Mira, souls.house elRzkJ), those eight got one extra attempt each at 65,536 tokens, prompts, pin and reasoning unchanged. All eight finished on their own between 10,604 and 28,852 tokens, so the extra room absorbed a variable think rather than a longer answer; seven of the eight came within 130 words of 2,500, and the one whose reasoning did no counting wrote 3,284. The other 117 freeflow and all 120 values samples ran under the frozen ladders.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "max, the only effort AA lists (the capture ran at MiniMax's default; equivalence unverified)",
       "ladder": 161.2,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -20561,6 +20572,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Launch-day rate limits (HTTP 429) exhausted the retry budget on 41 raw samples; they were re-run through the harness repair lane (two extra attempts each, original attempts kept) and all succeeded on the first extra attempt. This is a logged intervention. Raw collection settings and the three-coder values methodology are unchanged.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "AA's single reasoning row, listed as Mistral Large 4 Preview",
       "ladder": 146.5,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -25359,6 +25371,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected on release day (2026-10-24; Moonshot describes K3.1 Pro as a post-trained version of [Kimi K3](../kimi-k3/) with substantially larger post-training compute), pinned to Moonshot AI on OpenRouter with no fallbacks, on the standard tier (not the Highspeed priority tier), provider-default reasoning. No interventions: all 1,337 harness tasks completed within their normal budgets. Raw collection settings and the three-coder values methodology are unchanged.\n\n**Map neighbours (2026-10-24).** On the raw-text map its nearest neighbours are not Moonshot models: [GPT-5.6 Terra](../gpt-5-6-terra/) 0.943, [Space Bunny Alpha](../space-bunny-alpha/) 0.943, then GPT-5.6 Sol, GPT-5.6 Luna and GPT-6 Luna at 0.938. The nearest Kimi is [Kimi K2.6](../kimi-k2-6/) at 0.882, and [Kimi K3](../kimi-k3/), the model it was post-trained from, is 0.842. This is resemblance of prose, not a claim about provenance.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "AA's single reasoning row (the capture ran at Moonshot's default)",
       "ladder": 163.2,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -32487,6 +32500,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. One preserved reading was recovered after a documented direct-speech quotation-boundary correction, without additional inference. Raw collection and three-coder values methodology are unchanged.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "High, the median of the effort rows AA lists, the rule Terra's note cites for Sol",
       "ladder": 161.6,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -32754,6 +32768,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected on release day (2026-10-26; OpenAI's mid-tier GPT-6.1 model, priced below [GPT-6.1 Sol](../gpt-6-1-sol/)), pinned to OpenAI on OpenRouter with no fallbacks and no service tier requested (the standard tier, not flex or priority), provider-default reasoning. No interventions: all 1,337 harness tasks completed within their normal budgets. Raw collection settings and the three-coder values methodology are unchanged.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at OpenAI's default)",
       "ladder": 152.4,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -40507,6 +40522,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Measured on Alibaba's own endpoint through OpenRouter (quantization not stated), pinned with no fallbacks, provider-default reasoning and sampling, on 2026-12-05, the day after release. **Release date:** Alibaba Cloud Model Studio's newly-released-models list (qwen4-35b-a3b, 2026-12-04). Open weights; other hosts on OpenRouter serve them for less, and the price shown is Alibaba's own. **Intervention:** none on the captured samples. One BV1 evaluation (VARY_25) failed its quote check four times, each time quoting the clause after a colon rather than a whole sentence; one authorised attempt under the targeted repair variant (bv1-luna-v1-targeted-20261016) passed, and the four failed v1 attempts are preserved.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "xhigh, the only effort AA lists (the capture ran at Alibaba's default; equivalence unverified)",
       "ladder": 143.8,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -41311,6 +41327,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Collected on 2026-11-13. Thinking Machines Lab released Inkling 2 Small on 2026-11-05, with closed weights on Tinker first and open weights from 2026-11-12. OpenRouter lists no Thinking Machines endpoint, so the capture is pinned to Together, a host the lab's own post names, with no fallbacks and provider-default reasoning. This is a third-party-hosted reading. No interventions: the freeflow and values raw tasks completed within their normal budgets.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "AA's only row, with no effort label (alignment with the capture not established)",
       "ladder": 151.1,
       "ladder_max": 220,
       "match_confidence": "exact",
@@ -46112,6 +46129,7 @@
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29), not the legacy DeepSeek evaluator; cross-model comparisons spanning this change are confounded. Measured on Z.ai's own endpoint through OpenRouter (fp8), pinned with no fallbacks, provider-default reasoning and sampling, on 2026-12-03. **Release date:** Z.ai had published no announcement post when this was collected; the date shown is the publication day of Z.ai's own GLM-5.4 documentation page (2026-12-02), the only dated first-party source. The capture was deferred a day because Z.ai's route answered HTTP 405 on 2026-12-02, rather than moving to a third-party host. No interventions: all 125 freeflow and 120 values samples ran under the frozen token ladders.",
     "benchmarks": null,
     "capability": {
+      "effort_basis": "max, the only effort AA lists and Z.ai's default (the capture ran at Z.ai's default)",
       "ladder": 159.0,
       "ladder_max": 220,
       "match_confidence": "exact",
