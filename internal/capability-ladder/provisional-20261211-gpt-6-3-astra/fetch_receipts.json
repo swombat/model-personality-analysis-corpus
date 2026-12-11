@@ -1,0 +1,41 @@
+{
+  "gpt-6-3-astra-medium": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 632965,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-11",
+    "final_url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+    "html_bytes": 1074062,
+    "html_sha256": "ba8baedbfcceab4ef83c4c95203cb37213800117f44cf20e9a1f7b4857a277ba",
+    "http_status": 200,
+    "initialModels_len": 35,
+    "same_release_rows": [
+      [
+        "high",
+        "gpt-6-3-astra-high"
+      ],
+      [
+        "low",
+        "gpt-6-3-astra-low"
+      ],
+      [
+        "max",
+        "gpt-6-3-astra"
+      ],
+      [
+        "medium",
+        "gpt-6-3-astra-medium"
+      ],
+      [
+        "persistent",
+        "gpt-6-3-astra-persistent"
+      ],
+      [
+        "xhigh",
+        "gpt-6-3-astra-xhigh"
+      ]
+    ],
+    "title": "GPT-6.3 Astra Models - Intelligence, Performance &amp; Price Comparison | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+  }
+}

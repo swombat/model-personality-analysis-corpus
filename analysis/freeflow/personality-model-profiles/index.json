@@ -2877,5 +2877,17 @@
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/yi-6b-chat.md",
     "card": "analysis/freeflow/personality-model-cards/cards/yi-6b-chat.md"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "safe": "gpt-6-3-astra",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENRE_FICTION": 69,
+      "EXPRESSIVE_FREEFLOW": 56
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/gpt-6-3-astra.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md"
   }
 ]

@@ -1,0 +1,42 @@
+{
+  "gpt-6-3-astra": {
+    "aa_slug": "gpt-6-3-astra-medium",
+    "effort": "medium",
+    "intelligence_index": 57.2415063948594,
+    "ladder": 172.0,
+    "n": 3,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "automationbench": 0.7231829635089111,
+      "gdp_pdf": 0.324,
+      "omniscience_accuracy": 0.6043333333333333
+    },
+    "same_release_rows": [
+      [
+        "high",
+        "gpt-6-3-astra-high"
+      ],
+      [
+        "low",
+        "gpt-6-3-astra-low"
+      ],
+      [
+        "max",
+        "gpt-6-3-astra"
+      ],
+      [
+        "medium",
+        "gpt-6-3-astra-medium"
+      ],
+      [
+        "persistent",
+        "gpt-6-3-astra-persistent"
+      ],
+      [
+        "xhigh",
+        "gpt-6-3-astra-xhigh"
+      ]
+    ],
+    "theta": 167.4
+  }
+}

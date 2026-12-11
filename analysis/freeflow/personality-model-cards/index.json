@@ -1590,5 +1590,13 @@
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/yi-6b-chat.md",
     "difference_decision": "SINGLE_VARIANT"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "safe": "gpt-6-3-astra",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md",
+    "difference_decision": "SINGLE_VARIANT"
   }
 ]

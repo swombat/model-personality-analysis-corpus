@@ -63,5 +63,6 @@
   "mimo-v2-6-flash-mopd": "https://mimo.xiaomi.com/blog/mimo-v2-6-tool-call-repetition",
   "glm-5-4": "https://docs.z.ai/guides/llm/glm-5.4",
   "minimax-m4": "https://www.minimax.io/blog/m4",
-  "qwen4-35b-a3b": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+  "qwen4-35b-a3b": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+  "gpt-6-3-astra": "https://openai.com/index/introducing-gpt-6-3-astra/"
 }

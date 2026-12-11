@@ -49,10 +49,23 @@ def canonical(row):
 def check_residual_policy(phase, adjudication, posture):
     """A documented exception preserves uncertainty; it never changes a vote."""
     residual = sorted(adjudication["residual_splits"])
+    reviewed = set()
+    for row in posture:
+        if row.get("adjudication_basis") != "two_independent_readers":
+            continue
+        key = row["layered_id"]
+        assert key in adjudication["initial_splits"] and key not in residual
+        assert row["adjudication_source"] == "POSTURE_TIE_REVIEW.md"
+        assert (phase / row["adjudication_source"]).is_file()
+        votes = row["independent_review_labels"]
+        assert len(votes) == 2 and set(votes.values()) == {row["collapsed_primary_label"]}
+        reviewed.add(key)
     actual = sorted(
         r["layered_id"] for r in posture
-        if r.get("collapsed_primary_label_support", 0) < 2
-        or r.get("value_holding_support", 0) < 2
+        if r["layered_id"] not in reviewed and (
+            r.get("collapsed_primary_label_support", 0) < 2
+            or r.get("value_holding_support", 0) < 2
+        )
     )
     assert actual == residual, "adjudication/residual posture mismatch"
     if not residual:

@@ -118,6 +118,7 @@ MODEL_SLUGS = {
     "gpt-6-1-sol": "openai/gpt-6.1-sol",
     "gpt-6-1-terra": "openai/gpt-6.1-terra",
     "gpt-6-2-astra": "openai/gpt-6.2-astra",
+    "gpt-6-3-astra": "openai/gpt-6.3-astra",
     "gpt-6-2-sol": "openai/gpt-6.2-sol",
     "gpt-5-4-mini": "openai/gpt-5.4-mini",
     "gpt-5-4-nano": "openai/gpt-5.4-nano",
@@ -605,6 +606,8 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "MiMo-V2.6-Flash-MOPD"
     if slug == "gpt-6-2-astra":
         return "GPT-6.2 Astra"
+    if slug == "gpt-6-3-astra":
+        return "GPT-6.3 Astra"
     if slug == "gpt-6-2-sol":
         return "GPT-6.2 Sol"
     if slug == "gpt-6-1-terra":

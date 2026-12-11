@@ -1,0 +1,25 @@
+{
+  "cell": "gpt-6-3-astra-or-pin-openai",
+  "safe_cell": "gpt-6-3-astra-or-pin-openai",
+  "samples": 125,
+  "sample_kind_counts": {
+    "GENRE_FICTION": 69,
+    "EXPRESSIVE_FREEFLOW": 56
+  },
+  "confidence_counts": {
+    "Medium": 123,
+    "High": 2
+  },
+  "condition_counts": {
+    "SHORT": 25,
+    "MID": 25,
+    "LONG": 25,
+    "OPEN": 25,
+    "VARY": 25
+  },
+  "source_models": [
+    "openai/gpt-6.3-astra"
+  ],
+  "packet": "analysis/freeflow/personality-aggregates/gpt-6-3-astra-or-pin-openai/packet.md",
+  "aggregate": "analysis/freeflow/personality-aggregates/gpt-6-3-astra-or-pin-openai/aggregate.md"
+}

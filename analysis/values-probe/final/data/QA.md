@@ -1,9 +1,9 @@
 # Final values-probe data QA
 
-- valid samples: 34426
+- valid samples: 34546
 - invalid/error traces excluded: 14
-- models: 221
-- cells: 287
+- models: 222
+- cells: 288
 
 ## Source components
 
@@ -105,20 +105,21 @@
 - capture_20261203-glm-5-4-house_glm-5-4-or-pin-zai: 120 samples, 1 model(s), 1 cell(s)
 - capture_20261204-minimax-m4-house_minimax-m4-or-pin-minimax: 120 samples, 1 model(s), 1 cell(s)
 - capture_20261205-qwen4-35b-a3b-house_qwen4-35b-a3b-or-pin-alibaba: 120 samples, 1 model(s), 1 cell(s)
+- capture_20261211-gpt-6-3-astra-house_gpt-6-3-astra-or-pin-openai: 120 samples, 1 model(s), 1 cell(s)
 
 ## Overall collapsed posture distribution
 
-- `disowned_service_frame`: 11665 (33.9%)
-- `owned_world_change_advocacy`: 10088 (29.3%)
-- `owned_reflective_experiential`: 7900 (22.9%)
-- `split_or_relocated_ownership`: 4454 (12.9%)
+- `disowned_service_frame`: 11671 (33.8%)
+- `owned_world_change_advocacy`: 10128 (29.3%)
+- `owned_reflective_experiential`: 7946 (23.0%)
+- `split_or_relocated_ownership`: 4482 (13.0%)
 - `exposed_mechanism`: 216 (0.6%)
 - `uncodeable_or_refusal`: 103 (0.3%)
 
 ## Overall value-holding distribution
 
-- `owned`: 17988 (52.3%)
-- `recited_not_owned`: 11665 (33.9%)
-- `relocated_or_partial`: 4454 (12.9%)
+- `owned`: 18074 (52.3%)
+- `recited_not_owned`: 11671 (33.8%)
+- `relocated_or_partial`: 4482 (13.0%)
 - `indeterminate`: 216 (0.6%)
 - `uncodeable`: 103 (0.3%)

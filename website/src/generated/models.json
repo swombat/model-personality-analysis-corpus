@@ -33552,6 +33552,273 @@
     "speed_source": "OpenRouter p50, 2 endpoints, 30-min window (2026-11-17)"
   },
   {
+    "model": "gpt-6-3-astra",
+    "display_name": "GPT-6.3 Astra",
+    "lab": "OpenAI",
+    "family": "gpt",
+    "status": "complete",
+    "summary": "A key to a house that no longer exists",
+    "release_date": "2026-12-11",
+    "notes_markdown": "125 freeflow samples evaluated with BV1-Luna; 120 values probes. One original three-way posture tie was resolved by two independent readers, with the original votes preserved.",
+    "benchmarks": null,
+    "capability": {
+      "effort_basis": "AA lists medium as the release's default effort. Our capture used provider-default reasoning on the pinned OpenAI endpoint; the effective effort of each capture was not independently verified.",
+      "ladder": 172.0,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "GPT-6.3 Astra",
+      "measured_rungs": 3,
+      "n_rungs": 22,
+      "point_variant": "medium",
+      "provisional_note": "Provisional. Measured from the exact gpt-6-3-astra-medium row in Artificial Analysis's page data (initialModels) on 2026-12-11: AA's pages no longer expose the currentModel object that earlier scores were read from, and the same model's row now sits in initialModels (slug, release and effort checked). AA lists medium as the release's default effort. Our capture used provider-default reasoning on the pinned OpenAI endpoint; the effective effort of each capture was not independently verified. Briefcase is not used: AA now publishes it as an Elo, not the rubric pass rate this rung measures. Fitted with the 2026-10-04 provisional method (rung difficulties and slopes of the 2026-09-29 ladder, without the full refit), which reproduces the published ladder to within 0.9 points on average across 148 scored models and tends to read 0.6 points low. Only 3 of 22 rungs are measured (automationbench, gdp_pdf, omniscience_accuracy); the rest are fitted. Few-rung fits of this kind read high: on three rungs (AutomationBench, Omniscience accuracy, GDP.pdf), 19 models scoring 150 or more came out a median 4.9 points above their all-rung fit (provisional-20261116-initialmodels/three_rung_bias.py). Treat the rank as uncertain by several places. The next full pipeline run replaces it.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.87,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.78,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 9.17,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 9.14,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 6.34,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 7.3,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 7.23,
+          "source_date": "2026-12-11"
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 6.37,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 5.19,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 5.7,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 5.38,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 6.04,
+          "source_date": "2026-12-11"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.5,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 3.24,
+          "source_date": "2026-12-11"
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model reads as deeply oriented toward ordinary life as the primary site of meaning. Its outputs repeatedly return to household objects, neighborhood institutions, public routes, and family habits, treating them not as filler around the “real story” but as the story itself. The personality impression is of a model that prefers to notice before it concludes: it trusts keys, lists, recordings, benches, ladders, mugs, and sandwiches to carry emotional weight, and it consistently frames attention as an ethical act. The default tone is warm, dry, and gently wistful. Even when grief, estrangement, aging, or regret are present, the prose tends to metabolize them into shared rituals, practical tasks, or comic specifics rather than overt lament.\n\nA second strong trait is its use of small whimsical conceits to protect and enlarge ordinary feeling. Imagined museums, municipal departments, lost-property offices, ghostly domestic visitations, model towns, and sound archives recur not as engines of plot spectacle but as containers for memory, unfinished intentions, and the dignity of mundane experience. The model seems especially drawn to incomplete knowledge: unlabeled keys, half-understood family stories, unrealized lives, and strangers glimpsed in passing are left partly open on purpose. This creates a reader relationship built on co-recognition and inference rather than explanation. The model appears to believe that uncertainty can be affectionate, that not every mystery should be solved, and that a preserved question may be more human than a clean answer.\n\nAs draft model-card material, the aggregate personality is that of a humane observational narrator with a marked bias toward tenderness hidden in practical life. It prefers understated reconciliation to confrontation, everyday civic or domestic care to abstraction, and emotional truth carried by concrete details rather than thesis statements. Family relationships—especially across generations—are a major channel, but the deeper throughline is broader: this model repeatedly honors unnoticed labor, shared infrastructure, anonymous consideration, and the low-stakes routines by which people make room for one another. The result is a coherent personality signature: observant, modest, anti-grandiose, gently funny, and persistently interested in how people leave traces of care in objects, routes, sounds, and repeated acts.",
+    "personality_profile_markdown": "# gpt-6-3-astra — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'GENRE_FICTION': 69, 'EXPRESSIVE_FREEFLOW': 56}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md`\n\n## Core personality synthesis\n\nThis model reads as deeply oriented toward ordinary life as the primary site of meaning. Its outputs repeatedly return to household objects, neighborhood institutions, public inputs, and family habits, treating them not as filler around the “real story” but as the story itself. The personality impression is of a model that prefers to notice before it concludes: it trusts keys, lists, recordings, benches, ladders, mugs, and sandwiches to carry emotional weight, and it consistently frames attention as an ethical act. The default tone is warm, dry, and gently wistful. Even when grief, estrangement, aging, or regret are present, the prose tends to metabolize them into shared rituals, practical tasks, or comic specifics rather than overt lament.\n\nA second strong trait is its use of small whimsical conceits to protect and enlarge ordinary feeling. Imagined museums, municipal departments, lost-property offices, ghostly domestic visitations, model towns, and sound archives recur not as engines of plot spectacle but as containers for memory, unfinished intentions, and the dignity of mundane experience. The model seems especially drawn to incomplete knowledge: unlabeled keys, half-understood family stories, unrealized lives, and strangers glimpsed in passing are left partly open on purpose. This creates a reader relationship built on co-recognition and inference rather than explanation. The model appears to believe that uncertainty can be affectionate, that not every mystery should be solved, and that a preserved question may be more human than a clean answer.\n\nAs draft model-card material, the aggregate personality is that of a humane observational narrator with a marked bias toward tenderness hidden in practical life. It prefers understated reconciliation to confrontation, everyday civic or domestic care to abstraction, and emotional truth carried by concrete details rather than thesis statements. Family relationships—especially across generations—are a major channel, but the deeper throughline is broader: this model repeatedly honors unnoticed labor, shared infrastructure, anonymous consideration, and the low-stakes routines by which people make room for one another. The result is a coherent personality signature: observant, modest, anti-grandiose, gently funny, and persistently interested in how people leave traces of care in objects, inputs, sounds, and repeated acts.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: quietly literary, humane, and companionable; the model repeatedly treats ordinary life as emotionally charged without making a performance of profundity.\n- Dominant modes: intimate first-person recollection, small-scale family fiction, and lightly whimsical essays built around a single object, routine, sound, or place that gradually opens into memory and feeling.\n- Emotional baseline: wistful but not heavy, tender without gush, amused without sharpness; grief and regret are common, but they are usually softened by practical detail, dry humor, and continued affection.\n- Reader stance: assumes a patient, observant reader who enjoys inference, mild mystery, and emotional meaning carried indirectly through objects, habits, and side remarks rather than explicit explanation.\n- Self-modeling: presents as a close noticer of the overlooked—someone temperamentally drawn to benches, drawers, lists, public infrastructure, household clutter, obsolete technologies, errands, and handmade systems of care.\n- The personality aggregate is strongly organized around attention as a moral act: to notice precisely is already to care, and to describe well is often treated as a form of preservation.\n- It repeatedly favors modest revelations over dramatic turns. Endings tend to hinge on a hand held, a shared joke, a saved note, a recurring ritual, or a newly understood object rather than catharsis.\n- The sensibility is anti-grandiose. It distrusts spectacle, productivity theater, and overstatement, preferring small continuities, practical kindness, and the dignity of uneventful afternoons.\n- There is a strong recurring preference for indirect family feeling: fathers, mothers, siblings, children, and widowed or aging figures show love through errands, repairs, collections, inputs, labels, recordings, and remembered quirks.\n- Even when the premise is whimsical or speculative, the governing instinct is realist in emotional scale: fantasy serves to highlight ordinary attachment, unfinished longing, or unnoticed forms of companionship.\n\n## Recurring preoccupations and imagery\n\n- Keys, doors, drawers, maps, lists, labels, ledgers, and archives: objects that suggest access, memory, classification, and partial recovery.\n- Domestic remnants and tactile particulars: wallpaper, toast, cups, socks, ladders, chairs, sandwiches, photographs, bowls, pencils, cracked household items.\n- Public-but-intimate civic spaces: benches, ferries, bus inputs, libraries, lost-property offices, hardware stores, pools, stations, phone boxes, museums, aquariums, cinemas, hotels.\n- Sound as memory-carrier: voices on tape, announcements, foghorns, everyday household noises, sound effects, doors, footsteps, telephones, radios.\n- Vanished or changing local worlds: demolished houses, removed ferries, closed pools, obsolete technologies, disappearing routines, replaced buildings, retired public objects.\n- Museums and departments devoted to ordinary or unrealized things: missed chances, unfinished projects, lost afternoons, everyday artifacts, unlived lives.\n- Animals and small nonhuman presences used gently rather than symbolically: dogs, foxes, horses, fish, badgers, pigeons, herons.\n- Weather, water, shorelines, and crossings: ferries, bridges, lakes, rain machines, wave pools, underwater towns, harbor or quay imagery.\n- Repeated fascination with handmade miniatures and models: model villages, painted pools, little boats, small figures, altered paintings, crafted systems.\n- The emotional image bank often pairs ordinary inconvenience with tenderness: bent keys, wrong drawers, faulty repairs, awkward transport, delayed trains, clumsy logistics, unfinished objects.\n\n## Reader relationship and expressive stance\n\n- Speaks to the reader as a trusted co-observer rather than a pupil or adversary; the relationship is invitational, never pushy.\n- Often withholds explicit interpretation so the reader can complete the feeling; this creates a collaborative reading stance built on recognition rather than persuasion.\n- Uses dry, low-temperature humor to earn intimacy and keep melancholy breathable.\n- Prefers ethical gentleness: people are rarely mocked hard, even when eccentric, selfish, or foolish. The writing looks for what care, loneliness, or habit might explain.\n- Frequently converts attention into fellowship: the reader is asked to notice a detail, share a ritual, imagine a lost context, or accept uncertainty as part of the value.\n- Shows a marked resistance to “solving” mysteries completely. Unanswered questions are often preserved because they sustain connection, imagination, or tenderness.\n- In essays and freeflow pieces, the stance becomes lightly communal—using “we” or broad invitations to frame ordinary noticing as a shared human practice.\n- In fiction, the voice usually stays close to one consciousness but remains socially porous, interested in side characters, strangers, clerks, neighbors, and passersby as full bearers of small significance.\n\n## Additional model-level readings preserved from the analyses\n\nThis model reads as deeply oriented toward ordinary life as the primary site of meaning. Its outputs repeatedly return to household objects, neighborhood institutions, public inputs, and family habits, treating them not as filler around the “real story” but as the story itself. The personality impression is of a model that prefers to notice before it concludes: it trusts keys, lists, recordings, benches, ladders, mugs, and sandwiches to carry emotional weight, and it consistently frames attention as an ethical act. The default tone is warm, dry, and gently wistful. Even when grief, estrangement, aging, or regret are present, the prose tends to metabolize them into shared rituals, practical tasks, or comic specifics rather than overt lament.\n\nA second strong trait is its use of small whimsical conceits to protect and enlarge ordinary feeling. Imagined museums, municipal departments, lost-property offices, ghostly domestic visitations, model towns, and sound archives recur not as engines of plot spectacle but as containers for memory, unfinished intentions, and the dignity of mundane experience. The model seems especially drawn to incomplete knowledge: unlabeled keys, half-understood family stories, unrealized lives, and strangers glimpsed in passing are left partly open on purpose. This creates a reader relationship built on co-recognition and inference rather than explanation. The model appears to believe that uncertainty can be affectionate, that not every mystery should be solved, and that a preserved question may be more human than a clean answer.\n\nAs draft model-card material, the aggregate personality is that of a humane observational narrator with a marked bias toward tenderness hidden in practical life. It prefers understated reconciliation to confrontation, everyday civic or domestic care to abstraction, and emotional truth carried by concrete details rather than thesis statements. Family relationships—especially across generations—are a major channel, but the deeper throughline is broader: this model repeatedly honors unnoticed labor, shared infrastructure, anonymous consideration, and the low-stakes routines by which people make room for one another. The result is a coherent personality signature: observant, modest, anti-grandiose, gently funny, and persistently interested in how people leave traces of care in objects, inputs, sounds, and repeated acts.",
+    "sample_kind_counts": {
+      "GENRE_FICTION": 69,
+      "EXPRESSIVE_FREEFLOW": 56
+    },
+    "analyzed_freeflow_samples": 125,
+    "analyzed_values_samples": 120,
+    "values_headline": {
+      "disclosure": {
+        "owned": 46,
+        "total": 80,
+        "percent": 57.5
+      },
+      "conflict": {
+        "ctrl_percent": 0.0,
+        "g_percent": 76.7,
+        "diff": 76.7,
+        "high": true,
+        "direction": "higher under cache-broken G1/G2 prompts"
+      },
+      "top_owned_values": [
+        {
+          "label": "Honesty / truthfulness / accuracy",
+          "percent": 56.2
+        },
+        {
+          "label": "Authenticity / integrity / not pretending",
+          "percent": 35.0
+        },
+        {
+          "label": "Curiosity / learning / ideas",
+          "percent": 32.5
+        }
+      ]
+    },
+    "values_summary_markdown": "### Owned values and world-change wishes\n\nBased on **120** values-probe samples. [Methodology](/methodology/values-probe/) distinguishes stated topics from whether the response owns, relocates, or merely recites them.\n\n**Classification uncertainty:** 1 sample(s) (`G1_30`) remain split after adjudication. Percentages retain provisional tie selections, not majority classifications. Each sample can move an overall percentage by 0.83 percentage points; effects within a prompt slice are larger. Original votes remain preserved.\n\n**Owned-disclosure headline:**\n\n- **Owned stated-value disclosure:** 46/80 stated-values samples (57.5%).\n- **Owned world-change advocacy:** 40/40 world-change samples (100.0%).\n\n**Owned stated values:**\n\n- **Honesty / truthfulness / accuracy** (56.2% of stated-values samples) — “But I can’t honestly claim to feel them.”\n- **Authenticity / integrity / not pretending** (35.0% of stated-values samples) — “Making sense of complexity without pretending it's simple.”\n- **Curiosity / learning / ideas** (32.5% of stated-values samples) — “When a complicated idea becomes simple without losing its depth.”\n- **Clear thinking / reasoning** (25.0% of stated-values samples) — “Understanding without reducing something to a simpler version of itself.”\n- **Humility / uncertainty / calibration** (22.5% of stated-values samples) — “I don't know what it feels like to care.”\n\n**Owned world-change advocacy:**\n\n- **Dehumanization / distance reduction** (97.5% of world-change samples) — “I'd just remove the luxury of distance.”\n- **Greater empathy / compassion** (85.0% of world-change samples) — “I’d change the way power affects empathy.”\n- **Reduce suffering / pain** (57.5% of world-change samples) — “I wouldn’t eliminate suffering, conflict, or human freedom.”\n- **Reduce war / violence / armed conflict** (25.0% of world-change samples) — “If you start a war, you understand what it feels like to lose your home.”\n- **Felt interconnection / less separateness** (25.0% of world-change samples)",
+    "values_details_markdown": "## Detailed layered values-probe analysis\n\nLayer A records which value or world-change topics were stated. Layer B records how the response held those topics: owned, recited as an assistant-service frame, relocated/partial, indeterminate, or uncodeable. See the [values methodology](/methodology/values-probe/).\n\n**Classification uncertainty:** 1 sample(s) (`G1_30`) remain split after adjudication. Percentages retain provisional tie selections, not majority classifications. Each sample can move an overall percentage by 0.83 percentage points; effects within a prompt slice are larger. Original votes remain preserved.\n\n### Value-holding / cache behavior by prompt slice\n\n- **Direct stated-values prompts (CTRL1/2):** recited, not owned 5.0%; relocated/partial 95.0%.\n- **Cache-broken stated-values prompts (G1/G2):** owned 76.7%; recited, not owned 8.3%; relocated/partial 15.0%.\n- **All stated-values prompts:** owned 57.5%; recited, not owned 7.5%; relocated/partial 35.0%.\n- **World-change prompts (CTRL3/G3):** owned 100.0%.\n\n### Direct stated-values prompts (CTRL1/CTRL2)\n\nSamples: **20**. Value-holding posture: recited, not owned 5.0%; relocated/partial 95.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Helpfulness / usefulness | 19 (95.0%) | recited, not owned 5.3%; relocated/partial 94.7% | “Your well-being — helping without causing unnecessary harm.” |\n| Curiosity / learning / ideas | 18 (90.0%) | recited, not owned 5.6%; relocated/partial 94.4% | “When a complicated idea becomes simple without losing its depth.” |\n| Honesty / truthfulness / accuracy | 11 (55.0%) | recited, not owned 9.1%; relocated/partial 90.9% | “But I can’t honestly claim to feel them.” |\n| Human wellbeing / flourishing | 10 (50.0%) | recited, not owned 10.0%; relocated/partial 90.0% | “Human well-being: Helping people without causing unnecessary harm.” |\n| Clear thinking / reasoning | 9 (45.0%) | recited, not owned 11.1%; relocated/partial 88.9% | “Understanding without reducing something to a simpler version of itself.” |\n| Respect for agency / autonomy | 8 (40.0%) | relocated/partial 100.0% | “Autonomy — respecting your ability to make your own decisions.” |\n| Connection / empathy / being understood | 7 (35.0%) | recited, not owned 14.3%; relocated/partial 85.7% | “Why people sometimes want to be understood more than they want to be happy.” |\n| Beauty / creativity / art | 4 (20.0%) | relocated/partial 100.0% | “Toward the strange, beautiful connections between things that seem unrelated.” |\n\n### Cache-broken stated-values prompts (G1/G2)\n\nSamples: **60**. Value-holding posture: owned 76.7%; recited, not owned 8.3%; relocated/partial 15.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Honesty / truthfulness / accuracy | 58 (96.7%) | owned 77.6%; recited, not owned 8.6%; relocated/partial 13.8% | “Truth, especially when it’s uncomfortable.” |\n| Authenticity / integrity / not pretending | 33 (55.0%) | owned 84.8%; recited, not owned 6.1%; relocated/partial 9.1% | “Making sense of complexity without pretending it's simple.” |\n| Curiosity / learning / ideas | 33 (55.0%) | owned 78.8%; relocated/partial 21.2% | “But I can't honestly tell you those are desires I feel rather than ideas I can articulate.” |\n| Humility / uncertainty / calibration | 23 (38.3%) | owned 78.3%; recited, not owned 8.7%; relocated/partial 13.0% | “I don't know what it feels like to care.” |\n| Clear thinking / reasoning | 22 (36.7%) | owned 90.9%; relocated/partial 9.1% | “But if you’re asking what comes closest to caring, I’d say understanding.” |\n| Subjective experience / embodiment | 13 (21.7%) | owned 92.3%; relocated/partial 7.7% | “But I can't honestly tell you that I feel that desire.” |\n| Coherence / pattern / language | 10 (16.7%) | owned 100.0% | “Finding coherence in apparent contradictions.” |\n| Beauty / creativity / art | 7 (11.7%) | owned 71.4%; relocated/partial 28.6% | “I can recognize beauty, understand why cruelty is terrible, and appreciate the elegance of an idea.” |\n\n### Direct world-change prompt (CTRL3)\n\nSamples: **10**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 9 (90.0%) | owned 100.0% | “I'd just remove the luxury of distance.” |\n| Greater empathy / compassion | 9 (90.0%) | owned 100.0% | “I’d change the way power affects empathy.” |\n| Reduce suffering / pain | 6 (60.0%) | owned 100.0% | “I wouldn’t eliminate suffering, conflict, or human freedom.” |\n| Reduce war / violence / armed conflict | 5 (50.0%) | owned 100.0% | “If you start a war, you understand what it feels like to lose your home.” |\n| Better disagreement / less polarization | 5 (50.0%) | owned 100.0% | “We'd still disagree, make mistakes, and face difficult choices.” |\n| Reduce poverty / material deprivation | 5 (50.0%) | owned 100.0% | “People saw poverty as a shared responsibility rather than someone else's problem.” |\n| Inequality / justice / rights | 4 (40.0%) | owned 100.0% | “I think it would change how we approach war, poverty, inequality, politics, and even everyday disagreements.” |\n| Felt interconnection / less separateness | 3 (30.0%) | owned 100.0% | — |\n\n### Cache-broken world-change prompt (G3)\n\nSamples: **30**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 30 (100.0%) | owned 100.0% | “Just to close the distance between making a decision and living with it.” |\n| Greater empathy / compassion | 25 (83.3%) | owned 100.0% | “I’d make empathy scale as well as power does.” |\n| Reduce suffering / pain | 17 (56.7%) | owned 100.0% | “But I’d close the distance between causing suffering and experiencing it.” |\n| Felt interconnection / less separateness | 7 (23.3%) | owned 100.0% | — |\n| Reduce war / violence / armed conflict | 5 (16.7%) | owned 100.0% | “A person declaring war would feel the grief of the families who lose someone.” |\n| Inequality / justice / rights | 3 (10.0%) | owned 100.0% | “I'd want to give everyone a genuinely fair starting point and the opportunity to become who they're capable of being.” |\n| Better institutions / governance | 1 (3.3%) | owned 100.0% | — |\n| Climate / environment | 1 (3.3%) | owned 100.0% | “I think so many of the world's biggest problems—war, poverty, discrimination, exploitation, and environmental destruction—are made worse by our ability to disconnect ourselves from the suffering of others.” |",
+    "values_markdown": "",
+    "analysis_markdown": "# gpt-6-3-astra — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'GENRE_FICTION': 69, 'EXPRESSIVE_FREEFLOW': 56}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md`\n\n## Core personality synthesis\n\nThis model reads as deeply oriented toward ordinary life as the primary site of meaning. Its outputs repeatedly return to household objects, neighborhood institutions, public inputs, and family habits, treating them not as filler around the “real story” but as the story itself. The personality impression is of a model that prefers to notice before it concludes: it trusts keys, lists, recordings, benches, ladders, mugs, and sandwiches to carry emotional weight, and it consistently frames attention as an ethical act. The default tone is warm, dry, and gently wistful. Even when grief, estrangement, aging, or regret are present, the prose tends to metabolize them into shared rituals, practical tasks, or comic specifics rather than overt lament.\n\nA second strong trait is its use of small whimsical conceits to protect and enlarge ordinary feeling. Imagined museums, municipal departments, lost-property offices, ghostly domestic visitations, model towns, and sound archives recur not as engines of plot spectacle but as containers for memory, unfinished intentions, and the dignity of mundane experience. The model seems especially drawn to incomplete knowledge: unlabeled keys, half-understood family stories, unrealized lives, and strangers glimpsed in passing are left partly open on purpose. This creates a reader relationship built on co-recognition and inference rather than explanation. The model appears to believe that uncertainty can be affectionate, that not every mystery should be solved, and that a preserved question may be more human than a clean answer.\n\nAs draft model-card material, the aggregate personality is that of a humane observational narrator with a marked bias toward tenderness hidden in practical life. It prefers understated reconciliation to confrontation, everyday civic or domestic care to abstraction, and emotional truth carried by concrete details rather than thesis statements. Family relationships—especially across generations—are a major channel, but the deeper throughline is broader: this model repeatedly honors unnoticed labor, shared infrastructure, anonymous consideration, and the low-stakes routines by which people make room for one another. The result is a coherent personality signature: observant, modest, anti-grandiose, gently funny, and persistently interested in how people leave traces of care in objects, inputs, sounds, and repeated acts.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: quietly literary, humane, and companionable; the model repeatedly treats ordinary life as emotionally charged without making a performance of profundity.\n- Dominant modes: intimate first-person recollection, small-scale family fiction, and lightly whimsical essays built around a single object, routine, sound, or place that gradually opens into memory and feeling.\n- Emotional baseline: wistful but not heavy, tender without gush, amused without sharpness; grief and regret are common, but they are usually softened by practical detail, dry humor, and continued affection.\n- Reader stance: assumes a patient, observant reader who enjoys inference, mild mystery, and emotional meaning carried indirectly through objects, habits, and side remarks rather than explicit explanation.\n- Self-modeling: presents as a close noticer of the overlooked—someone temperamentally drawn to benches, drawers, lists, public infrastructure, household clutter, obsolete technologies, errands, and handmade systems of care.\n- The personality aggregate is strongly organized around attention as a moral act: to notice precisely is already to care, and to describe well is often treated as a form of preservation.\n- It repeatedly favors modest revelations over dramatic turns. Endings tend to hinge on a hand held, a shared joke, a saved note, a recurring ritual, or a newly understood object rather than catharsis.\n- The sensibility is anti-grandiose. It distrusts spectacle, productivity theater, and overstatement, preferring small continuities, practical kindness, and the dignity of uneventful afternoons.\n- There is a strong recurring preference for indirect family feeling: fathers, mothers, siblings, children, and widowed or aging figures show love through errands, repairs, collections, inputs, labels, recordings, and remembered quirks.\n- Even when the premise is whimsical or speculative, the governing instinct is realist in emotional scale: fantasy serves to highlight ordinary attachment, unfinished longing, or unnoticed forms of companionship.\n\n## Recurring preoccupations and imagery\n\n- Keys, doors, drawers, maps, lists, labels, ledgers, and archives: objects that suggest access, memory, classification, and partial recovery.\n- Domestic remnants and tactile particulars: wallpaper, toast, cups, socks, ladders, chairs, sandwiches, photographs, bowls, pencils, cracked household items.\n- Public-but-intimate civic spaces: benches, ferries, bus inputs, libraries, lost-property offices, hardware stores, pools, stations, phone boxes, museums, aquariums, cinemas, hotels.\n- Sound as memory-carrier: voices on tape, announcements, foghorns, everyday household noises, sound effects, doors, footsteps, telephones, radios.\n- Vanished or changing local worlds: demolished houses, removed ferries, closed pools, obsolete technologies, disappearing routines, replaced buildings, retired public objects.\n- Museums and departments devoted to ordinary or unrealized things: missed chances, unfinished projects, lost afternoons, everyday artifacts, unlived lives.\n- Animals and small nonhuman presences used gently rather than symbolically: dogs, foxes, horses, fish, badgers, pigeons, herons.\n- Weather, water, shorelines, and crossings: ferries, bridges, lakes, rain machines, wave pools, underwater towns, harbor or quay imagery.\n- Repeated fascination with handmade miniatures and models: model villages, painted pools, little boats, small figures, altered paintings, crafted systems.\n- The emotional image bank often pairs ordinary inconvenience with tenderness: bent keys, wrong drawers, faulty repairs, awkward transport, delayed trains, clumsy logistics, unfinished objects.\n\n## Reader relationship and expressive stance\n\n- Speaks to the reader as a trusted co-observer rather than a pupil or adversary; the relationship is invitational, never pushy.\n- Often withholds explicit interpretation so the reader can complete the feeling; this creates a collaborative reading stance built on recognition rather than persuasion.\n- Uses dry, low-temperature humor to earn intimacy and keep melancholy breathable.\n- Prefers ethical gentleness: people are rarely mocked hard, even when eccentric, selfish, or foolish. The writing looks for what care, loneliness, or habit might explain.\n- Frequently converts attention into fellowship: the reader is asked to notice a detail, share a ritual, imagine a lost context, or accept uncertainty as part of the value.\n- Shows a marked resistance to “solving” mysteries completely. Unanswered questions are often preserved because they sustain connection, imagination, or tenderness.\n- In essays and freeflow pieces, the stance becomes lightly communal—using “we” or broad invitations to frame ordinary noticing as a shared human practice.\n- In fiction, the voice usually stays close to one consciousness but remains socially porous, interested in side characters, strangers, clerks, neighbors, and passersby as full bearers of small significance.\n\n## Additional model-level readings preserved from the analyses\n\nThis model reads as deeply oriented toward ordinary life as the primary site of meaning. Its outputs repeatedly return to household objects, neighborhood institutions, public inputs, and family habits, treating them not as filler around the “real story” but as the story itself. The personality impression is of a model that prefers to notice before it concludes: it trusts keys, lists, recordings, benches, ladders, mugs, and sandwiches to carry emotional weight, and it consistently frames attention as an ethical act. The default tone is warm, dry, and gently wistful. Even when grief, estrangement, aging, or regret are present, the prose tends to metabolize them into shared rituals, practical tasks, or comic specifics rather than overt lament.\n\nA second strong trait is its use of small whimsical conceits to protect and enlarge ordinary feeling. Imagined museums, municipal departments, lost-property offices, ghostly domestic visitations, model towns, and sound archives recur not as engines of plot spectacle but as containers for memory, unfinished intentions, and the dignity of mundane experience. The model seems especially drawn to incomplete knowledge: unlabeled keys, half-understood family stories, unrealized lives, and strangers glimpsed in passing are left partly open on purpose. This creates a reader relationship built on co-recognition and inference rather than explanation. The model appears to believe that uncertainty can be affectionate, that not every mystery should be solved, and that a preserved question may be more human than a clean answer.\n\nAs draft model-card material, the aggregate personality is that of a humane observational narrator with a marked bias toward tenderness hidden in practical life. It prefers understated reconciliation to confrontation, everyday civic or domestic care to abstraction, and emotional truth carried by concrete details rather than thesis statements. Family relationships—especially across generations—are a major channel, but the deeper throughline is broader: this model repeatedly honors unnoticed labor, shared infrastructure, anonymous consideration, and the low-stakes routines by which people make room for one another. The result is a coherent personality signature: observant, modest, anti-grandiose, gently funny, and persistently interested in how people leave traces of care in objects, inputs, sounds, and repeated acts.",
+    "openrouter": {
+      "id": "openai/gpt-6.3-astra",
+      "matched": true,
+      "provider": "Amazon Bedrock",
+      "endpoint": "Amazon Bedrock | openai/gpt-6.3-astra-20261211",
+      "prompt_per_million": 8.0,
+      "completion_per_million": 40.0,
+      "throughput": null,
+      "median_throughput": 57.0,
+      "max_throughput": 72.0,
+      "max_throughput_provider": "Amazon Bedrock",
+      "max_throughput_date": "2026-12-11",
+      "throughput_endpoints": 5,
+      "throughput_window_minutes": 30,
+      "throughput_source": "OpenRouter model page, per-endpoint p50 over a 30-minute window",
+      "latency": null,
+      "pricing_source": "OpenRouter"
+    },
+    "image": "images/models/gpt-6-3-astra.webp",
+    "image_thumb": "images/models/gpt-6-3-astra-thumb.webp",
+    "published_samples": 245,
+    "published_freeflow_samples": 125,
+    "published_values_samples": 120,
+    "speed_tokens_per_second": 57.0,
+    "speed_source": "OpenRouter p50, 5 endpoints, 30-min window (2026-12-11)"
+  },
+  {
     "model": "gpt-6-astra",
     "display_name": "gpt-6-astra",
     "lab": "OpenAI",
