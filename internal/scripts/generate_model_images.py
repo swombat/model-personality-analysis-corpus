@@ -1844,6 +1844,23 @@ PROMPTS: dict[str, str] = {
         "writing, no lettering anywhere, no painter's signature in any "
         "corner."
     ),
+    "gpt-6-3-astra": (
+        "A narrow kitchen in an old town house on a quiet weekday afternoon, "
+        "low gold light. A woman in her forties in a jumper, whole figure in "
+        "frame, stands at the counter with the cutlery drawer pulled all the "
+        "way out; from the very back, behind rubber bands, a birthday candle, "
+        "spare buttons and a torch, she has lifted one old brass door key on "
+        "a frayed loop of string with a blank paper tag, and she is weighing "
+        "it in her palm, half smiling. Through the window above the sink, "
+        "across the street, a gap in a row of terraced houses: a grassy empty "
+        "plot with a lone stone gatepost, three front steps that lead up to "
+        "nothing, a patch of wallpaper still showing on the neighbouring "
+        "wall, wildflowers, and an old man on a folding chair beside it with "
+        "a thermos, keeping it company. A dog asleep on the kitchen mat. "
+        "Warm, dryly wistful, affectionate, ordinary; nothing dramatic. The "
+        "tag is blank; no signs, no labels, no readable writing, no "
+        "lettering anywhere, no painter's signature in any corner."
+    ),
     "gpt-6-2-sol": (
         "Early evening in a narrow shared courtyard behind a row of old "
         "flats, the last warm light on the upper walls and the ground "
