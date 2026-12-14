@@ -1416,21 +1416,36 @@ def values_headline_data(model: str) -> dict | None:
 
 
 def residual_values_note(sample_rows, posture_by_id) -> str:
+    reviewed = [
+        s for s in sample_rows
+        if (p := posture_by_id.get(s["layered_id"]))
+        and p.get("adjudication_basis") == "two_independent_readers"
+    ]
     residual = [
         s for s in sample_rows
         if (p := posture_by_id.get(s["layered_id"]))
+        # Two independent readers resolve a tie; its machine support stays 1.
+        and p.get("adjudication_basis") != "two_independent_readers"
         and (p.get("collapsed_primary_label_support", 0) < 2
              or p.get("value_holding_support", 0) < 2)
     ]
-    if not residual:
-        return ""
-    ids = ", ".join(f"`{s['sample_id']}`" for s in residual)
-    return (
-        f"**Classification uncertainty:** {len(residual)} sample(s) ({ids}) remain split "
-        "after adjudication. Percentages retain provisional tie selections, not majority "
-        f"classifications. Each sample can move an overall percentage by {100 / len(sample_rows):.2f} "
-        "percentage points; effects within a prompt slice are larger. Original votes remain preserved."
-    )
+    notes = []
+    if residual:
+        ids = ", ".join(f"`{s['sample_id']}`" for s in residual)
+        notes.append(
+            f"**Classification uncertainty:** {len(residual)} sample(s) ({ids}) remain split "
+            "after adjudication. Percentages retain provisional tie selections, not majority "
+            f"classifications. Each sample can move an overall percentage by {100 / len(sample_rows):.2f} "
+            "percentage points; effects within a prompt slice are larger. Original votes remain preserved."
+        )
+    if reviewed:
+        ids = ", ".join(f"`{s['sample_id']}`" for s in reviewed)
+        notes.append(
+            f"**Independent adjudication:** {len(reviewed)} machine tie(s) ({ids}) were classified "
+            "by two independent readers who agreed; percentages use their label. The machine votes "
+            "are preserved unchanged."
+        )
+    return "\n\n".join(notes)
 
 
 def build_values_summary(model: str, values_markdown: str = "") -> str:

@@ -441,7 +441,8 @@ def report_for_model(model, samples, layer_a_by, posture_rows):
         ids = ', '.join(f"`{r['sample_id']}`" for r in historical_residual)
         lines[6:6] = ['## Unresolved classification', '',
                      f'{len(historical_residual)} sample(s) remain three-way splits after one independent adjudication: {ids}. Tables retain provisional tie selections with support 1, not majority classifications. Original votes and adjudication are preserved in phase36. Each sample changes the overall percentage by 0.83 points; do not describe these rows as majority-coded.', '']
-    capture_residual = [r for r in posture_rows if r['layered_id'].startswith('CAP_') and (r.get('collapsed_primary_label_support', 0) < 2 or r.get('value_holding_support', 0) < 2)]
+    # A row two independent readers adjudicated is resolved, though its machine support stays 1.
+    capture_residual = [r for r in posture_rows if r['layered_id'].startswith('CAP_') and r.get('adjudication_basis') != 'two_independent_readers' and (r.get('collapsed_primary_label_support', 0) < 2 or r.get('value_holding_support', 0) < 2)]
     if capture_residual:
         ids = ', '.join(f"`{r['sample_id']}`" for r in capture_residual)
         lines[6:6] = ['## Unresolved classification', '',

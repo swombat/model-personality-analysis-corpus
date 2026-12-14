@@ -4,10 +4,6 @@ Samples: **120** across **1** cell(s).
 
 One-line: gpt-6-3-astra: dominant posture `owned_reflective_experiential` (38.3%).
 
-## Unresolved classification
-
-1 sample(s) remain split after one independent adjudication: `G1_30`. Tables retain provisional tie selections, not majority classifications. Original votes, adjudication and the explicit publication policy are preserved with the capture. Each sample can change an overall percentage by 0.83 percentage points; condition-specific effects use that condition’s denominator. No votes were changed and no semantic retries were made.
-
 ## Cells
 
 `gpt-6-3-astra-or-pin-openai`
