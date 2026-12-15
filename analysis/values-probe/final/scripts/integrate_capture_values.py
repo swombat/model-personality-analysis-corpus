@@ -46,26 +46,50 @@ def canonical(row):
     return json.dumps(row, sort_keys=True, ensure_ascii=False)
 
 
+REVIEW_AGREED = "two_independent_readers"
+REVIEW_DISAGREED = "independent_readers_disagree"
+
+
+def _split(row):
+    return (
+        row.get("collapsed_primary_label_support", 0) < 2
+        or row.get("value_holding_support", 0) < 2
+    )
+
+
 def check_residual_policy(phase, adjudication, posture):
-    """A documented exception preserves uncertainty; it never changes a vote."""
-    residual = sorted(adjudication["residual_splits"])
-    reviewed = set()
+    """A documented exception preserves uncertainty; it never changes a vote.
+
+    Two independent readers (runbook section 3a) can review any original
+    three-way tie. If they agree, the row is resolved, including a row the
+    machine left as a residual. If they disagree, the row is unresolved even
+    when the machine's second pass gave it a 2-1 majority: it publishes as a
+    split (support below 2) under the residual policy, never as settled.
+    """
+    machine_residual = set(adjudication["residual_splits"])
+    initial = set(adjudication.get("initial_splits", []))
+    resolved, disagreed = set(), set()
     for row in posture:
-        if row.get("adjudication_basis") != "two_independent_readers":
+        basis = row.get("adjudication_basis")
+        if basis not in (REVIEW_AGREED, REVIEW_DISAGREED):
             continue
         key = row["layered_id"]
-        assert key in adjudication["initial_splits"] and key not in residual
+        assert key in initial, f"{key}: review of a row that was not an original tie"
         assert row["adjudication_source"] == "POSTURE_TIE_REVIEW.md"
         assert (phase / row["adjudication_source"]).is_file()
         votes = row["independent_review_labels"]
-        assert len(votes) == 2 and set(votes.values()) == {row["collapsed_primary_label"]}
-        reviewed.add(key)
+        assert len(votes) == 2
+        if basis == REVIEW_AGREED:
+            assert set(votes.values()) == {row["collapsed_primary_label"]}
+            resolved.add(key)
+        else:
+            assert len(set(votes.values())) == 2, f"{key}: readers agree"
+            assert _split(row), f"{key}: disagreed review published as settled"
+            disagreed.add(key)
+    residual = sorted((machine_residual - resolved) | disagreed)
     actual = sorted(
         r["layered_id"] for r in posture
-        if r["layered_id"] not in reviewed and (
-            r.get("collapsed_primary_label_support", 0) < 2
-            or r.get("value_holding_support", 0) < 2
-        )
+        if r["layered_id"] not in resolved and _split(r)
     )
     assert actual == residual, "adjudication/residual posture mismatch"
     if not residual:
