@@ -1,0 +1,5 @@
+{
+ "evaluator_arm": "bv1-luna-v1.2-offline-20261110",
+ "output_sha256": "c591f2e2c58da0c59c619352b0b5df3ebc5fd41c843cc516193e619abee8b8a4",
+ "source_sha256": "56d47f069eabb65376a3c1f53555751390e1d49e8c4b1041963e5fd8189fb051"
+}

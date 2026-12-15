@@ -1,0 +1,12 @@
+{
+ "arm": "bv1-luna-v1.2-offline-20261110",
+ "attempt_file": "/home/agent/work/mpac/analysis/values-probe/model-coding/layered/capture_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214-or-pin-deepseek/freeflow_bv1_luna_v1/attempt_responses/CAP_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214_BV1_VARY_7/1797317713053818963.json",
+ "attempt_sha256": "b34f55985e966e78beba0a687ff7cf634ce56503485d75dc3037048742ad6742",
+ "original_arm": "bv1-luna-v1-20260929",
+ "output_sha256": "c591f2e2c58da0c59c619352b0b5df3ebc5fd41c843cc516193e619abee8b8a4",
+ "request_sha256": "5bec2fddb3b3ad00b9fe77a7407b71bac0170e1555fbfaa9050209a8bd1966b7",
+ "response_sha256": "84b4faff8763eeeb4a0b3f235a125b6162eb2789a1c0a4a46b9c3e12e8253237",
+ "source_sha256": "56d47f069eabb65376a3c1f53555751390e1d49e8c4b1041963e5fd8189fb051",
+ "validator": "bv1-luna-v1.2-validator-20261110",
+ "validator_code_sha256": "7c768e64769fbd501db415126d09d5f65583435d2fc0fef8e28b3b43cc93518d"
+}

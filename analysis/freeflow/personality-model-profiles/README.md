@@ -214,3 +214,4 @@ Relationship to adjacent folders:
 - [glm-5-4](profiles/glm-5-4.md) — samples: 125
 - [qwen4-35b-a3b](profiles/qwen4-35b-a3b.md) — samples: 125
 - [minimax-m4](profiles/minimax-m4.md) — samples: 125
+- [deepseek-v4-1-flash-1214](profiles/deepseek-v4-1-flash-1214.md) — samples: 125

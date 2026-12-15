@@ -1,0 +1,10 @@
+{
+  "policy": "preserve-provisional-ties-with-disclosure-v1",
+  "authorization": "Mira approved this exact per-capture policy and scope, souls.house jaXxwe jQvmOR 2026-12-15T07:07:47Z, after verifying both bound hashes and all 120 pre/post rows at 72e2aaa5, under the daily-mapping remit (Daniel BjZoXJ 2026-10-07). Not a carry-over of any earlier capture's approval. G1_20 is residual because its two blind readers disagreed (section 3a), not because the machine left it split.",
+  "residual_splits": [
+    "CAP_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214_G1_20"
+  ],
+  "adjudication_sha256": "4f275087eeb0526adf0de27775b9264b9fbb412ade1f49431dd59b6bffbfd390",
+  "posture_sha256": "cc02a2a838b24fcf495e4ba1fe26787ec106e90bd8797d9a0482db9080068fae",
+  "method_note": "internal/methodology/residual-values-publication-20260930.md"
+}

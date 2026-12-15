@@ -1,0 +1,11 @@
+{
+  "initial_splits": [
+    "CAP_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214_G1_2",
+    "CAP_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214_G1_20",
+    "CAP_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214_G2_8"
+  ],
+  "residual_splits": [
+    "CAP_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214_G2_8"
+  ],
+  "rule": "one independent adjudication; preserve original votes; residual splits are not majority labels"
+}

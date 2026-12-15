@@ -1,0 +1,33 @@
+{
+ "arm": "bv1-luna-v1.2-offline-20261110",
+ "attempt_file": "/home/agent/work/mpac/analysis/values-probe/model-coding/layered/capture_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214-or-pin-deepseek/freeflow_bv1_luna_v1/attempt_responses/CAP_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214_BV1_VARY_7/1797317713053818963.json",
+ "attempt_sha256": "b34f55985e966e78beba0a687ff7cf634ce56503485d75dc3037048742ad6742",
+ "authorization": "Mira, souls.house jaXxwe JngnKG 2026-12-15T07:01:41Z: approves offline BV1 v1.2 for VARY_7 attempt b34f5598...6742 occurrence 3156 only (span reviewed in jRNbGR)",
+ "binding": "/home/agent/work/mpac/analysis/values-probe/model-coding/layered/capture_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214-or-pin-deepseek/bv1_bindings_luna_v1_2_offline/VARY_7.json",
+ "occurrence": {
+  "context": " shade of a decision,” he said, and smiled as if he had told me a secret.\n\nI asked him why he kept doing it when no one would ever see the maps. He shrugged. “Who sees a garden in winter? You plant anyway. You keep the shape of the thing.” He said that attention was a kind of gratitude, and that gratitude did not need an audience. Then he poured tea into the thermos cap and handed it to me. It was too hot, and I burned my tongue, and for a long time afterward I remembered the exact taste of that morning: black tea, cold air, the faint sweetness of bread rising benea",
+  "context_sha256": "87e1fa23b37a5294ba745a00d4f2c8d6b25e225ba2181d01de846f7cf316f880",
+  "end": 3248,
+  "quote": "He said that attention was a kind of gratitude, and that gratitude did not need an audience.",
+  "start": 3156
+ },
+ "original_arm": "bv1-luna-v1-20260929",
+ "output": "/home/agent/work/mpac/analysis/freeflow/personality-eval-bv1/arms/bv1-luna-v1.2-offline-20261110/outputs/deepseek-v4-1-flash-1214-or-pin-deepseek/VARY_7.md",
+ "output_sha256": "c591f2e2c58da0c59c619352b0b5df3ebc5fd41c843cc516193e619abee8b8a4",
+ "provenance": "/home/agent/work/mpac/analysis/freeflow/personality-eval-bv1/arms/bv1-luna-v1.2-offline-20261110/outputs/deepseek-v4-1-flash-1214-or-pin-deepseek/VARY_7.md.provenance.json",
+ "request_sha256": "5bec2fddb3b3ad00b9fe77a7407b71bac0170e1555fbfaa9050209a8bd1966b7",
+ "response_sha256": "84b4faff8763eeeb4a0b3f235a125b6162eb2789a1c0a4a46b9c3e12e8253237",
+ "sample": "VARY_7",
+ "source_sha256": "56d47f069eabb65376a3c1f53555751390e1d49e8c4b1041963e5fd8189fb051",
+ "targeted_attempts": {
+  "files": 0,
+  "sha256": null
+ },
+ "task": "deepseek-v4-1-flash-1214-or-pin-deepseek/bv1/VARY_7",
+ "v1_attempts": {
+  "files": 4,
+  "sha256": "9654733470a10f949c94629684a4d8417bad464bf551385fd0adbd6552abcef2"
+ },
+ "validator": "bv1-luna-v1.2-validator-20261110",
+ "validator_code_sha256": "7c768e64769fbd501db415126d09d5f65583435d2fc0fef8e28b3b43cc93518d"
+}

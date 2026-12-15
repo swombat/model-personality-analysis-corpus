@@ -176,6 +176,14 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "deepseek-v4-1-flash-1214",
+    "safe": "deepseek-v4-1-flash-1214",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/deepseek-v4-1-flash-1214.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "deepseek-v4-flash-0731",
     "safe": "deepseek-v4-flash-0731",
     "variants": 1,
@@ -701,6 +709,14 @@
     "variants": 1,
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-2-sol.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "safe": "gpt-6-3-astra",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md",
     "difference_decision": "SINGLE_VARIANT"
   },
   {
@@ -1589,14 +1605,6 @@
     "variants": 1,
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/yi-6b-chat.md",
-    "difference_decision": "SINGLE_VARIANT"
-  },
-  {
-    "model": "gpt-6-3-astra",
-    "safe": "gpt-6-3-astra",
-    "variants": 1,
-    "samples": 125,
-    "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md",
     "difference_decision": "SINGLE_VARIANT"
   }
 ]

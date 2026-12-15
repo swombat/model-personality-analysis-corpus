@@ -287,6 +287,19 @@
     "card": "analysis/freeflow/personality-model-cards/cards/deepseek-v4-1-flash-1017.md"
   },
   {
+    "model": "deepseek-v4-1-flash-1214",
+    "safe": "deepseek-v4-1-flash-1214",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 83,
+      "GENERIC_ESSAY": 33,
+      "GENRE_FICTION": 9
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/deepseek-v4-1-flash-1214.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/deepseek-v4-1-flash-1214.md"
+  },
+  {
     "model": "deepseek-v4-flash-0731",
     "safe": "deepseek-v4-flash-0731",
     "analysis_inputs": 1,
@@ -1210,6 +1223,18 @@
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/gpt-6-2-sol.md",
     "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-2-sol.md"
+  },
+  {
+    "model": "gpt-6-3-astra",
+    "safe": "gpt-6-3-astra",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENRE_FICTION": 69,
+      "EXPRESSIVE_FREEFLOW": 56
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/gpt-6-3-astra.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md"
   },
   {
     "model": "gpt-6-astra",
@@ -2877,17 +2902,5 @@
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/yi-6b-chat.md",
     "card": "analysis/freeflow/personality-model-cards/cards/yi-6b-chat.md"
-  },
-  {
-    "model": "gpt-6-3-astra",
-    "safe": "gpt-6-3-astra",
-    "analysis_inputs": 1,
-    "samples": 125,
-    "sample_kind_counts": {
-      "GENRE_FICTION": 69,
-      "EXPRESSIVE_FREEFLOW": 56
-    },
-    "profile": "analysis/freeflow/personality-model-profiles/profiles/gpt-6-3-astra.md",
-    "card": "analysis/freeflow/personality-model-cards/cards/gpt-6-3-astra.md"
   }
 ]

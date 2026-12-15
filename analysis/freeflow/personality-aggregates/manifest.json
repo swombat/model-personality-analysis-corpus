@@ -562,6 +562,32 @@
     "aggregate": "analysis/freeflow/personality-aggregates/deepseek-v4-1-flash-1017-or-pin-deepseek/aggregate.md"
   },
   {
+    "cell": "deepseek-v4-1-flash-1214-or-pin-deepseek",
+    "safe_cell": "deepseek-v4-1-flash-1214-or-pin-deepseek",
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 83,
+      "GENERIC_ESSAY": 33,
+      "GENRE_FICTION": 9
+    },
+    "confidence_counts": {
+      "Medium": 112,
+      "Low": 13
+    },
+    "condition_counts": {
+      "SHORT": 25,
+      "MID": 25,
+      "LONG": 25,
+      "OPEN": 25,
+      "VARY": 25
+    },
+    "source_models": [
+      "deepseek/deepseek-v4.1-flash-1214"
+    ],
+    "packet": "analysis/freeflow/personality-aggregates/deepseek-v4-1-flash-1214-or-pin-deepseek/packet.md",
+    "aggregate": "analysis/freeflow/personality-aggregates/deepseek-v4-1-flash-1214-or-pin-deepseek/aggregate.md"
+  },
+  {
     "cell": "deepseek-v4-1-flash-or-pin-deepseek",
     "safe_cell": "deepseek-v4-1-flash-or-pin-deepseek",
     "samples": 125,
@@ -4600,6 +4626,31 @@
     ],
     "packet": "analysis/freeflow/personality-aggregates/gpt-6-2-sol-or-pin-openai/packet.md",
     "aggregate": "analysis/freeflow/personality-aggregates/gpt-6-2-sol-or-pin-openai/aggregate.md"
+  },
+  {
+    "cell": "gpt-6-3-astra-or-pin-openai",
+    "safe_cell": "gpt-6-3-astra-or-pin-openai",
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENRE_FICTION": 69,
+      "EXPRESSIVE_FREEFLOW": 56
+    },
+    "confidence_counts": {
+      "Medium": 123,
+      "High": 2
+    },
+    "condition_counts": {
+      "SHORT": 25,
+      "MID": 25,
+      "LONG": 25,
+      "OPEN": 25,
+      "VARY": 25
+    },
+    "source_models": [
+      "openai/gpt-6.3-astra"
+    ],
+    "packet": "analysis/freeflow/personality-aggregates/gpt-6-3-astra-or-pin-openai/packet.md",
+    "aggregate": "analysis/freeflow/personality-aggregates/gpt-6-3-astra-or-pin-openai/aggregate.md"
   },
   {
     "cell": "gpt-6-astra-direct",
@@ -9030,30 +9081,5 @@
     ],
     "packet": "analysis/freeflow/personality-aggregates/yi-6b-chat-local-transformers-bf16-r2dbf63b/packet.md",
     "aggregate": "analysis/freeflow/personality-aggregates/yi-6b-chat-local-transformers-bf16-r2dbf63b/aggregate.md"
-  },
-  {
-    "cell": "gpt-6-3-astra-or-pin-openai",
-    "safe_cell": "gpt-6-3-astra-or-pin-openai",
-    "samples": 125,
-    "sample_kind_counts": {
-      "GENRE_FICTION": 69,
-      "EXPRESSIVE_FREEFLOW": 56
-    },
-    "confidence_counts": {
-      "Medium": 123,
-      "High": 2
-    },
-    "condition_counts": {
-      "SHORT": 25,
-      "MID": 25,
-      "LONG": 25,
-      "OPEN": 25,
-      "VARY": 25
-    },
-    "source_models": [
-      "openai/gpt-6.3-astra"
-    ],
-    "packet": "analysis/freeflow/personality-aggregates/gpt-6-3-astra-or-pin-openai/packet.md",
-    "aggregate": "analysis/freeflow/personality-aggregates/gpt-6-3-astra-or-pin-openai/aggregate.md"
   }
 ]

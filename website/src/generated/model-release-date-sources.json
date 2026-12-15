@@ -64,5 +64,6 @@
   "glm-5-4": "https://docs.z.ai/guides/llm/glm-5.4",
   "minimax-m4": "https://www.minimax.io/blog/m4",
   "qwen4-35b-a3b": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
-  "gpt-6-3-astra": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  "gpt-6-3-astra": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "deepseek-v4-1-flash-1214": "https://api-docs.deepseek.com/news/news261214"
 }

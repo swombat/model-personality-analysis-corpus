@@ -173,6 +173,7 @@ MODEL_SLUGS = {
     "space-bunny-alpha": "stealth/space-bunny-alpha",
     "deepseek-v4-pro-0813": "deepseek/deepseek-v4-pro-0813",
     "deepseek-v4-1-flash-1017": "deepseek/deepseek-v4.1-flash-1017",
+    "deepseek-v4-1-flash-1214": "deepseek/deepseek-v4.1-flash-1214",
     "chatglm2-6b": "zai-org/chatglm2-6b",
     "chatglm3-6b": "zai-org/chatglm3-6b",
     "glm-4-9b-chat-hf": "zai-org/glm-4-9b-chat-hf",
@@ -289,6 +290,7 @@ FIRST_PARTY_API_PRICING = {
     # weekdays, is double). OpenRouter's cheapest listing is a third-party host at
     # $0.08/$0.24; its DeepSeek endpoint, which the capture pinned, is $0.15/$0.60.
     "deepseek-v4-1-flash-1017": (0.15, 0.60, "DeepSeek API (off-peak; peak is double)"),
+    "deepseek-v4-1-flash-1214": (0.15, 0.60, "DeepSeek API (off-peak; peak is double)"),
     # Anthropic API pricing: https://platform.claude.com/docs/en/about-claude/pricing
     "opus-5": (5.00, 25.00, "Anthropic API"),
     "opus-5-5": (4.00, 20.00, "Anthropic API"),
@@ -633,6 +635,8 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "DeepSeek V4.1 Flash"
     if slug == "deepseek-v4-1-flash-1017":
         return "DeepSeek V4.1 Flash 1017"
+    if slug == "deepseek-v4-1-flash-1214":
+        return "DeepSeek V4.1 Flash 1214"
     if slug == "mercury-2-5":
         return "Mercury 2.5"
     if slug == "mercury-3":

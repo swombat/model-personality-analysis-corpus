@@ -1801,6 +1801,20 @@ PROMPTS: dict[str, str] = {
         "readable writing, no lettering anywhere, no painter's signature in "
         "any corner."
     ),
+    "deepseek-v4-1-flash-1214": (
+        "A slow regional train carriage in late afternoon, the window still "
+        "beaded from a rain that has just passed, wet fields and a line of "
+        "poplars sliding by in low gold light. One person sits alone by the "
+        "window, whole figure in frame, coat unbuttoned, hands resting empty in "
+        "their lap, no phone, no book open, simply looking out, unhurried. On "
+        "the seat beside them a small stack of closed, unread books, tied with "
+        "string, waiting. A broad slant of sunlight crosses the empty carriage "
+        "and dust motes drift slowly in it. The emptiness is not lack but a "
+        "room to live in: a place inhabited, not a problem being solved. "
+        "Quiet, spacious, gently content. No titles on any spine, no signs, "
+        "no route maps, no seat numbers, no lettering anywhere, no painter's "
+        "signature in any corner."
+    ),
     "deepseek-v4-1-flash-1017": (
         "A city pavement just after rain, early morning, low gold sun. One "
         "person in an ordinary coat has stopped mid-walk and crouched, whole "

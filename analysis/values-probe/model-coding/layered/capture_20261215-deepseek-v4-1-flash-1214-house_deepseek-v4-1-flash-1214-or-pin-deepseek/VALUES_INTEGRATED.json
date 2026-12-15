@@ -1,0 +1,8 @@
+{
+  "state": "values_integrated",
+  "model": "deepseek-v4-1-flash-1214",
+  "samples": 120,
+  "source": "capture_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214-or-pin-deepseek",
+  "site_entry_present": false,
+  "publication_complete": false
+}
