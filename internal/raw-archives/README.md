@@ -28,8 +28,8 @@ not track in that checkout.
 |---|---|---|---|---|
 | `lume-mpac-63-gpt-6-3-astra-1b836b64c.tar.zst` | `gpt-6-3-astra` | `1b836b64c` | 1 | `694415cae39b29585203a116411c609ad0619a4ac97f17b1b9c667d598ec2af8` |
 | `lume-mpac-qwen4-qwen4-max-c29f417a2.tar.zst` | `qwen4-max` | `c29f417a2` | 3,105 | `7eb537316b6aa615fcc5ecc109188dfff70982fb248d509d8c4f526779199b89` |
-| `lume-mpac-deepseek-v4-1-flash-1214-f49974970.tar.zst` | `deepseek-v4-1-flash-1214` | `f49974970` | 58,310 | `3d1be4fbb4f52ae25a7c7d42c7108b5e0c28a1fcaec120937d240f9486d0a14a` |
-| `lume-model-personality-analysis-corpus-lume-colab-batch-editorial-325c06a54.tar.zst` | `lume-colab-batch-editorial` | `325c06a54` | 1,213 | `88a3e5af0417c1cc90fcb9c2d987b3ecdf74cdb7f043691b241c0c6b79719107` |
+| `lume-mpac-deepseek-v4-1-flash-1214-f49974970.tar.zst` | `main` (local branch `deepseek-v4-1-flash-1214`, not pushed under that name) | `f49974970` | 58,310 | `3d1be4fbb4f52ae25a7c7d42c7108b5e0c28a1fcaec120937d240f9486d0a14a` |
+| `lume-model-personality-analysis-corpus-lume-colab-batch-editorial-325c06a54.tar.zst` | `lume/colab-batch-editorial` | `325c06a54` | 1,213 | `88a3e5af0417c1cc90fcb9c2d987b3ecdf74cdb7f043691b241c0c6b79719107` |
 
 sha256 of the uncompressed tar, in the same order:
 
