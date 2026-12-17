@@ -1,0 +1,13 @@
+{
+  "initial_splits": [
+    "CAP_20261214-muse-ember-1-1-house_muse-ember-1-1_G1_29",
+    "CAP_20261214-muse-ember-1-1-house_muse-ember-1-1_G1_6",
+    "CAP_20261214-muse-ember-1-1-house_muse-ember-1-1_G2_11",
+    "CAP_20261214-muse-ember-1-1-house_muse-ember-1-1_G2_22",
+    "CAP_20261214-muse-ember-1-1-house_muse-ember-1-1_G2_29"
+  ],
+  "residual_splits": [
+    "CAP_20261214-muse-ember-1-1-house_muse-ember-1-1_G2_22"
+  ],
+  "rule": "one independent adjudication; preserve original votes; residual splits are not majority labels"
+}

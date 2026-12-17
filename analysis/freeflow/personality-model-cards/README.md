@@ -206,3 +206,4 @@ Clean model-level personality cards collapsed from the freeflow personality anal
 - [qwen4-35b-a3b](cards/qwen4-35b-a3b.md) — samples: 125
 - [minimax-m4](cards/minimax-m4.md) — samples: 125
 - [deepseek-v4-1-flash-1214](cards/deepseek-v4-1-flash-1214.md) — samples: 125
+- [muse-ember-1-1](cards/muse-ember-1-1.md) — samples: 125

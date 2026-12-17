@@ -2181,6 +2181,18 @@
     "card": "analysis/freeflow/personality-model-cards/cards/muse-ember.md"
   },
   {
+    "model": "muse-ember-1-1",
+    "safe": "muse-ember-1-1",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 116,
+      "GENRE_FICTION": 9
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/muse-ember-1-1.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/muse-ember-1-1.md"
+  },
+  {
     "model": "muse-glimmer-30b",
     "safe": "muse-glimmer-30b",
     "analysis_inputs": 1,

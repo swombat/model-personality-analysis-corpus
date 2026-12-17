@@ -1280,6 +1280,14 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "muse-ember-1-1",
+    "safe": "muse-ember-1-1",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/muse-ember-1-1.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "muse-glimmer-30b",
     "safe": "muse-glimmer-30b",
     "variants": 1,

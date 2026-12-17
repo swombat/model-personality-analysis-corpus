@@ -1,0 +1,23 @@
+{
+  "muse-ember-1-1": {
+    "aa_slug": "muse-ember-1-1",
+    "effort": "max",
+    "intelligence_index": 40.76129367865,
+    "ladder": 156.0,
+    "n": 4,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "automationbench": 0.7159383396642525,
+      "gdp_pdf": 0.274,
+      "mlcr": 0.227777777777778,
+      "omniscience_accuracy": 0.24966666666666668
+    },
+    "same_release_rows": [
+      [
+        "max",
+        "muse-ember-1-1"
+      ]
+    ],
+    "theta": 162.2
+  }
+}

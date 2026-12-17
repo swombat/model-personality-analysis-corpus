@@ -1,0 +1,21 @@
+{
+  "muse-ember-1-1": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 453488,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-17",
+    "final_url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+    "html_bytes": 911856,
+    "html_sha256": "b446277885d17bfbc440891337461f05f3802a9125b2722c91ef6348fbaccc44",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "same_release_rows": [
+      [
+        "max",
+        "muse-ember-1-1"
+      ]
+    ],
+    "title": "Muse Ember 1.1 - Intelligence, Performance &amp; Price Analysis | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
+  }
+}

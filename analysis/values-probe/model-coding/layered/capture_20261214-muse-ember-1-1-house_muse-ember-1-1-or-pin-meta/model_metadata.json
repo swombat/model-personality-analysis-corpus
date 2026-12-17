@@ -1,0 +1,12 @@
+{
+  "model": "meta/muse-ember-1.1:free",
+  "slug": "muse-ember-1-1",
+  "label": "muse-ember-1-1-or-pin-meta",
+  "family": "meta",
+  "or_provider": "Meta",
+  "quantization": "unknown",
+  "release_date": "2026-12-08",
+  "release_date_source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+  "endpoint_snapshot": "notes/muse-ember-1-1-2026-12-08/endpoints.json",
+  "release_date_status": "sourced"
+}
