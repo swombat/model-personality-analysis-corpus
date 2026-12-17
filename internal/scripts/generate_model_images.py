@@ -1801,6 +1801,22 @@ PROMPTS: dict[str, str] = {
         "readable writing, no lettering anywhere, no painter's signature in "
         "any corner."
     ),
+    "muse-ember-1-1": (
+        "A small kitchen table by a window in mid-morning, soft side light, seen "
+        "from a little distance. A person sits at the table, their whole figure "
+        "and head well inside the frame with space above, pencil lifted and "
+        "paused just above an open notebook whose pages are blank and pale, "
+        "looking at the page with a quiet, amused patience. A small brown "
+        "sparrow is perched right on the open notebook itself, sitting on the "
+        "raised top edge of its pages as if the notebook were its chair. Beside the notebook lie a few "
+        "pocket things laid out like a tiny museum: a loose button, a "
+        "pressed violet still purple, a glass marble, a key with no lock. A "
+        "kitchen drawer stands half open, stuffed with string and old "
+        "envelopes. A mug of tea steams faintly. Warm, unhurried, tender, "
+        "lightly funny. Ember orange, soft cream and sage green. The notebook "
+        "pages are empty, no writing on the envelopes, no lettering "
+        "anywhere, no painter's signature in any corner."
+    ),
     "deepseek-v4-1-flash-1214": (
         "A slow regional train carriage in late afternoon, the window still "
         "beaded from a rain that has just passed, wet fields and a line of "
