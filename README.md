@@ -5,7 +5,14 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-15:** v1.4.74 adds DeepSeek V4.1 Flash 1214 (new
+> **Status — 2026-12-17:** v1.4.75 adds Meta Muse Ember 1.1 (released
+> 2026-12-08) on Meta's pinned OpenRouter route, with 125 freeflow samples,
+> 120 values probes (five original posture ties adjudicated by two blind
+> readers; 0 unresolved splits), a strapline and banner, a map position, and
+> a provisional ladder score of 156.0 from four measured rungs. See
+> [`RELEASE_NOTES_v1.4.75.md`](RELEASE_NOTES_v1.4.75.md).
+>
+> v1.4.74 adds DeepSeek V4.1 Flash 1214 (new
 > weights, released 2026-12-14) on DeepSeek's pinned OpenRouter route, with
 > 125 freeflow samples and 120 values probes. One posture tie stays an
 > unresolved split after two blind readers disagreed; it is disclosed on the

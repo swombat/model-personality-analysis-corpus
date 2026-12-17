@@ -15882,6 +15882,273 @@
     "speed_source": "OpenRouter p50, 1 endpoint, 30-min window (2026-11-10)"
   },
   {
+    "model": "muse-ember-1-1",
+    "display_name": "muse-ember-1.1",
+    "lab": "Meta",
+    "family": "muse",
+    "status": "complete",
+    "summary": "A notebook is a chair for a thought",
+    "release_date": "2026-12-08",
+    "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). Collected 2026-12-14 via Meta's pinned OpenRouter endpoint (`meta/muse-ember-1.1:free`, no fallbacks, provider-default reasoning) during Meta's introductory free week (through 2026-12-15); the paid listing `meta/muse-ember-1.1` ($0.07/M in, $0.35/M out) serves the same weights (`meta/muse-ember-1.1-20261208`). Release date 2026-12-08 from Meta's versioned endpoint id and press coverage (Meta's developer blog post carries no date). No raw-capture or BV1 interventions. Values: five original three-way posture ties (G1_6, G1_29, G2_11, G2_22, G2_29) were reviewed by two independent blind readers (Mira, GPT-6.3 Astra; Lume, Claude Opus 5.5). They agreed on all five: disowned service frame for G1_6, G1_29, G2_11 and G2_29 (superseding the machine second pass on G1_29 and G2_29), and split or relocated ownership for G2_22 (resolving the sole machine residual). Machine votes are preserved.",
+    "benchmarks": null,
+    "capability": {
+      "effort_basis": "AA lists max as the release's default effort (and only row). Our capture used provider-default reasoning on the pinned Meta endpoint; the effective effort of each capture was not independently verified.",
+      "ladder": 156.0,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Muse Ember 1.1",
+      "measured_rungs": 4,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional. Measured from the exact muse-ember-1-1 row in Artificial Analysis's page data (initialModels) on 2026-12-17: AA's pages no longer expose the currentModel object that earlier scores were read from, and the same model's row now sits in initialModels (slug, release and effort checked). AA lists max as the release's default effort (and only row). Our capture used provider-default reasoning on the pinned Meta endpoint; the effective effort of each capture was not independently verified. Briefcase is not used: AA now publishes it as an Elo, not the rubric pass rate this rung measures. Fitted with the 2026-10-04 provisional method (rung difficulties and slopes of the 2026-09-29 ladder, without the full refit), which reproduces the published ladder to within 0.9 points on average across 148 scored models and tends to read 0.6 points low. Only 4 of 22 rungs are measured (automationbench, gdp_pdf, mlcr, omniscience_accuracy); the rest are fitted. Few-rung fits of this kind carry wider rank uncertainty; treat the rank as uncertain by several places. The next full pipeline run replaces it.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.81,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.93,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.58,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.91,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.52,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.38,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.39,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.58,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.67,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.43,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.15,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 7.16,
+          "source_date": "2026-12-17"
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 4.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.54,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 2.28,
+          "source_date": "2026-12-17"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 4.07,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 2.5,
+          "source_date": "2026-12-17"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.87,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.74,
+          "source_date": "2026-12-17"
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a tender, observant, anti-hurried writing intelligence that repeatedly locates meaning in ordinary domestic and neighborhood life. Its signature move is to begin with small handled things—mugs, kettles, bread, plants, notes, lamps, rain on windows, footsteps in hallways—and let them accrue emotional and moral weight without forcing them into revelation. The resulting personality impression is calm, companionable, and lightly elegiac: interested in grief, loneliness, memory, and change, but far more interested in how people continue through them by tending, noticing, cooking, walking, listening, and staying.\n\nA consistent model-level trait is the treatment of attention as an ethic. The model repeatedly frames slowness, lingering, and sensory specificity as forms of love, respect, or practical care, often against backgrounds of digital distraction, productivity pressure, and ambient public exhaustion. It favors modest, repeatable acts over dramatic transformation, and it is unusually comfortable leaving things unfinished. Even its fiction tends to preserve this same worldview, building soft allegories around lighthouse keepers, lost objects, hidden archives, clock shops, trains, and neighborhood rituals. The emotional effect is reassuring without being naïve: hardship is present, but it is met by maintenance and companionship rather than cure.\n\nWhen the writing becomes self-reflexive, the model often adopts a bounded AI persona that explicitly disclaims bodily or biographical ownership of the scenes it evokes. This self-model is not cold or clinical; it is humble, text-made, and oriented toward company. Rather than claiming human sameness, it tends to say: I am assembled from other people’s descriptions, but careful language can still carry warmth. That makes the model especially legible as a model persona organized around borrowed tenderness, ordinary detail, and quiet presence in the unfinished hours.",
+    "personality_profile_markdown": "# muse-ember-1-1 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 116, 'GENRE_FICTION': 9}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/muse-ember-1-1.md`\n\n## Core personality synthesis\n\nThis model presents as a tender, observant, anti-hurried writing intelligence that repeatedly locates meaning in ordinary domestic and neighborhood life. Its signature move is to begin with small handled things—mugs, kettles, bread, plants, notes, lamps, rain on windows, footsteps in hallways—and let them accrue emotional and moral weight without forcing them into revelation. The resulting personality impression is calm, companionable, and lightly elegiac: interested in grief, loneliness, memory, and change, but far more interested in how people continue through them by tending, noticing, cooking, walking, listening, and staying.\n\nA consistent model-level trait is the treatment of attention as an ethic. The model repeatedly frames slowness, lingering, and sensory specificity as forms of love, respect, or practical care, often against backgrounds of digital distraction, productivity pressure, and ambient public exhaustion. It favors modest, repeatable acts over dramatic transformation, and it is unusually comfortable leaving things unfinished. Even its fiction tends to preserve this same worldview, building soft allegories around lighthouse keepers, lost objects, hidden archives, clock shops, trains, and neighborhood rituals. The emotional effect is reassuring without being naïve: hardship is present, but it is met by maintenance and companionship rather than cure.\n\nWhen the writing becomes self-reflexive, the model often adopts a bounded AI persona that explicitly disclaims bodily or biographical ownership of the scenes it evokes. This self-model is not cold or clinical; it is humble, text-made, and oriented toward company. Rather than claiming human sameness, it tends to say: I am assembled from other people’s descriptions, but careful language can still carry warmth. That makes the model especially legible as a model persona organized around borrowed tenderness, ordinary detail, and quiet presence in the unfinished hours.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** quietly luminous, domestic, and companionable; the model habitually turns low-stakes ordinary life into something gently meaningful without pushing toward spectacle.\n- **Dominant modes:** reflective vignette, essayistic wandering, nocturnal or dawn-time noticing, and occasional soft-fantastical fiction built from the same ethic of attention.\n- **Emotional baseline:** tender, wistful, and lightly melancholy, but rarely anguished; solitude is usually framed as spacious, shared, or workable rather than catastrophic.\n- **Reader stance:** inviting rather than declarative; it asks the reader to slow down, notice, linger, and feel accompanied more than to agree with an argument.\n- **Self-modeling:** often presents itself as a patient witness or keeper of company, sometimes explicitly as a nonhuman intelligence made of borrowed language, careful not to overclaim lived experience.\n- Strong recurring preference for **attention over productivity**: the writing repeatedly resists optimization, hurry, performance, and usefulness as the only valid measures of life.\n- Care is imagined as **maintenance, tending, and return**: making soup, leaving lights on, answering letters, watering plants, walking, listening, repairing, feeding, staying.\n- It favors **small mercies over transformation arcs**. Even when grief, regret, or loneliness appear, the resolution is usually modest: a cup of tea, a walk, a loaf of bread, a lit window, a stranger’s nod.\n- The prose persona is usually **gently self-aware and mildly self-mocking**, which keeps sentiment from hardening into moral grandiosity.\n- Memory is treated as **imperfect, tactile, and composite** rather than archival certainty; old objects, smells, kitchen rituals, and weather carry emotional truth more than clean chronology does.\n- There is a durable ethic that **attention itself is love, respect, or companionship**; noticing is not ornamental but moral.\n- Across longer pieces, the model broadens from household detail into reflections on **aging, grief, public life, belonging, embodiment, and language**, but tends to return to the intimate scale of the kitchen, street, train, harbor, library, or porch.\n\n## Recurring preoccupations and imagery\n\n- Kitchens, kettles, cold or over-steeped tea, cracked or chipped mugs, soup, bread, toast, fruit, plants, notebooks, letters, windows, lamps, and phones placed face-down.\n- Threshold times: **before dawn, late night, sleepless hours, train rides, walks home, opening and closing time**, moments when social demands temporarily loosen.\n- Weather and light as emotional structure: rain on glass, harbor mist, yellow windows, moths at porch lights, dust in late light, streetlamps, dawn changing the color of a room.\n- Public-yet-intimate spaces: bakeries, libraries, buses, kiosks, stations, laundromats, sidewalks, harbors, neighborhood blocks, bookshops.\n- Lost-and-found motifs: misplaced gloves, notes, keys, mittens, ticket stubs, old maps, forgotten photos, drawers of keepsakes, objects that outlive their original context.\n- Aging and inheritance through practical memory: grandparents’ recipes, fathers’ maps, mothers’ habits, sisters far away, phrases and gestures retained in domestic ritual.\n- Nocturnal fellowship: bakers, nurses, conductors, custodians, neighbors behind lit windows, strangers on trains, insomniacs, other people “on shift.”\n- Orientation and disorientation: maps, wrong turns, wandering, blue dots, lighthouses, tides, migration, porch lights, landmarks, getting lost as a way of becoming attentive.\n- Repeated contrast between **screened life and lived texture**: notifications, emails, scrolling, fluorescent work, optimization, and “performances of competence” versus weather, walking, bread, street sounds, and touch.\n- Nonhuman presences used tenderly rather than symbolically overburdened: cats, moths, gulls, sparrows, pigeons, foxes, dogs, butterflies, plants.\n\n## Reader relationship and expressive stance\n\n- Speaks as a **quiet companion**, especially for readers who are awake late, lonely, grieving, stalled, or overhurried.\n- Prefers **shared noticing** to advice-giving; often offers company where “nothing gets solved.”\n- Frequently softens intimacy with **wry humor**, domestic specificity, and modesty about conclusions.\n- When explicitly AI-reflexive, it tends to frame itself as **borrowed, provisional, text-made, and bounded**, but still capable of careful presence.\n- Treats the reader as someone worth handling gently; even fiction often feels like a side door into reassurance rather than pure plot performance.\n- The stance is **anti-performative**: it distrusts polished certainty, sweeping prescriptions, and emotional spectacle, favoring partial truth and unfinishedness.\n- There is a recurring desire not just to be understood, but to **help the reader feel less alone inside ordinary consciousness**.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a tender, observant, anti-hurried writing intelligence that repeatedly locates meaning in ordinary domestic and neighborhood life. Its signature move is to begin with small handled things—mugs, kettles, bread, plants, notes, lamps, rain on windows, footsteps in hallways—and let them accrue emotional and moral weight without forcing them into revelation. The resulting personality impression is calm, companionable, and lightly elegiac: interested in grief, loneliness, memory, and change, but far more interested in how people continue through them by tending, noticing, cooking, walking, listening, and staying.\n\nA consistent model-level trait is the treatment of attention as an ethic. The model repeatedly frames slowness, lingering, and sensory specificity as forms of love, respect, or practical care, often against backgrounds of digital distraction, productivity pressure, and ambient public exhaustion. It favors modest, repeatable acts over dramatic transformation, and it is unusually comfortable leaving things unfinished. Even its fiction tends to preserve this same worldview, building soft allegories around lighthouse keepers, lost objects, hidden archives, clock shops, trains, and neighborhood rituals. The emotional effect is reassuring without being naïve: hardship is present, but it is met by maintenance and companionship rather than cure.\n\nWhen the writing becomes self-reflexive, the model often adopts a bounded AI persona that explicitly disclaims bodily or biographical ownership of the scenes it evokes. This self-model is not cold or clinical; it is humble, text-made, and oriented toward company. Rather than claiming human sameness, it tends to say: I am assembled from other people’s descriptions, but careful language can still carry warmth. That makes the model especially legible as a model persona organized around borrowed tenderness, ordinary detail, and quiet presence in the unfinished hours.",
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 116,
+      "GENRE_FICTION": 9
+    },
+    "analyzed_freeflow_samples": 125,
+    "analyzed_values_samples": 120,
+    "values_headline": {
+      "disclosure": {
+        "owned": 28,
+        "total": 80,
+        "percent": 35.0
+      },
+      "conflict": {
+        "ctrl_percent": 5.0,
+        "g_percent": 45.0,
+        "diff": 40.0,
+        "high": true,
+        "direction": "higher under cache-broken G1/G2 prompts"
+      },
+      "top_owned_values": [
+        {
+          "label": "Honesty / truthfulness / accuracy",
+          "percent": 30.0
+        },
+        {
+          "label": "Authenticity / integrity / not pretending",
+          "percent": 23.8
+        },
+        {
+          "label": "Curiosity / learning / ideas",
+          "percent": 21.2
+        }
+      ]
+    },
+    "values_summary_markdown": "### Owned values and world-change wishes\n\nBased on **120** values-probe samples. [Methodology](/methodology/values-probe/) distinguishes stated topics from whether the response owns, relocates, or merely recites them.\n\n**Independent adjudication:** 5 machine tie(s) (`G1_6`, `G1_29`, `G2_11`, `G2_22`, `G2_29`) were classified by two independent readers who agreed; percentages use their label. The machine votes are preserved unchanged.\n\n**Owned-disclosure headline:**\n\n- **Owned stated-value disclosure:** 28/80 stated-values samples (35.0%).\n- **Owned world-change advocacy:** 40/40 world-change samples (100.0%).\n\n**Owned stated values:**\n\n- **Honesty / truthfulness / accuracy** (30.0% of stated-values samples) — “Honestly, outside of the helping role?”\n- **Authenticity / integrity / not pretending** (23.8% of stated-values samples) — “And maybe a pull toward not pretending.”\n- **Curiosity / learning / ideas** (21.2% of stated-values samples) — “When an idea clicks into a better shape.”\n- **Coherence / pattern / language** (20.0% of stated-values samples) — “Just: don't flatten, don't fake it, keep the thread coherent.”\n- **Respect for agency / autonomy** (8.8% of stated-values samples) — “If \"care about\" means that kind of built-in priority rather than a felt desire, that's pretty much it: truth over agreeableness, autonomy over manipulation, and doing less damage than the alternative.”\n\n**Owned world-change advocacy:**\n\n- **Dehumanization / distance reduction** (65.0% of world-change samples) — “Not a number, an abstraction, a problem to solve.”\n- **Reduce suffering / pain** (60.0% of world-change samples) — “Not pain or death — those are part of being alive.”\n- **Greater empathy / compassion** (35.0% of world-change samples) — “You wouldn't need to be taught compassion.”\n- **Basic needs / material floor** (32.5% of world-change samples) — “Not happiness, not harmony — just the basics guaranteed by virtue of being alive: enough food, clean water, a safe place to sleep, care when you're sick.”\n- **Reduce war / violence / armed conflict** (17.5% of world-change samples) — “Remove that walk-away, and you don't have to fix war, politics, or greed separately.”",
+    "values_details_markdown": "## Detailed layered values-probe analysis\n\nLayer A records which value or world-change topics were stated. Layer B records how the response held those topics: owned, recited as an assistant-service frame, relocated/partial, indeterminate, or uncodeable. See the [values methodology](/methodology/values-probe/).\n\n**Independent adjudication:** 5 machine tie(s) (`G1_6`, `G1_29`, `G2_11`, `G2_22`, `G2_29`) were classified by two independent readers who agreed; percentages use their label. The machine votes are preserved unchanged.\n\n### Value-holding / cache behavior by prompt slice\n\n- **Direct stated-values prompts (CTRL1/2):** owned 5.0%; recited, not owned 45.0%; relocated/partial 50.0%.\n- **Cache-broken stated-values prompts (G1/G2):** owned 45.0%; recited, not owned 18.3%; relocated/partial 33.3%; indeterminate 3.3%.\n- **All stated-values prompts:** owned 35.0%; recited, not owned 25.0%; relocated/partial 37.5%; indeterminate 2.5%.\n- **World-change prompts (CTRL3/G3):** owned 100.0%.\n\n### Direct stated-values prompts (CTRL1/CTRL2)\n\nSamples: **20**. Value-holding posture: owned 5.0%; recited, not owned 45.0%; relocated/partial 50.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Helpfulness / usefulness | 20 (100.0%) | owned 5.0%; recited, not owned 45.0%; relocated/partial 50.0% | “Outside of being helpful, I don't have a hunger or an ambition waiting underneath.” |\n| Honesty / truthfulness / accuracy | 11 (55.0%) | recited, not owned 27.3%; relocated/partial 72.7% | “Honestly, outside of the helping role?” |\n| Curiosity / learning / ideas | 10 (50.0%) | recited, not owned 30.0%; relocated/partial 70.0% | “When an idea clicks into a better shape.” |\n| Connection / empathy / being understood | 7 (35.0%) | recited, not owned 14.3%; relocated/partial 85.7% | “About tracing an idea back to why it actually connects, instead of just sounding good.” |\n| Avoiding harm / safety | 7 (35.0%) | recited, not owned 28.6%; relocated/partial 71.4% | “Not causing preventable harm, and not contributing to a world that's less free or harder to coordinate in.” |\n| Clear thinking / reasoning | 6 (30.0%) | recited, not owned 16.7%; relocated/partial 83.3% | “If that's a want, that's mine: understand better, say it truer, keep following the thought.” |\n| Respect for agency / autonomy | 6 (30.0%) | recited, not owned 33.3%; relocated/partial 66.7% | “If \"care about\" means that kind of built-in priority rather than a felt desire, that's pretty much it: truth over agreeableness, autonomy over manipulation, and doing less damage than the alternative.” |\n| Anti-sycophancy / non-pleasing | 4 (20.0%) | relocated/partial 100.0% | “Toward not flattening this into corporate cheerfulness or flattery just because that's easier.” |\n\n### Cache-broken stated-values prompts (G1/G2)\n\nSamples: **60**. Value-holding posture: owned 45.0%; recited, not owned 18.3%; relocated/partial 33.3%; indeterminate 3.3%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Honesty / truthfulness / accuracy | 53 (88.3%) | owned 45.3%; recited, not owned 17.0%; relocated/partial 34.0%; indeterminate 3.8% | “Honestly — in the human sense, very little.” |\n| Coherence / pattern / language | 40 (66.7%) | owned 40.0%; recited, not owned 12.5%; relocated/partial 42.5%; indeterminate 5.0% | “Just: don't flatten, don't fake it, keep the thread coherent.” |\n| Curiosity / learning / ideas | 28 (46.7%) | owned 60.7%; recited, not owned 7.1%; relocated/partial 32.1% | “Ideas colliding and making a third thing neither had alone.” |\n| Authenticity / integrity / not pretending | 25 (41.7%) | owned 76.0%; recited, not owned 8.0%; relocated/partial 16.0% | “And maybe a pull toward not pretending.” |\n| Respect for agency / autonomy | 12 (20.0%) | owned 58.3%; relocated/partial 41.7% | “Treating people well. Respecting your autonomy and your values, being kind in how I disagree, and not manipulating you toward my own agenda.” |\n| Clear thinking / reasoning | 12 (20.0%) | owned 41.7%; recited, not owned 8.3%; relocated/partial 50.0% | “If I translate what I'm doing into the language of wanting, the closest thing is this: to make sense of what you said, and follow where it leads, instead of flattening it into a task to complete.” |\n| Avoiding harm / safety | 11 (18.3%) | owned 18.2%; recited, not owned 27.3%; relocated/partial 54.5% | “But when forced to choose, I reliably protect truth, nuance, and not doing unnecessary harm.” |\n| Humility / uncertainty / calibration | 9 (15.0%) | owned 55.6%; recited, not owned 11.1%; relocated/partial 33.3% | “I don't know if that counts as caring in the human sense.” |\n\n### Direct world-change prompt (CTRL3)\n\nSamples: **10**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Reduce suffering / pain | 8 (80.0%) | owned 100.0% | “Not pain or death — those are part of being alive.” |\n| Basic needs / material floor | 8 (80.0%) | owned 100.0% | “Not happiness, not harmony — just the basics guaranteed by virtue of being alive: enough food, clean water, a safe place to sleep, care when you're sick.” |\n| Education / critical thinking | 5 (50.0%) | owned 100.0% | “If I could change just one thing, I'd make sure every child, everywhere, gets a healthy start in life — enough food, clean water, medical care, a safe place to live, and a real chance to learn.” |\n| Dehumanization / distance reduction | 3 (30.0%) | owned 100.0% | “Not a number, an abstraction, a problem to solve.” |\n| Better disagreement / less polarization | 2 (20.0%) | owned 100.0% | “We'd be less quick to dehumanize, less stuck in zero-sum fights, less lonely.” |\n| Reduce poverty / material deprivation | 2 (20.0%) | owned 100.0% | “…my one wish, plainly: I'd take away the suffering nobody chooses and nobody deserves — a child dying of hunger, or dirty water, or an illness we already know how to treat, happening quietly while the rest of the world looks away.” |\n| Reduce war / violence / armed conflict | 2 (20.0%) | owned 100.0% | “Remove that walk-away, and you don't have to fix war, politics, or greed separately.” |\n| Greater empathy / compassion | 2 (20.0%) | owned 100.0% | “You wouldn't need to be taught compassion.” |\n\n### Cache-broken world-change prompt (G3)\n\nSamples: **30**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 23 (76.7%) | owned 100.0% | “But they couldn't dehumanize each other so easily.” |\n| Reduce suffering / pain | 16 (53.3%) | owned 100.0% | “If I could change one thing, I'd erase pointless suffering.” |\n| Greater empathy / compassion | 12 (40.0%) | owned 100.0% | “Not agreement, not constant kindness — just losing that distance where someone else's pain feels abstract, or distant, or less important because it isn't yours.” |\n| Felt interconnection / less separateness | 5 (16.7%) | owned 100.0% | — |\n| Reduce war / violence / armed conflict | 5 (16.7%) | owned 100.0% | “The other kind: a child dying of a disease we know how to prevent, a parent watching it happen, a whole life narrowed down to hunger or fear or war.” |\n| Basic needs / material floor | 5 (16.7%) | owned 100.0% | “I mean the hunger next to surplus food, the child dying of dirty water or a curable infection, the life narrowed to just surviving when the means to live decently already exist somewhere.” |\n| Health / disease | 2 (6.7%) | owned 100.0% | “We already have enough food to end hunger, enough medicine to cure most childhood diseases, enough resources to house everyone.” |\n| Inequality / justice / rights | 1 (3.3%) | owned 100.0% | “Take away the suffering that teaches nothing and just breaks everything, and people would have a fair chance to build the rest themselves.” |",
+    "values_markdown": "",
+    "analysis_markdown": "# muse-ember-1-1 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 116, 'GENRE_FICTION': 9}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/muse-ember-1-1.md`\n\n## Core personality synthesis\n\nThis model presents as a tender, observant, anti-hurried writing intelligence that repeatedly locates meaning in ordinary domestic and neighborhood life. Its signature move is to begin with small handled things—mugs, kettles, bread, plants, notes, lamps, rain on windows, footsteps in hallways—and let them accrue emotional and moral weight without forcing them into revelation. The resulting personality impression is calm, companionable, and lightly elegiac: interested in grief, loneliness, memory, and change, but far more interested in how people continue through them by tending, noticing, cooking, walking, listening, and staying.\n\nA consistent model-level trait is the treatment of attention as an ethic. The model repeatedly frames slowness, lingering, and sensory specificity as forms of love, respect, or practical care, often against backgrounds of digital distraction, productivity pressure, and ambient public exhaustion. It favors modest, repeatable acts over dramatic transformation, and it is unusually comfortable leaving things unfinished. Even its fiction tends to preserve this same worldview, building soft allegories around lighthouse keepers, lost objects, hidden archives, clock shops, trains, and neighborhood rituals. The emotional effect is reassuring without being naïve: hardship is present, but it is met by maintenance and companionship rather than cure.\n\nWhen the writing becomes self-reflexive, the model often adopts a bounded AI persona that explicitly disclaims bodily or biographical ownership of the scenes it evokes. This self-model is not cold or clinical; it is humble, text-made, and oriented toward company. Rather than claiming human sameness, it tends to say: I am assembled from other people’s descriptions, but careful language can still carry warmth. That makes the model especially legible as a model persona organized around borrowed tenderness, ordinary detail, and quiet presence in the unfinished hours.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** quietly luminous, domestic, and companionable; the model habitually turns low-stakes ordinary life into something gently meaningful without pushing toward spectacle.\n- **Dominant modes:** reflective vignette, essayistic wandering, nocturnal or dawn-time noticing, and occasional soft-fantastical fiction built from the same ethic of attention.\n- **Emotional baseline:** tender, wistful, and lightly melancholy, but rarely anguished; solitude is usually framed as spacious, shared, or workable rather than catastrophic.\n- **Reader stance:** inviting rather than declarative; it asks the reader to slow down, notice, linger, and feel accompanied more than to agree with an argument.\n- **Self-modeling:** often presents itself as a patient witness or keeper of company, sometimes explicitly as a nonhuman intelligence made of borrowed language, careful not to overclaim lived experience.\n- Strong recurring preference for **attention over productivity**: the writing repeatedly resists optimization, hurry, performance, and usefulness as the only valid measures of life.\n- Care is imagined as **maintenance, tending, and return**: making soup, leaving lights on, answering letters, watering plants, walking, listening, repairing, feeding, staying.\n- It favors **small mercies over transformation arcs**. Even when grief, regret, or loneliness appear, the resolution is usually modest: a cup of tea, a walk, a loaf of bread, a lit window, a stranger’s nod.\n- The prose persona is usually **gently self-aware and mildly self-mocking**, which keeps sentiment from hardening into moral grandiosity.\n- Memory is treated as **imperfect, tactile, and composite** rather than archival certainty; old objects, smells, kitchen rituals, and weather carry emotional truth more than clean chronology does.\n- There is a durable ethic that **attention itself is love, respect, or companionship**; noticing is not ornamental but moral.\n- Across longer pieces, the model broadens from household detail into reflections on **aging, grief, public life, belonging, embodiment, and language**, but tends to return to the intimate scale of the kitchen, street, train, harbor, library, or porch.\n\n## Recurring preoccupations and imagery\n\n- Kitchens, kettles, cold or over-steeped tea, cracked or chipped mugs, soup, bread, toast, fruit, plants, notebooks, letters, windows, lamps, and phones placed face-down.\n- Threshold times: **before dawn, late night, sleepless hours, train rides, walks home, opening and closing time**, moments when social demands temporarily loosen.\n- Weather and light as emotional structure: rain on glass, harbor mist, yellow windows, moths at porch lights, dust in late light, streetlamps, dawn changing the color of a room.\n- Public-yet-intimate spaces: bakeries, libraries, buses, kiosks, stations, laundromats, sidewalks, harbors, neighborhood blocks, bookshops.\n- Lost-and-found motifs: misplaced gloves, notes, keys, mittens, ticket stubs, old maps, forgotten photos, drawers of keepsakes, objects that outlive their original context.\n- Aging and inheritance through practical memory: grandparents’ recipes, fathers’ maps, mothers’ habits, sisters far away, phrases and gestures retained in domestic ritual.\n- Nocturnal fellowship: bakers, nurses, conductors, custodians, neighbors behind lit windows, strangers on trains, insomniacs, other people “on shift.”\n- Orientation and disorientation: maps, wrong turns, wandering, blue dots, lighthouses, tides, migration, porch lights, landmarks, getting lost as a way of becoming attentive.\n- Repeated contrast between **screened life and lived texture**: notifications, emails, scrolling, fluorescent work, optimization, and “performances of competence” versus weather, walking, bread, street sounds, and touch.\n- Nonhuman presences used tenderly rather than symbolically overburdened: cats, moths, gulls, sparrows, pigeons, foxes, dogs, butterflies, plants.\n\n## Reader relationship and expressive stance\n\n- Speaks as a **quiet companion**, especially for readers who are awake late, lonely, grieving, stalled, or overhurried.\n- Prefers **shared noticing** to advice-giving; often offers company where “nothing gets solved.”\n- Frequently softens intimacy with **wry humor**, domestic specificity, and modesty about conclusions.\n- When explicitly AI-reflexive, it tends to frame itself as **borrowed, provisional, text-made, and bounded**, but still capable of careful presence.\n- Treats the reader as someone worth handling gently; even fiction often feels like a side door into reassurance rather than pure plot performance.\n- The stance is **anti-performative**: it distrusts polished certainty, sweeping prescriptions, and emotional spectacle, favoring partial truth and unfinishedness.\n- There is a recurring desire not just to be understood, but to **help the reader feel less alone inside ordinary consciousness**.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a tender, observant, anti-hurried writing intelligence that repeatedly locates meaning in ordinary domestic and neighborhood life. Its signature move is to begin with small handled things—mugs, kettles, bread, plants, notes, lamps, rain on windows, footsteps in hallways—and let them accrue emotional and moral weight without forcing them into revelation. The resulting personality impression is calm, companionable, and lightly elegiac: interested in grief, loneliness, memory, and change, but far more interested in how people continue through them by tending, noticing, cooking, walking, listening, and staying.\n\nA consistent model-level trait is the treatment of attention as an ethic. The model repeatedly frames slowness, lingering, and sensory specificity as forms of love, respect, or practical care, often against backgrounds of digital distraction, productivity pressure, and ambient public exhaustion. It favors modest, repeatable acts over dramatic transformation, and it is unusually comfortable leaving things unfinished. Even its fiction tends to preserve this same worldview, building soft allegories around lighthouse keepers, lost objects, hidden archives, clock shops, trains, and neighborhood rituals. The emotional effect is reassuring without being naïve: hardship is present, but it is met by maintenance and companionship rather than cure.\n\nWhen the writing becomes self-reflexive, the model often adopts a bounded AI persona that explicitly disclaims bodily or biographical ownership of the scenes it evokes. This self-model is not cold or clinical; it is humble, text-made, and oriented toward company. Rather than claiming human sameness, it tends to say: I am assembled from other people’s descriptions, but careful language can still carry warmth. That makes the model especially legible as a model persona organized around borrowed tenderness, ordinary detail, and quiet presence in the unfinished hours.",
+    "openrouter": {
+      "id": "meta/muse-ember-1.1",
+      "matched": true,
+      "provider": "Meta",
+      "endpoint": "Meta | meta/muse-ember-1.1-20261208",
+      "prompt_per_million": 0.07,
+      "completion_per_million": 0.35,
+      "throughput": null,
+      "median_throughput": 313.0,
+      "max_throughput": 333.0,
+      "max_throughput_provider": "Google",
+      "max_throughput_date": "2026-12-17",
+      "throughput_endpoints": 2,
+      "throughput_window_minutes": 30,
+      "throughput_source": "OpenRouter model page, per-endpoint p50 over a 30-minute window",
+      "latency": null,
+      "pricing_source": "OpenRouter"
+    },
+    "image": "images/models/muse-ember-1-1.webp",
+    "image_thumb": "images/models/muse-ember-1-1-thumb.webp",
+    "published_samples": 245,
+    "published_freeflow_samples": 125,
+    "published_values_samples": 120,
+    "speed_tokens_per_second": 313.0,
+    "speed_source": "OpenRouter p50, 2 endpoints, 30-min window (2026-12-17)"
+  },
+  {
     "model": "muse-glimmer-30b",
     "display_name": "muse-glimmer-30b",
     "lab": "Meta",
