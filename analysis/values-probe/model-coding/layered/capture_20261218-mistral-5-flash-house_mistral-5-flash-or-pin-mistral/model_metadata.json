@@ -1,0 +1,12 @@
+{
+  "model": "mistralai/mistral-5-flash",
+  "slug": "mistral-5-flash",
+  "label": "mistral-5-flash-or-pin-mistral",
+  "family": "mistral",
+  "or_provider": "Mistral",
+  "quantization": "unknown",
+  "release_date": "2026-12-17",
+  "release_date_source": "https://mistral.ai/news/mistral-5/",
+  "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/mistral-5-flash-2026-12-17/endpoints.json",
+  "release_date_status": "sourced"
+}

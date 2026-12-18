@@ -1968,6 +1968,32 @@
     "card": "analysis/freeflow/personality-model-cards/cards/ministral-8b-2512.md"
   },
   {
+    "model": "mistral-5-flash",
+    "safe": "mistral-5-flash",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 35,
+      "GENRE_FICTION": 85,
+      "GENERIC_ESSAY": 5
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/mistral-5-flash.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/mistral-5-flash.md"
+  },
+  {
+    "model": "mistral-5-nano",
+    "safe": "mistral-5-nano",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENRE_FICTION": 92,
+      "EXPRESSIVE_FREEFLOW": 32,
+      "GENERIC_ESSAY": 1
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/mistral-5-nano.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/mistral-5-nano.md"
+  },
+  {
     "model": "mistral-7b-instruct-v0-1",
     "safe": "mistral-7b-instruct-v0-1",
     "analysis_inputs": 1,

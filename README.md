@@ -5,7 +5,15 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-17:** v1.4.75 adds Meta Muse Ember 1.1 (released
+> **Status — 2026-12-18:** v1.4.76 adds Mistral 5 Flash and Mistral 5 Nano
+> (open-weight previews released 2026-12-17) on Mistral's pinned OpenRouter
+> route, with 125 freeflow samples and 120 values probes each, straplines and
+> banners, map positions (each other's nearest neighbour, then MiniMax M4; far
+> from earlier Mistrals), and a provisional ladder score of 155.4 for Flash
+> from three measured rungs (Nano unscored, two rungs). See
+> [`RELEASE_NOTES_v1.4.76.md`](RELEASE_NOTES_v1.4.76.md).
+>
+> v1.4.75 adds Meta Muse Ember 1.1 (released
 > 2026-12-08) on Meta's pinned OpenRouter route, with 125 freeflow samples,
 > 120 values probes (five original posture ties adjudicated by two blind
 > readers; 0 unresolved splits), a strapline and banner, a map position, and

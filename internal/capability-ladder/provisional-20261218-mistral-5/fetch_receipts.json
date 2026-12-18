@@ -1,0 +1,21 @@
+{
+  "mistral-5-0-flash": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 467370,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-18",
+    "final_url": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+    "html_bytes": 966389,
+    "html_sha256": "838c225fdf7e20273efdc6f8fc8c521718197816049770a575ce992721997906",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "same_release_rows": [
+      [
+        "max",
+        "mistral-5-0-flash"
+      ]
+    ],
+    "title": "Mistral 5 Flash - Intelligence, Performance &amp; Price Analysis | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
+  }
+}

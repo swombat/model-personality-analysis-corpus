@@ -1,0 +1,22 @@
+{
+  "mistral-5-flash": {
+    "aa_slug": "mistral-5-0-flash",
+    "effort": "max",
+    "intelligence_index": 40.3759719427351,
+    "ladder": 155.4,
+    "n": 3,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "gdp_pdf": 0.27,
+      "mlcr": 0.305555555555556,
+      "omniscience_accuracy": 0.36733333333333335
+    },
+    "same_release_rows": [
+      [
+        "max",
+        "mistral-5-0-flash"
+      ]
+    ],
+    "theta": 161.7
+  }
+}

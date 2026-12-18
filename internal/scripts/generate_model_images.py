@@ -1817,6 +1817,33 @@ PROMPTS: dict[str, str] = {
         "pages are empty, no writing on the envelopes, no lettering "
         "anywhere, no painter's signature in any corner."
     ),
+    "mistral-5-flash": (
+        "A narrow mountain road at first light, the morning after a storm, seen "
+        "from a little distance. One road-mender in a worn oilskin coat, whole "
+        "figure in frame, is dragging a fallen branch off the tarmac onto the "
+        "verge; a wheelbarrow of gravel and a shovel stand beside a freshly "
+        "filled pothole, and a small storm lantern still glows on the stone "
+        "wall. Behind them the road climbs on into soft mist and simply "
+        "continues, with no destination visible: the work is not arriving, it "
+        "is keeping the way open. Puddles hold a pale sky, wet slate and moss, "
+        "a thread of woodsmoke from a cottage below. Quiet, patient, "
+        "unheroic, faintly hopeful. Slate blue, moss green and lantern amber. "
+        "No road signs, no markings, no lettering anywhere, no painter's "
+        "signature in any corner."
+    ),
+    "mistral-5-nano": (
+        "The open doorway of a small lamplit kitchen on a rainy evening, seen "
+        "from inside the room. A woman in a yellow coat has just stepped in, "
+        "whole figure in frame, shaking rain from her sleeves, her face "
+        "turning toward an older man at the stove who has looked up from a "
+        "pot and is greeting her mid-word, warm and certain, as if he is the "
+        "one person who says her name exactly right. Her shoulders are just "
+        "beginning to drop. Two cups wait on the table, one of tea going "
+        "faintly cold; a wet umbrella leans by the door, the dark street "
+        "glistening behind her. Tender, quiet, homecoming. Yellow, warm "
+        "ochre and rain blue. No lettering anywhere, nothing written on the "
+        "cups, no painter's signature in any corner."
+    ),
     "deepseek-v4-1-flash-1214": (
         "A slow regional train carriage in late afternoon, the window still "
         "beaded from a rain that has just passed, wet fields and a line of "

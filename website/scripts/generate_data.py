@@ -236,6 +236,8 @@ MODEL_SLUGS = {
     "codestral-2508": "mistralai/codestral-2508",
     "mistral-large-2512": "mistralai/mistral-large-2512",
     "mistral-large-4-0": "mistralai/mistral-large-4-0",
+    "mistral-5-flash": "mistralai/mistral-5-flash",
+    "mistral-5-nano": "mistralai/mistral-5-nano",
     "mistral-medium-3": "mistralai/mistral-medium-3",
     "mistral-medium-3-1": "mistralai/mistral-medium-3.1",
     "mistral-medium-3-5": "mistralai/mistral-medium-3-5",
@@ -292,6 +294,11 @@ FIRST_PARTY_API_PRICING = {
     # $0.08/$0.24; its DeepSeek endpoint, which the capture pinned, is $0.15/$0.60.
     "deepseek-v4-1-flash-1017": (0.15, 0.60, "DeepSeek API (off-peak; peak is double)"),
     "deepseek-v4-1-flash-1214": (0.15, 0.60, "DeepSeek API (off-peak; peak is double)"),
+    # Mistral's announcement (mistral.ai/news/mistral-5, 2026-12-17): preview pricing
+    # Flash $0.21/$0.60, Nano $0.105/$0.30 per million (cached input 0.025/0.0125).
+    # OpenRouter lists both Mistral endpoints at a 50-60% discount to these.
+    "mistral-5-flash": (0.21, 0.60, "Mistral API (preview)"),
+    "mistral-5-nano": (0.105, 0.30, "Mistral API (preview)"),
     # Anthropic API pricing: https://platform.claude.com/docs/en/about-claude/pricing
     "opus-5": (5.00, 25.00, "Anthropic API"),
     "opus-5-5": (4.00, 20.00, "Anthropic API"),
@@ -619,6 +626,10 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "GPT-6.1 Sol"
     if slug == "mistral-large-4-0":
         return "Mistral Large 4"
+    if slug == "mistral-5-flash":
+        return "Mistral 5 Flash"
+    if slug == "mistral-5-nano":
+        return "Mistral 5 Nano"
     if slug == "haiku-5-5":
         return "Claude Haiku 5.5"
     if slug == "fable-5-2":

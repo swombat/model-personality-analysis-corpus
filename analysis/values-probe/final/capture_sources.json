@@ -46,6 +46,8 @@
   "capture_20261211-gpt-6-3-astra-house_gpt-6-3-astra-or-pin-openai",
   "capture_20261214-muse-ember-1-1-house_muse-ember-1-1-or-pin-meta",
   "capture_20261215-deepseek-v4-1-flash-1214-house_deepseek-v4-1-flash-1214-or-pin-deepseek",
+  "capture_20261218-mistral-5-flash-house_mistral-5-flash-or-pin-mistral",
+  "capture_20261218-mistral-5-nano-house_mistral-5-nano-or-pin-mistral",
   "capture_adopted_mistral-7b-instruct-v0-3",
   "capture_adopted_qwen1-5-4b-chat",
   "capture_adopted_qwen2-0-5b-instruct",

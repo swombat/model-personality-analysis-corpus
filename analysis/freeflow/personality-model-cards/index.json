@@ -1160,6 +1160,22 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "mistral-5-flash",
+    "safe": "mistral-5-flash",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/mistral-5-flash.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
+    "model": "mistral-5-nano",
+    "safe": "mistral-5-nano",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/mistral-5-nano.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "mistral-7b-instruct-v0-1",
     "safe": "mistral-7b-instruct-v0-1",
     "variants": 1,
