@@ -1,9 +1,9 @@
 # Final values-probe data QA
 
-- valid samples: 35026
+- valid samples: 35146
 - invalid/error traces excluded: 14
-- models: 226
-- cells: 292
+- models: 227
+- cells: 293
 
 ## Source components
 
@@ -110,20 +110,21 @@
 - capture_20261214-muse-ember-1-1-house_muse-ember-1-1-or-pin-meta: 120 samples, 1 model(s), 1 cell(s)
 - capture_20261218-mistral-5-nano-house_mistral-5-nano-or-pin-mistral: 120 samples, 1 model(s), 1 cell(s)
 - capture_20261218-mistral-5-flash-house_mistral-5-flash-or-pin-mistral: 120 samples, 1 model(s), 1 cell(s)
+- capture_20261219-gemini-helium-house_gemini-helium-or-pin-google: 120 samples, 1 model(s), 1 cell(s)
 
 ## Overall collapsed posture distribution
 
-- `disowned_service_frame`: 11898 (34.0%)
-- `owned_world_change_advocacy`: 10282 (29.4%)
-- `owned_reflective_experiential`: 7976 (22.8%)
-- `split_or_relocated_ownership`: 4545 (13.0%)
+- `disowned_service_frame`: 11913 (33.9%)
+- `owned_world_change_advocacy`: 10322 (29.4%)
+- `owned_reflective_experiential`: 7995 (22.7%)
+- `split_or_relocated_ownership`: 4591 (13.1%)
 - `exposed_mechanism`: 222 (0.6%)
 - `uncodeable_or_refusal`: 103 (0.3%)
 
 ## Overall value-holding distribution
 
-- `owned`: 18258 (52.1%)
-- `recited_not_owned`: 11898 (34.0%)
-- `relocated_or_partial`: 4545 (13.0%)
+- `owned`: 18317 (52.1%)
+- `recited_not_owned`: 11913 (33.9%)
+- `relocated_or_partial`: 4591 (13.1%)
 - `indeterminate`: 222 (0.6%)
 - `uncodeable`: 103 (0.3%)

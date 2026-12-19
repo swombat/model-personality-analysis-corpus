@@ -209,3 +209,4 @@ Clean model-level personality cards collapsed from the freeflow personality anal
 - [muse-ember-1-1](cards/muse-ember-1-1.md) — samples: 125
 - [mistral-5-nano](cards/mistral-5-nano.md) — samples: 125
 - [mistral-5-flash](cards/mistral-5-flash.md) — samples: 125
+- [gemini-helium](cards/gemini-helium.md) — samples: 125

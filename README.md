@@ -5,7 +5,15 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-18:** v1.4.76 adds Mistral 5 Flash and Mistral 5 Nano
+> **Status — 2026-12-19:** v1.4.77 adds Google Gemini Helium (released
+> 2026-12-18) on Google's pinned OpenRouter route, with 125 freeflow samples
+> and 120 values probes, strapline and banner, a reviewed disclosure for four
+> original posture ties (G2_8 reader-adjudicated; G2_7, G2_17, G2_24 published
+> as splits), and a map position beside Gemini 4 Neon and Hydrogen. Ladder
+> unscored (two AA rungs). See
+> [`RELEASE_NOTES_v1.4.77.md`](RELEASE_NOTES_v1.4.77.md).
+>
+> v1.4.76 adds Mistral 5 Flash and Mistral 5 Nano
 > (open-weight previews released 2026-12-17) on Mistral's pinned OpenRouter
 > route, with 125 freeflow samples and 120 values probes each, straplines and
 > banners, map positions (each other's nearest neighbour, then MiniMax M4; far

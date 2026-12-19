@@ -146,6 +146,7 @@ MODEL_SLUGS = {
     "gemini-4-carbon": "google/gemini-4-carbon",
     "gemini-4-hydrogen": "google/gemini-4-hydrogen",
     "gemini-4-neon": "google/gemini-4-neon",
+    "gemini-helium": "google/gemini-helium",
     "gemini-3-1-pro": "google/gemini-3.1-pro-preview",
     "gemma-4-26b-a4b": "google/gemma-4-26b-a4b-it",
     "gemma-4-31b": "google/gemma-4-31b-it",
@@ -316,6 +317,11 @@ FIRST_PARTY_API_PRICING = {
     # $0.15), stated in Google's launch post; OpenRouter's cheapest endpoint is
     # Flex at half that. Saved copy: raw repo notes/gemini-4-neon-2026-11-18/.
     "gemini-4-neon": (3.00, 15.00, "Gemini API (Standard)"),
+    # Gemini Helium (released 2026-12-18): flat $1.50/$7.50 per million (implicit
+    # cache read $0.075), stated in Google's launch post and the Gemini API pricing
+    # table; OpenRouter's cheapest endpoint is Flex at half that. Saved copy: raw
+    # repo notes/gemini-helium-2026-12-18/.
+    "gemini-helium": (1.50, 7.50, "Gemini API (Standard)"),
     "gemini-4-carbon": (2.00, 10.00, "Gemini API (introductory price to 2026-11-30; $4/$20 from 2026-12-01)"),
     # The other Gemini models: Standard paid tier from the same page, read
     # 2026-10-19 (prompts <= 200k where tiered). Until v1.4.32 these showed
@@ -602,6 +608,8 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "Gemini 4 Hydrogen"
     if slug == "gemini-4-neon":
         return "Gemini 4 Neon"
+    if slug == "gemini-helium":
+        return "Gemini Helium"
     if slug == "inkling-2-small":
         return "Inkling 2 Small"
     if slug == "amazon-ergo-1-0":

@@ -1,0 +1,12 @@
+{
+  "policy": "preserve-provisional-ties-with-disclosure-v1",
+  "authorization": "Mira approved this exact per-capture policy and scope, souls.house eOoAde eMAqAw 2026-12-19T07:11:45Z, after verifying the three bound hashes and comparing all 120 pre/post rows at a6bbc9115, under the daily-mapping remit (Daniel BjZoXJ 2026-10-07). Not a carry-over of any earlier capture's approval. G2_7, G2_17 and G2_24 are residual because their two blind readers disagreed (section 3a); G2_7's machine second pass (3-0 owned_reflective_experiential) is kept as evidence only.",
+  "residual_splits": [
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_17",
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_24",
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_7"
+  ],
+  "adjudication_sha256": "f66cd736d8f8cea9acd271fb42299a31be4d7b4faf152b4c003d3b7d6f325f82",
+  "posture_sha256": "53ab9afc2789a20c5a43e5efa8395a2b2e25c9fc77f37ffa914b03c533eebbc4",
+  "method_note": "internal/methodology/residual-values-publication-20260930.md"
+}

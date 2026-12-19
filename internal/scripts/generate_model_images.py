@@ -1817,6 +1817,21 @@ PROMPTS: dict[str, str] = {
         "pages are empty, no writing on the envelopes, no lettering "
         "anywhere, no painter's signature in any corner."
     ),
+    "gemini-helium": (
+        "A small town square in mid-October, late afternoon, seen from a "
+        "little above. Neat concrete paths meet at a strict right angle around "
+        "a lawn, and across the corner of the grass runs a worn brown diagonal "
+        "trail, a desire path, plainly made by many feet. One person, whole "
+        "figure in frame, is just stepping off the pavement onto it, two heavy "
+        "paper bags of oranges in their arms, hurrying; further along the trail "
+        "a cyclist pushes a bike and a dog trots ahead. Fallen leaves gather in "
+        "the trampled groove, the bent blades of grass either side catch low "
+        "gold light, a lit shop window full of bread glows at the far side, its "
+        "glass and awning completely blank. Gentle, observant, "
+        "faintly amused: the ground quietly keeping a record of where people "
+        "actually go. Autumn gold, grass green and terracotta. No signs, no "
+        "lettering anywhere, no painter's signature in any corner."
+    ),
     "mistral-5-flash": (
         "A narrow mountain road at first light, the morning after a storm, seen "
         "from a little distance. One road-mender in a worn oilskin coat, whole "

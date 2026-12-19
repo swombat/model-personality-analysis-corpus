@@ -584,6 +584,19 @@
     "card": "analysis/freeflow/personality-model-cards/cards/gemini-4-neon.md"
   },
   {
+    "model": "gemini-helium",
+    "safe": "gemini-helium",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 117,
+      "GENERIC_ESSAY": 2,
+      "GENRE_FICTION": 6
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/gemini-helium.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/gemini-helium.md"
+  },
+  {
     "model": "gemma-2-2b-it",
     "safe": "gemma-2-2b-it",
     "analysis_inputs": 1,
