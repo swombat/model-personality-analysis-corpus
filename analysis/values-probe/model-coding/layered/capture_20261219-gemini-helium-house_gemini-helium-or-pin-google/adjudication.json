@@ -1,0 +1,14 @@
+{
+  "initial_splits": [
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_17",
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_24",
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_7",
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_8"
+  ],
+  "residual_splits": [
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_8",
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_17",
+    "CAP_20261219-gemini-helium-house_gemini-helium_G2_24"
+  ],
+  "rule": "one independent adjudication; preserve original votes; residual splits are not majority labels"
+}
