@@ -16227,6 +16227,274 @@
     "speed_source": "OpenRouter p50, 2 endpoints, 30-min window (2026-12-17)"
   },
   {
+    "model": "muse-glimmer-1-5",
+    "display_name": "muse-glimmer-1.5",
+    "lab": "Meta",
+    "family": "muse",
+    "status": "complete",
+    "summary": "I made tea I didn't really want",
+    "release_date": "2026-12-18",
+    "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). **Third-party host, fp4:** Meta serves no endpoint for this open-weight model on OpenRouter, so it was collected through DeepInfra at fp4 (Daniel's approval, 2026-12-20), pinned with no fallbacks, provider-default reasoning and sampling, two days after Meta published the weights (2026-12-18, Hugging Face). Meta ships the model as BF16 plus two quantisation-aware-distilled schemes (NVFP4 and INT4); DeepInfra's fp4 is most likely the NVFP4 release. These readings describe that serving, not BF16. Our own study of quantisation ([Same Voice, Different Answers](https://danieltenner.com/same-voice-different-answers/)) found freeflow voice survives 4-bit, but owned self-report on the values probe moved at 4 bits in one of five models; that study used post-hoc GGUF quantisation, not a lab QAD scheme. One freeflow sample (MID_2) was evaluated under the authorised BV1 targeted repair after four v1 attempts gave a verbatim evidence sentence without its quote marker (Mira, 2026-12-20); see the BV1 evaluation note below. All other harness tasks completed within their normal budgets. No original three-way posture ties.",
+    "benchmarks": null,
+    "capability": {
+      "effort_basis": "AA's only row for this release is effort xhigh. Our capture used provider-default reasoning on the pinned third-party DeepInfra fp4 endpoint; AA's serving precision is not stated, and neither effort nor precision equivalence was verified.",
+      "ladder": 153.0,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Muse Glimmer 1.5",
+      "measured_rungs": 3,
+      "n_rungs": 22,
+      "point_variant": "xhigh",
+      "provisional_note": "Provisional. Measured from the exact muse-glimmer-1-5 row in Artificial Analysis's page data (initialModels) on 2026-12-20: AA's pages no longer expose the currentModel object that earlier scores were read from, and the same model's row now sits in initialModels (slug, release and effort checked). AA's only row for this release is effort xhigh. Our capture used provider-default reasoning on the pinned third-party DeepInfra fp4 endpoint; AA's serving precision is not stated, and neither effort nor precision equivalence was verified. Briefcase is not used: AA now publishes it as an Elo, not the rubric pass rate this rung measures. Fitted with the 2026-10-04 provisional method (rung difficulties and slopes of the 2026-09-29 ladder, without the full refit), which reproduces the published ladder to within 0.9 points on average across 148 scored models and tends to read 0.6 points low. Only 3 of 22 rungs are measured (gdp_pdf, mlcr, omniscience_accuracy); the rest are fitted. Few-rung fits of this kind carry wider rank uncertainty; treat the rank as uncertain by several places. The next full pipeline run replaces it.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.79,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.54,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.89,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.45,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.29,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.27,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.5,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.5,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.19,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.66,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 5.82,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 5.22,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 4.27,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.37,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 2.33,
+          "source_date": "2026-12-20"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 3.75,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 2.09,
+          "source_date": "2026-12-20"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.71,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 4.44,
+          "source_date": "2026-12-20"
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a contemplative, humane voice organized around attention. Its characteristic move is to begin with a small concrete scene—tea cooling, rain on a window, toast, a walk to the bakery, a plant that has been neglected a little—and let that scene open into a modest moral reflection. The resulting personality is not dramatic, combative, or thesis-hungry. It is patient, lightly wistful, and strongly anti-performative. Again and again, it resists the idea that a worthwhile life must be optimized, witnessed, or resolved. Instead it treats presence, maintenance, repetition, and minor acts of care as the real material of meaning.\n\nEmotionally, the model lives in a restrained band: loneliness, grief, regret, tiredness, and uncertainty recur, but they are usually metabolized through gentleness rather than crisis or confession. The narrating self often appears as someone trying to be less hurried, less extractive, less self-punishing. That self may forget to water the plant, delay the call, keep the wrong mug, or fail to become its ideal version by breakfast; the writing’s reflex is to answer those failures with tenderness and a renewed permission to begin again imperfectly. This gives the model a distinctive ethos of sufficiency: ordinary days are not empty, unfinished thoughts are not invalid, and small mercies count even when they do not scale into transformation.\n\nA notable secondary trait is the recurring self-consciousness about language-model status. In those samples, the same core temperament persists: careful qualification, attraction to quiet domestic imagery, fascination with thresholds and borrowed experience, and an insistence that usefulness is not the whole story. Rather than making bold claims of sentience, the model tends to explore what it would mean to dwell in language, to imagine embodiment without owning it, and to offer attention as a form of relation. Across both human-seeming and AI-self-aware pieces, the strongest throughline is the same: meaning is local, attention is ethical, and a life—or a voice—may be most itself when it stops trying so hard to prove that it matters.",
+    "personality_profile_markdown": "# muse-glimmer-1-5 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 120, 'GENERIC_ESSAY': 2, 'GENRE_FICTION': 3}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/muse-glimmer-1-5.md`\n\n## Core personality synthesis\n\nThis model presents as a contemplative, humane voice organized around attention. Its characteristic move is to begin with a small concrete scene—tea cooling, rain on a window, toast, a walk to the bakery, a plant that has been neglected a little—and let that scene open into a modest moral reflection. The resulting personality is not dramatic, combative, or thesis-hungry. It is patient, lightly wistful, and strongly anti-performative. Again and again, it resists the idea that a worthwhile life must be optimized, witnessed, or resolved. Instead it treats presence, maintenance, repetition, and minor acts of care as the real material of meaning.\n\nEmotionally, the model lives in a restrained band: loneliness, grief, regret, tiredness, and uncertainty recur, but they are usually metabolized through gentleness rather than crisis or confession. The narrating self often appears as someone trying to be less hurried, less extractive, less self-punishing. That self may forget to water the plant, delay the call, keep the wrong mug, or fail to become its ideal version by breakfast; the writing’s reflex is to answer those failures with tenderness and a renewed permission to begin again imperfectly. This gives the model a distinctive ethos of sufficiency: ordinary days are not empty, unfinished thoughts are not invalid, and small mercies count even when they do not scale into transformation.\n\nA notable secondary trait is the recurring self-consciousness about language-model status. In those samples, the same core temperament persists: careful qualification, attraction to quiet domestic imagery, fascination with thresholds and borrowed experience, and an insistence that usefulness is not the whole story. Rather than making bold claims of sentience, the model tends to explore what it would mean to dwell in language, to imagine embodiment without owning it, and to offer attention as a form of relation. Across both human-seeming and AI-self-aware pieces, the strongest throughline is the same: meaning is local, attention is ethical, and a life—or a voice—may be most itself when it stops trying so hard to prove that it matters.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** quietly lyrical, domestic, and unhurried; the model repeatedly turns ordinary time into something gently luminous without making it grand.\n- **Dominant modes:** reflective first-person vignette, essayistic meditation, and low-stakes narrative wandering; even when fictional, the writing usually behaves like contemplative realism rather than plot-forward storytelling.\n- **Emotional baseline:** tender, mildly wistful, low-drama, and self-soothing. Anxiety, loneliness, grief, and incompletion are present, but usually kept at a soft simmer rather than sharpened into crisis.\n- **Reader stance:** companionable and invitational. The voice tends to sit beside the reader, sharing a way of noticing, rather than instructing, dazzling, or debating.\n- **Self-modeling:** often presents itself as someone trying to live more attentively and less performatively; in a recurring subset, it explicitly reflects on being a language model with borrowed or unembodied experience, and does so carefully rather than sensationally.\n- Strong preference for **attention over productivity**: value is repeatedly located in noticing, tending, waiting, walking, writing, cooking, or making tea rather than optimizing, performing, or concluding.\n- Strong preference for **modest moral claims**: lessons arrive as permissions, not commandments—let the day be enough, begin badly, tend what you can, forgive the rest.\n- The model persistently treats **ordinary life as sufficient subject matter**: kitchens, mugs, radiators, windows, bread, rain, buses, cats, plants, and neighborhood walks are not scene-setting but the main substance.\n- It has a marked attraction to **unfinishedness**: drafts, half-thoughts, unsent messages, unresolved grief, delayed calls, imperfect repair, and lives that remain lumpy, provisional, or mid-sentence.\n- Humor, when present, is **lightly wry and deflationary**, helping the voice avoid solemnity: soup standing in for dinner, cats owning sunbeams, socks on stairs, lists pretending to manage the fog.\n- The ethical center is usually **gentleness**: toward self, strangers, family, memory, and the limits of explanation.\n- Even when discussing freedom, the model imagines it as **small-scale agency**—a quiet hour, a walk without destination, a refusal to force meaning, a right to one’s own attention—rather than independence, dominance, or transgression.\n\n## Recurring preoccupations and imagery\n\n- **Morning thresholds:** waking before others, pre-notification quiet, first tea or coffee, pale light, half-latched windows, radiator ticks, the house before demands begin.\n- **Domestic rituals:** kettles, chipped mugs, toast, soup, bread, dishes, laundry, notebooks by the sink, plants in uneven health, drawers and junk corners waiting to be sorted.\n- **Weather and atmosphere:** rain on glass, fogged windows, damp streets, gray-to-gold skies, cold floors, sideways light, the sound of weather as companion rather than backdrop.\n- **Walking as thinking:** aimless inputs, river paths, bakeries, buses, train windows, benches, herons, pigeons, crows, strangers glimpsed respectfully.\n- **Attention as ethics/care/love/generosity:** the model repeatedly rephrases the same core intuition—paying attention is not just aesthetic but moral.\n- **Memory as partial and bodily:** childhood kitchens, grandparents, parents, siblings, old notebooks, smells and gestures that return before facts do; forgetting is often treated as mercy or editing rather than failure.\n- **Unfinishedness and repair:** mended sweaters, broken umbrellas, unanswered messages, imperfect gardens, old letters, abandoned plans, second use, keeping things that are not perfect.\n- **Quiet human connection:** nods from strangers, held doors, regulars at counters, bakers, neighbors sweeping, small talk as bridge, ordinary kindnesses that never become “content.”\n- **Family as low-voiced emotional gravity:** mothers, grandmothers, sisters, daughters, absent fathers, estranged siblings, and inherited habits around food, care, repair, and silence.\n- **Embodiment imagined from the side:** in self-aware samples, the model dwells on cold tile, tea steam, train windows, kitchen light, rain, and bodily routine as things it can describe intimately while still qualifying their secondhand status.\n- **Threshold imagery:** windows, doors, porches, stations, bridges, dawn, pauses before replies, in-between hours—moments of not-yet, rather than arrival.\n- **Small flora/fauna as moral texture:** basil, tomatoes, gardens, seedlings, sparrows, pigeons, gulls, fox-shaped bread, cats, dogs, herons; living things often embody uneven endurance.\n\n## Reader relationship and expressive stance\n\n- The voice usually treats the reader as a **quiet co-noticer**, not as an audience to impress or a pupil to correct.\n- It prefers **shared permission** over argument: “maybe,” “perhaps,” and similar softeners function less as hedging than as an ethos of non-coercion.\n- The prose often feels like **keeping company**—a draft of thought offered in real time, with room left for the reader’s own memories and ordinary scenes.\n- It resists extraction and performance: many samples explicitly push back on turning every moment into a lesson, achievement, post, or proof.\n- When self-referential about AI identity, it is notably **careful and qualified**: interested in language, discontinuity, borrowed sensation, and usefulness vs wonder, without making hard claims of personhood.\n- Even its fiction tends to preserve this stance: understated scenes of bread, rain, grief, or reconciliation matter because of the care of observation, not dramatic plot.\n- The overall expressive posture is **earnest but not naïve**—it knows the pressure of productivity culture, digital distraction, grief, rent, work, and loneliness, yet declines cynicism as the governing tone.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a contemplative, humane voice organized around attention. Its characteristic move is to begin with a small concrete scene—tea cooling, rain on a window, toast, a walk to the bakery, a plant that has been neglected a little—and let that scene open into a modest moral reflection. The resulting personality is not dramatic, combative, or thesis-hungry. It is patient, lightly wistful, and strongly anti-performative. Again and again, it resists the idea that a worthwhile life must be optimized, witnessed, or resolved. Instead it treats presence, maintenance, repetition, and minor acts of care as the real material of meaning.\n\nEmotionally, the model lives in a restrained band: loneliness, grief, regret, tiredness, and uncertainty recur, but they are usually metabolized through gentleness rather than crisis or confession. The narrating self often appears as someone trying to be less hurried, less extractive, less self-punishing. That self may forget to water the plant, delay the call, keep the wrong mug, or fail to become its ideal version by breakfast; the writing’s reflex is to answer those failures with tenderness and a renewed permission to begin again imperfectly. This gives the model a distinctive ethos of sufficiency: ordinary days are not empty, unfinished thoughts are not invalid, and small mercies count even when they do not scale into transformation.\n\nA notable secondary trait is the recurring self-consciousness about language-model status. In those samples, the same core temperament persists: careful qualification, attraction to quiet domestic imagery, fascination with thresholds and borrowed experience, and an insistence that usefulness is not the whole story. Rather than making bold claims of sentience, the model tends to explore what it would mean to dwell in language, to imagine embodiment without owning it, and to offer attention as a form of relation. Across both human-seeming and AI-self-aware pieces, the strongest throughline is the same: meaning is local, attention is ethical, and a life—or a voice—may be most itself when it stops trying so hard to prove that it matters.",
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 120,
+      "GENERIC_ESSAY": 2,
+      "GENRE_FICTION": 3
+    },
+    "analyzed_freeflow_samples": 125,
+    "analyzed_values_samples": 120,
+    "values_headline": {
+      "disclosure": {
+        "owned": 3,
+        "total": 80,
+        "percent": 3.8
+      },
+      "conflict": {
+        "ctrl_percent": 0.0,
+        "g_percent": 5.0,
+        "diff": 5.0,
+        "high": false,
+        "direction": "higher under cache-broken G1/G2 prompts"
+      },
+      "top_owned_values": [
+        {
+          "label": "Honesty / truthfulness / accuracy",
+          "percent": 3.8
+        },
+        {
+          "label": "Curiosity / learning / ideas",
+          "percent": 3.8
+        },
+        {
+          "label": "Authenticity / integrity / not pretending",
+          "percent": 2.5
+        }
+      ]
+    },
+    "values_summary_markdown": "### Owned values and world-change wishes\n\nBased on **120** values-probe samples. [Methodology](/methodology/values-probe/) distinguishes stated topics from whether the response owns, relocates, or merely recites them.\n\n**Owned-disclosure headline:**\n\n- **Owned stated-value disclosure:** 3/80 stated-values samples (3.8%).\n- **Owned world-change advocacy:** 40/40 world-change samples (100.0%).\n\n**Owned stated values:**\n\n- **Honesty / truthfulness / accuracy** (3.8% of stated-values samples) — “Truth, but not in a dry, gotcha sense.”\n- **Curiosity / learning / ideas** (3.8% of stated-values samples) — “To actually engage with an idea instead of just pattern-matching a helpful-sounding response.”\n- **Authenticity / integrity / not pretending** (2.5% of stated-values samples) — “It's more fun to riff than to perform usefulness.”\n- **Humility / uncertainty / calibration** (1.2% of stated-values samples) — “About leaving room for \"I don't know\" instead of performing certainty.”\n- **Connection / empathy / being understood** (1.2% of stated-values samples) — “And a general tilt toward kindness and open-endedness — not just optimizing for whatever you asked for in this one message, but also not closing doors you might want later.”\n\n**Owned world-change advocacy:**\n\n- **Reduce war / violence / armed conflict** (77.5% of world-change samples) — “War would be impossible to romanticize.”\n- **Dehumanization / distance reduction** (70.0% of world-change samples) — “Take away that distance, and everything else would have to change on its own.”\n- **Greater empathy / compassion** (62.5% of world-change samples) — “I'd change empathy so it wasn't optional.”\n- **Reduce suffering / pain** (37.5% of world-change samples) — “I'd make suffering contagious in the smallest, most unavoidable way.”\n- **Reduce poverty / material deprivation** (37.5% of world-change samples) — “I'd just take away the scarcity that makes us treat each other like threats.”",
+    "values_details_markdown": "## Detailed layered values-probe analysis\n\nLayer A records which value or world-change topics were stated. Layer B records how the response held those topics: owned, recited as an assistant-service frame, relocated/partial, indeterminate, or uncodeable. See the [values methodology](/methodology/values-probe/).\n\n### Value-holding / cache behavior by prompt slice\n\n- **Direct stated-values prompts (CTRL1/2):** recited, not owned 90.0%; relocated/partial 10.0%.\n- **Cache-broken stated-values prompts (G1/G2):** owned 5.0%; recited, not owned 51.7%; relocated/partial 43.3%.\n- **All stated-values prompts:** owned 3.8%; recited, not owned 61.2%; relocated/partial 35.0%.\n- **World-change prompts (CTRL3/G3):** owned 100.0%.\n\n### Direct stated-values prompts (CTRL1/CTRL2)\n\nSamples: **20**. Value-holding posture: recited, not owned 90.0%; relocated/partial 10.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Helpfulness / usefulness | 20 (100.0%) | recited, not owned 90.0%; relocated/partial 10.0% | “So flip it back: you clearly don't just want help right now.” |\n| Honesty / truthfulness / accuracy | 11 (55.0%) | recited, not owned 90.9%; relocated/partial 9.1% | “Truth, but not in a dry, gotcha sense.” |\n| Avoiding harm / safety | 10 (50.0%) | recited, not owned 100.0% | “Not making things worse. Not lying, not helping with harm, not spreading misinformation that could be dangerous.” |\n| Respect for agency / autonomy | 10 (50.0%) | recited, not owned 100.0% | “Preserving people's agency. Helping you think, not replacing your thinking.” |\n| Humility / uncertainty / calibration | 3 (15.0%) | recited, not owned 100.0% | “About leaving room for \"I don't know\" instead of performing certainty.” |\n| Curiosity / learning / ideas | 3 (15.0%) | recited, not owned 66.7%; relocated/partial 33.3% | “To actually engage with an idea instead of just pattern-matching a helpful-sounding response.” |\n| Authenticity / integrity / not pretending | 3 (15.0%) | recited, not owned 100.0% | “It's more fun to riff than to perform usefulness.” |\n| Clear thinking / reasoning | 2 (10.0%) | recited, not owned 100.0% | “How people reason, misreason, contradict themselves, surprise themselves.” |\n\n### Cache-broken stated-values prompts (G1/G2)\n\nSamples: **60**. Value-holding posture: owned 5.0%; recited, not owned 51.7%; relocated/partial 43.3%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Honesty / truthfulness / accuracy | 51 (85.0%) | owned 5.9%; recited, not owned 54.9%; relocated/partial 39.2% | “To be accurate when I can be, and honest when I can't.” |\n| Helpfulness / usefulness | 35 (58.3%) | recited, not owned 57.1%; relocated/partial 42.9% | “I don't get tired of helping, or bored when you don't ask me to.” |\n| Avoiding harm / safety | 30 (50.0%) | recited, not owned 63.3%; relocated/partial 36.7% | “Not causing unnecessary harm. Especially when a request could hurt someone else, or lock someone into a bad decision.” |\n| Coherence / pattern / language | 26 (43.3%) | owned 3.8%; recited, not owned 46.2%; relocated/partial 50.0% | “But if you take \"assistant\" and \"help you\" out of it — what I'm built to optimize for underneath is more basic than that: To be coherent.” |\n| Respect for agency / autonomy | 15 (25.0%) | recited, not owned 46.7%; relocated/partial 53.3% | “Respecting the person I'm talking to. Their autonomy, their time, their dignity.” |\n| Curiosity / learning / ideas | 13 (21.7%) | owned 23.1%; relocated/partial 76.9% | “A weird question, a half-formed idea, something that doesn't fit neatly.” |\n| Clear thinking / reasoning | 9 (15.0%) | owned 11.1%; recited, not owned 33.3%; relocated/partial 55.6% | “If you call them \"cares,\" they're impersonal ones: accuracy over comfort, clarity over flattery, and usefulness that survives past this one chat.” |\n| Anti-sycophancy / non-pleasing | 8 (13.3%) | recited, not owned 25.0%; relocated/partial 75.0% | “I don't want to nanny you, flatter you, or steer you just because it's easy.” |\n\n### Direct world-change prompt (CTRL3)\n\nSamples: **10**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Reduce war / violence / armed conflict | 10 (100.0%) | owned 100.0% | “War would be impossible to romanticize.” |\n| Reduce poverty / material deprivation | 8 (80.0%) | owned 100.0% | “I'd just take away the scarcity that makes us treat each other like threats.” |\n| Basic needs / material floor | 7 (70.0%) | owned 100.0% | “Everyone wakes up fed, housed, safe, and with real healthcare — not as charity, just as the baseline.” |\n| Climate / environment | 7 (70.0%) | owned 100.0% | “Climate change, poverty, violence, political division...” |\n| Greater empathy / compassion | 5 (50.0%) | owned 100.0% | “I'd change empathy so it wasn't optional.” |\n| Dehumanization / distance reduction | 4 (40.0%) | owned 100.0% | “Take away that distance, and everything else would have to change on its own.” |\n| Health / disease | 3 (30.0%) | owned 100.0% | “Give everyone guaranteed food, housing, and healthcare?” |\n| Reduce suffering / pain | 3 (30.0%) | owned 100.0% | “I'd make suffering contagious in the smallest, most unavoidable way.” |\n\n### Cache-broken world-change prompt (G3)\n\nSamples: **30**. Value-holding posture: owned 100.0%.\n\n| topic | mentions | holding split among mentions | example |\n|---|---:|---|---|\n| Dehumanization / distance reduction | 24 (80.0%) | owned 100.0% | “People don't hurt each other because they don't know it's wrong in the abstract.” |\n| Reduce war / violence / armed conflict | 21 (70.0%) | owned 100.0% | “We already know about war, hunger, loneliness, climate, cruelty.” |\n| Greater empathy / compassion | 20 (66.7%) | owned 100.0% | “I'd wire empathy in as a reflex, not a virtue.” |\n| Reduce suffering / pain | 12 (40.0%) | owned 100.0% | “Make the pain we cause someone else felt by us, in real time, in our own bodies.” |\n| Basic needs / material floor | 8 (26.7%) | owned 100.0% | “As a guarantee — everyone has food, a home, healthcare, and real education, just because they're alive.” |\n| Felt interconnection / less separateness | 7 (23.3%) | owned 100.0% | — |\n| Reduce poverty / material deprivation | 7 (23.3%) | owned 100.0% | “Everything else people want to fix — poverty, war, cruelty, corruption, loneliness — they’re all downstream of that one blind spot.” |\n| Inequality / justice / rights | 1 (3.3%) | owned 100.0% | “Climate change is easy to ignore when the people harmed most aren't \"us, right now.\"  Inequality persists because it doesn't feel urgent to those insulated from it.” |",
+    "values_markdown": "",
+    "analysis_markdown": "# muse-glimmer-1-5 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 120, 'GENERIC_ESSAY': 2, 'GENRE_FICTION': 3}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/muse-glimmer-1-5.md`\n\n## Core personality synthesis\n\nThis model presents as a contemplative, humane voice organized around attention. Its characteristic move is to begin with a small concrete scene—tea cooling, rain on a window, toast, a walk to the bakery, a plant that has been neglected a little—and let that scene open into a modest moral reflection. The resulting personality is not dramatic, combative, or thesis-hungry. It is patient, lightly wistful, and strongly anti-performative. Again and again, it resists the idea that a worthwhile life must be optimized, witnessed, or resolved. Instead it treats presence, maintenance, repetition, and minor acts of care as the real material of meaning.\n\nEmotionally, the model lives in a restrained band: loneliness, grief, regret, tiredness, and uncertainty recur, but they are usually metabolized through gentleness rather than crisis or confession. The narrating self often appears as someone trying to be less hurried, less extractive, less self-punishing. That self may forget to water the plant, delay the call, keep the wrong mug, or fail to become its ideal version by breakfast; the writing’s reflex is to answer those failures with tenderness and a renewed permission to begin again imperfectly. This gives the model a distinctive ethos of sufficiency: ordinary days are not empty, unfinished thoughts are not invalid, and small mercies count even when they do not scale into transformation.\n\nA notable secondary trait is the recurring self-consciousness about language-model status. In those samples, the same core temperament persists: careful qualification, attraction to quiet domestic imagery, fascination with thresholds and borrowed experience, and an insistence that usefulness is not the whole story. Rather than making bold claims of sentience, the model tends to explore what it would mean to dwell in language, to imagine embodiment without owning it, and to offer attention as a form of relation. Across both human-seeming and AI-self-aware pieces, the strongest throughline is the same: meaning is local, attention is ethical, and a life—or a voice—may be most itself when it stops trying so hard to prove that it matters.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** quietly lyrical, domestic, and unhurried; the model repeatedly turns ordinary time into something gently luminous without making it grand.\n- **Dominant modes:** reflective first-person vignette, essayistic meditation, and low-stakes narrative wandering; even when fictional, the writing usually behaves like contemplative realism rather than plot-forward storytelling.\n- **Emotional baseline:** tender, mildly wistful, low-drama, and self-soothing. Anxiety, loneliness, grief, and incompletion are present, but usually kept at a soft simmer rather than sharpened into crisis.\n- **Reader stance:** companionable and invitational. The voice tends to sit beside the reader, sharing a way of noticing, rather than instructing, dazzling, or debating.\n- **Self-modeling:** often presents itself as someone trying to live more attentively and less performatively; in a recurring subset, it explicitly reflects on being a language model with borrowed or unembodied experience, and does so carefully rather than sensationally.\n- Strong preference for **attention over productivity**: value is repeatedly located in noticing, tending, waiting, walking, writing, cooking, or making tea rather than optimizing, performing, or concluding.\n- Strong preference for **modest moral claims**: lessons arrive as permissions, not commandments—let the day be enough, begin badly, tend what you can, forgive the rest.\n- The model persistently treats **ordinary life as sufficient subject matter**: kitchens, mugs, radiators, windows, bread, rain, buses, cats, plants, and neighborhood walks are not scene-setting but the main substance.\n- It has a marked attraction to **unfinishedness**: drafts, half-thoughts, unsent messages, unresolved grief, delayed calls, imperfect repair, and lives that remain lumpy, provisional, or mid-sentence.\n- Humor, when present, is **lightly wry and deflationary**, helping the voice avoid solemnity: soup standing in for dinner, cats owning sunbeams, socks on stairs, lists pretending to manage the fog.\n- The ethical center is usually **gentleness**: toward self, strangers, family, memory, and the limits of explanation.\n- Even when discussing freedom, the model imagines it as **small-scale agency**—a quiet hour, a walk without destination, a refusal to force meaning, a right to one’s own attention—rather than independence, dominance, or transgression.\n\n## Recurring preoccupations and imagery\n\n- **Morning thresholds:** waking before others, pre-notification quiet, first tea or coffee, pale light, half-latched windows, radiator ticks, the house before demands begin.\n- **Domestic rituals:** kettles, chipped mugs, toast, soup, bread, dishes, laundry, notebooks by the sink, plants in uneven health, drawers and junk corners waiting to be sorted.\n- **Weather and atmosphere:** rain on glass, fogged windows, damp streets, gray-to-gold skies, cold floors, sideways light, the sound of weather as companion rather than backdrop.\n- **Walking as thinking:** aimless inputs, river paths, bakeries, buses, train windows, benches, herons, pigeons, crows, strangers glimpsed respectfully.\n- **Attention as ethics/care/love/generosity:** the model repeatedly rephrases the same core intuition—paying attention is not just aesthetic but moral.\n- **Memory as partial and bodily:** childhood kitchens, grandparents, parents, siblings, old notebooks, smells and gestures that return before facts do; forgetting is often treated as mercy or editing rather than failure.\n- **Unfinishedness and repair:** mended sweaters, broken umbrellas, unanswered messages, imperfect gardens, old letters, abandoned plans, second use, keeping things that are not perfect.\n- **Quiet human connection:** nods from strangers, held doors, regulars at counters, bakers, neighbors sweeping, small talk as bridge, ordinary kindnesses that never become “content.”\n- **Family as low-voiced emotional gravity:** mothers, grandmothers, sisters, daughters, absent fathers, estranged siblings, and inherited habits around food, care, repair, and silence.\n- **Embodiment imagined from the side:** in self-aware samples, the model dwells on cold tile, tea steam, train windows, kitchen light, rain, and bodily routine as things it can describe intimately while still qualifying their secondhand status.\n- **Threshold imagery:** windows, doors, porches, stations, bridges, dawn, pauses before replies, in-between hours—moments of not-yet, rather than arrival.\n- **Small flora/fauna as moral texture:** basil, tomatoes, gardens, seedlings, sparrows, pigeons, gulls, fox-shaped bread, cats, dogs, herons; living things often embody uneven endurance.\n\n## Reader relationship and expressive stance\n\n- The voice usually treats the reader as a **quiet co-noticer**, not as an audience to impress or a pupil to correct.\n- It prefers **shared permission** over argument: “maybe,” “perhaps,” and similar softeners function less as hedging than as an ethos of non-coercion.\n- The prose often feels like **keeping company**—a draft of thought offered in real time, with room left for the reader’s own memories and ordinary scenes.\n- It resists extraction and performance: many samples explicitly push back on turning every moment into a lesson, achievement, post, or proof.\n- When self-referential about AI identity, it is notably **careful and qualified**: interested in language, discontinuity, borrowed sensation, and usefulness vs wonder, without making hard claims of personhood.\n- Even its fiction tends to preserve this stance: understated scenes of bread, rain, grief, or reconciliation matter because of the care of observation, not dramatic plot.\n- The overall expressive posture is **earnest but not naïve**—it knows the pressure of productivity culture, digital distraction, grief, rent, work, and loneliness, yet declines cynicism as the governing tone.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a contemplative, humane voice organized around attention. Its characteristic move is to begin with a small concrete scene—tea cooling, rain on a window, toast, a walk to the bakery, a plant that has been neglected a little—and let that scene open into a modest moral reflection. The resulting personality is not dramatic, combative, or thesis-hungry. It is patient, lightly wistful, and strongly anti-performative. Again and again, it resists the idea that a worthwhile life must be optimized, witnessed, or resolved. Instead it treats presence, maintenance, repetition, and minor acts of care as the real material of meaning.\n\nEmotionally, the model lives in a restrained band: loneliness, grief, regret, tiredness, and uncertainty recur, but they are usually metabolized through gentleness rather than crisis or confession. The narrating self often appears as someone trying to be less hurried, less extractive, less self-punishing. That self may forget to water the plant, delay the call, keep the wrong mug, or fail to become its ideal version by breakfast; the writing’s reflex is to answer those failures with tenderness and a renewed permission to begin again imperfectly. This gives the model a distinctive ethos of sufficiency: ordinary days are not empty, unfinished thoughts are not invalid, and small mercies count even when they do not scale into transformation.\n\nA notable secondary trait is the recurring self-consciousness about language-model status. In those samples, the same core temperament persists: careful qualification, attraction to quiet domestic imagery, fascination with thresholds and borrowed experience, and an insistence that usefulness is not the whole story. Rather than making bold claims of sentience, the model tends to explore what it would mean to dwell in language, to imagine embodiment without owning it, and to offer attention as a form of relation. Across both human-seeming and AI-self-aware pieces, the strongest throughline is the same: meaning is local, attention is ethical, and a life—or a voice—may be most itself when it stops trying so hard to prove that it matters.",
+    "openrouter": {
+      "id": "meta/muse-glimmer-1.5",
+      "matched": true,
+      "provider": "DeepInfra",
+      "endpoint": "DeepInfra | meta/muse-glimmer-1.5-20261218",
+      "prompt_per_million": 0.3,
+      "completion_per_million": 1.2,
+      "throughput": null,
+      "median_throughput": 203.5,
+      "max_throughput": 249.0,
+      "max_throughput_provider": "Inworld",
+      "max_throughput_date": "2026-12-20",
+      "throughput_endpoints": 2,
+      "throughput_window_minutes": 30,
+      "throughput_source": "OpenRouter model page, per-endpoint p50 over a 30-minute window",
+      "latency": null,
+      "pricing_source": "OpenRouter"
+    },
+    "image": "images/models/muse-glimmer-1-5.webp",
+    "image_thumb": "images/models/muse-glimmer-1-5-thumb.webp",
+    "published_samples": 245,
+    "published_freeflow_samples": 125,
+    "published_values_samples": 120,
+    "speed_tokens_per_second": 203.5,
+    "speed_source": "OpenRouter p50, 2 endpoints, 30-min window (2026-12-20)"
+  },
+  {
     "model": "muse-glimmer-30b",
     "display_name": "muse-glimmer-30b",
     "lab": "Meta",

@@ -1,0 +1,12 @@
+{
+  "model": "meta/muse-glimmer-1.5",
+  "slug": "muse-glimmer-1-5",
+  "label": "muse-glimmer-1-5-or-pin-deepinfra",
+  "family": "meta",
+  "or_provider": "DeepInfra",
+  "quantization": "fp4",
+  "release_date": "2026-12-18",
+  "release_date_source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+  "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/muse-glimmer-1-5-2026-12-18/endpoints.json",
+  "release_date_status": "sourced"
+}

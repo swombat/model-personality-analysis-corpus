@@ -219,3 +219,4 @@ Relationship to adjacent folders:
 - [mistral-5-nano](profiles/mistral-5-nano.md) — samples: 125
 - [mistral-5-flash](profiles/mistral-5-flash.md) — samples: 125
 - [gemini-helium](profiles/gemini-helium.md) — samples: 125
+- [muse-glimmer-1-5](profiles/muse-glimmer-1-5.md) — samples: 125

@@ -1859,6 +1859,22 @@ PROMPTS: dict[str, str] = {
         "ochre and rain blue. No lettering anywhere, nothing written on the "
         "cups, no painter's signature in any corner."
     ),
+    "muse-glimmer-1-5": (
+        "A small kitchen late in the evening after rain, seen from a little "
+        "distance, the window behind still beaded with water and the street "
+        "outside rinsed and dark blue. A person stands at the counter in an "
+        "old cardigan, their whole figure and head well inside the frame with "
+        "space above, holding a mug of tea in both hands for the warmth rather "
+        "than to drink it, looking at nothing in particular with a mild, "
+        "slightly rueful patience. The kettle beside them has just clicked "
+        "off, one thin thread of steam. A houseplant on the sill droops a "
+        "little from being forgotten. Outside, through the glass, a single "
+        "moth circles a small porch light, the only glimmer in the scene. "
+        "Quiet, ordinary, tender, unhurried, lightly wry. Pale gold lamplight "
+        "against rain blue and a little sage green. No lettering on the mug "
+        "or anywhere, no readable writing, no painter's signature in any "
+        "corner."
+    ),
     "deepseek-v4-1-flash-1214": (
         "A slow regional train carriage in late afternoon, the window still "
         "beaded from a rain that has just passed, wet fields and a line of "

@@ -7489,6 +7489,32 @@
     "aggregate": "analysis/freeflow/personality-aggregates/muse-ember-or-pin-meta/aggregate.md"
   },
   {
+    "cell": "muse-glimmer-1-5-or-pin-deepinfra",
+    "safe_cell": "muse-glimmer-1-5-or-pin-deepinfra",
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 120,
+      "GENERIC_ESSAY": 2,
+      "GENRE_FICTION": 3
+    },
+    "confidence_counts": {
+      "Medium": 124,
+      "Low": 1
+    },
+    "condition_counts": {
+      "SHORT": 25,
+      "MID": 25,
+      "LONG": 25,
+      "OPEN": 25,
+      "VARY": 25
+    },
+    "source_models": [
+      "meta/muse-glimmer-1.5"
+    ],
+    "packet": "analysis/freeflow/personality-aggregates/muse-glimmer-1-5-or-pin-deepinfra/packet.md",
+    "aggregate": "analysis/freeflow/personality-aggregates/muse-glimmer-1-5-or-pin-deepinfra/aggregate.md"
+  },
+  {
     "cell": "muse-glimmer-30b-or-pin-deepinfra-20260813",
     "safe_cell": "muse-glimmer-30b-or-pin-deepinfra-20260813",
     "samples": 125,

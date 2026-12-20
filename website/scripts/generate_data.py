@@ -263,6 +263,7 @@ MODEL_SLUGS = {
     "muse-spark-open": "meta/muse-spark-open",
     "muse-ember": "meta/muse-ember",
     "muse-ember-1-1": "meta/muse-ember-1.1",
+    "muse-glimmer-1-5": "meta/muse-glimmer-1.5",
     "llama-3-3-70b-instruct": "meta-llama/llama-3.3-70b-instruct",
     "llama-3-1-70b-instruct": "meta-llama/llama-3.1-70b-instruct",
     "llama-3-1-8b-instruct": "meta-llama/llama-3.1-8b-instruct",
@@ -682,6 +683,8 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return re.sub(r"^muse-spark-(\d)-(\d)", r"muse-spark-\1.\2", slug)
     if slug == "muse-ember-1-1":
         return "muse-ember-1.1"
+    if slug == "muse-glimmer-1-5":
+        return "muse-glimmer-1.5"
     return profile_model or slug
 
 

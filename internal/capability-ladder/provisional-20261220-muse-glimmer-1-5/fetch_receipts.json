@@ -1,0 +1,21 @@
+{
+  "muse-glimmer-1-5": {
+    "currentModel_count": 0,
+    "decoded_flight_bytes": 417969,
+    "exact_row_count": 1,
+    "fetched_date": "2026-12-20",
+    "final_url": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+    "html_bytes": 765489,
+    "html_sha256": "2574871cb09a62a08e79916ddad7da648fa379a1f38773a1eff5383375ba18f8",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "same_release_rows": [
+      [
+        "xhigh",
+        "muse-glimmer-1-5"
+      ]
+    ],
+    "title": "Muse Glimmer 1.5 - Intelligence, Performance &amp; Price Analysis | Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
+  }
+}

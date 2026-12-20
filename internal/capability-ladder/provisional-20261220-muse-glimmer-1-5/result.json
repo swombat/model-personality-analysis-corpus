@@ -1,0 +1,22 @@
+{
+  "muse-glimmer-1-5": {
+    "aa_slug": "muse-glimmer-1-5",
+    "effort": "xhigh",
+    "intelligence_index": 30.9563487396769,
+    "ladder": 153.0,
+    "n": 3,
+    "published_method": "provisional-20261004 (recovered)",
+    "raw": {
+      "gdp_pdf": 0.444,
+      "mlcr": 0.233333333333333,
+      "omniscience_accuracy": 0.209
+    },
+    "same_release_rows": [
+      [
+        "xhigh",
+        "muse-glimmer-1-5"
+      ]
+    ],
+    "theta": 160.85
+  }
+}
