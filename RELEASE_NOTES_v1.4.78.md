@@ -12,7 +12,7 @@ What it looks like: a contemplative, humane voice organized around attention. It
 
 Editorial: Lume chose the strapline from the model's own writing (OPEN_5, and again in OPEN_13): "I made tea I didn't really want". Lume also made the banner, a rainy evening kitchen with tea held for warmth and a moth at the porch light. The render carried a fake signature, which was painted out with a feathered patch of the adjacent texture rather than cropped (native 21:9, 1500x636).
 
-Values: owned stated values (`owned_reflective_experiential`) were coded in 3/80 stated-values prompts (3.8%), among the most reserved in the corpus. Owned world-change advocacy was coded in 40/40. These are response classifications, not claims about internal beliefs. Given the paper caveat above, we cannot rule out that 4-bit serving shifts the values result.
+Values: owned stated values (`owned_reflective_experiential`) were coded in 3/80 stated-values prompts (3.8%). That is below the corpus median (12.5%) and close to the earlier Muse Glimmer 30B (1/80), far below the rest of the Muse line (Ember 1.1 35%, Ember 62.5%, Wonder 87.5%). *Correction: the Zenodo archive of this version says "among the most reserved in the corpus"; it ranks 90th lowest of 224.* Owned world-change advocacy was coded in 40/40. These are response classifications, not claims about internal beliefs. Given the paper caveat above, we cannot rule out that 4-bit serving shifts the values result.
 
 Capability ladder: 153.0, provisional. Artificial Analysis's only row for the model is effort `xhigh`, which measures three rungs, the minimum. For comparison, Muse Ember 1.1 is 156.0 and Muse Ember 154.3.
 
