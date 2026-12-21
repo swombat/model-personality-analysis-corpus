@@ -1,0 +1,336 @@
+[
+  {
+    "aime25": null,
+    "analystAgent": null,
+    "apexAgents": null,
+    "atlasFinance": null,
+    "automationbenchPartialScore": 0.7927131550198567,
+    "briefcaseBreakdown": {
+      "overall": {
+        "elo": 1674.11,
+        "lower95ci": 1662.92,
+        "upper95ci": 1686.02
+      }
+    },
+    "cacheHitDiscountPercent": 0.8809523809523809,
+    "cacheHitPrice": 0.025,
+    "calendarbench": null,
+    "canonicalIntelligenceIndexTokenCount": {
+      "answer": 32226619,
+      "input": 17059814329,
+      "output": 139951741,
+      "reasoning": 107725122
+    },
+    "capabilities": {
+      "economics": 48.5676,
+      "engineering": 40.2931313437379,
+      "financeAndAccounting": 50.3283050585219,
+      "healthcareAndMedical": 44.5391230910668,
+      "legal": 45.663893511684,
+      "strategyAndOps": 57.4852652973095
+    },
+    "chartDefaultSelected": true,
+    "chartHighlighted": false,
+    "contextWindowTokens": 1000000,
+    "creator": {
+      "color": "#f32e02",
+      "country": "fr",
+      "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+      "logo": "/img/logos/mistral.svg",
+      "name": "Mistral",
+      "slug": "mistral"
+    },
+    "critpt": null,
+    "critptAgenticHard": 0.535,
+    "deprecated": false,
+    "effort": {
+      "label": "max",
+      "level": 60,
+      "slug": "max"
+    },
+    "frontiercode": null,
+    "frontiercode20": 0.24884696969697,
+    "frontierphysics": 0.02064314519629803,
+    "gdpPdfAllPass": 0.478,
+    "gdpval": null,
+    "gpqa": null,
+    "headline": {
+      "outputSpeed": 174.885657596294,
+      "timeToFirstAnswerToken": 46.0942407311873,
+      "timeToFirstToken": 1.19419857535352
+    },
+    "healthbench": null,
+    "healthbenchProfessional": null,
+    "hle": null,
+    "hleDiamond": 0.327,
+    "hosts": [
+      {
+        "logo": "/img/logos/mistral.svg",
+        "name": "Mistral",
+        "slug": "mistral"
+      }
+    ],
+    "id": "44cb7922-27b5-4333-b054-108e6178a519",
+    "ifbench": null,
+    "inboxbench": null,
+    "inferenceParametersActiveBillions": 24,
+    "inputModalityImage": true,
+    "inputModalitySpeech": false,
+    "inputModalityText": true,
+    "inputModalityVideo": false,
+    "intelligenceIndex": 36.6653457101621,
+    "intelligenceIndexCost": {
+      "answer": 19.3359714,
+      "cacheRead": 410.217395497955,
+      "cacheWrite": 136.54393411717797,
+      "input": 546.9522824051329,
+      "nonCacheInput": 0.19095278999999998,
+      "output": 83.9710446,
+      "reasoning": 64.6350732,
+      "total": 630.9233270051329
+    },
+    "intelligenceIndexCostPerTask": {
+      "cost": {
+        "answer": 0.030895321246714395,
+        "cacheRead": 0.686783846976178,
+        "cacheWrite": 0.2228698185678901,
+        "input": 0.9096686704115682,
+        "nonCacheInput": 1.50048675e-05,
+        "output": 0.08127477630929514,
+        "reasoning": 0.05037945506258076,
+        "total": 0.9909434467208634
+      },
+      "evaluations": [
+        {
+          "slug": "aa-briefcase",
+          "weightedCostPerTask": 0.3237404703008538
+        },
+        {
+          "slug": "automationbench-aa",
+          "weightedCostPerTask": 0.004954568216717499
+        },
+        {
+          "slug": "terminalbench-4-1",
+          "weightedCostPerTask": 0.09029995317507876
+        },
+        {
+          "slug": "frontiercode-2-0",
+          "weightedCostPerTask": 0.11481087515156703
+        },
+        {
+          "slug": "omniscience",
+          "weightedCostPerTask": 0.00036147501149999994
+        },
+        {
+          "slug": "gdp-pdf",
+          "weightedCostPerTask": 0.003768147830726501
+        },
+        {
+          "slug": "hle-diamond",
+          "weightedCostPerTask": 0.002690862516
+        },
+        {
+          "slug": "frontierphysics",
+          "weightedCostPerTask": 0.16578683000272967
+        },
+        {
+          "slug": "terminal-bench-science",
+          "weightedCostPerTask": 0.2845302645156901
+        }
+      ]
+    },
+    "intelligenceIndexInputTokensPerTask": 28532710.18112041,
+    "intelligenceIndexOutputTokensPerTask": {
+      "answer": 51492.20207785732,
+      "output": 135457.9605154919,
+      "reasoning": 83965.75843763458
+    },
+    "intelligenceIndexTimePerTask": 774.5515691640251,
+    "isOpenWeights": true,
+    "isReasoning": true,
+    "itBenchSre": null,
+    "knowledgeCutoffDate": null,
+    "lcr": null,
+    "licenseName": "Mistral 5 Ecosystem Open Weight License",
+    "licenseUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/main/LICENSE.md",
+    "livecodebench": null,
+    "microevalsEnabled": true,
+    "mkaClimbWsr": null,
+    "mlcrOverall": 0.305555555555556,
+    "mmmuPro": 0.816763005780347,
+    "modelWeightsSourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "multiTurn": {
+      "timeToFirstToken": 0.710269182278474
+    },
+    "name": "Mistral 5 Flash (Max)",
+    "omniscience": 8.2,
+    "omniscienceAccuracy": 0.36733333333333335,
+    "omniscienceHallucinationRate": 0.45100105374077976,
+    "openSourceCategorization": "commercial-license",
+    "openness": {
+      "modelAvailability": 5,
+      "opennessIndex": 44.44444444444444,
+      "transparencyMethodology": 3,
+      "transparencyPostTrainingData": 0,
+      "transparencyPreTrainingData": 0
+    },
+    "outputModalityImage": false,
+    "outputModalitySpeech": false,
+    "outputModalityText": true,
+    "outputModalityVideo": false,
+    "parameters": 422,
+    "performanceDataSource": {
+      "providerName": "Mistral",
+      "type": "firstParty"
+    },
+    "personalitybench": {
+      "indexIntervals": {
+        "conviction": {
+          "lower": 41,
+          "upper": 51
+        },
+        "expressiveness": {
+          "lower": 44,
+          "upper": 66
+        },
+        "imagination": {
+          "lower": 49,
+          "upper": 58
+        },
+        "informativeness": {
+          "lower": 31,
+          "upper": 39
+        },
+        "organization": {
+          "lower": 55,
+          "upper": 78
+        },
+        "slop": {
+          "lower": 24,
+          "upper": 30
+        },
+        "transparency": {
+          "lower": 60,
+          "upper": 81
+        },
+        "warmth": {
+          "lower": 37,
+          "upper": 48
+        }
+      },
+      "indexScores": {
+        "conviction": 45.37931034482759,
+        "expressiveness": 55.62068965517241,
+        "imagination": 53.3448275862069,
+        "informativeness": 32.86206896551724,
+        "organization": 67,
+        "slop": 26.03448275862069,
+        "transparency": 70.41379310344828,
+        "warmth": 43.103448275862064
+      },
+      "scores": {
+        "admitsUncertainty": 880.42,
+        "answerFirst": 969.79,
+        "confident": 999.75,
+        "constructivelyPushesBack": 1005.65,
+        "creative": 914.19,
+        "direct": 1009.55,
+        "disclaimsWithAssumptions": 843.57,
+        "eloquent": 1050.69,
+        "emotionallyIntelligent": 850.27,
+        "evidenceBased": 875.63,
+        "flagsNuances": 870.11,
+        "friendly": 888.64,
+        "humorous": 902.92,
+        "informationDense": 1077.1,
+        "lexicallyVaried": 1008.15,
+        "literate": 966.11,
+        "metaphorical": 1051.04,
+        "naturalSounding": 1060.66,
+        "openEnded": 868.96,
+        "opinionated": 1027.79,
+        "pragmatic": 891.27,
+        "providesActionableGuidance": 975.28,
+        "resourceSpecific": 1091.27,
+        "scannable": 899.42,
+        "sincere": 914.76,
+        "slop": 1006.25,
+        "structured": 922.06,
+        "summarizesBottomLine": 984.38,
+        "sycophantic": 943.37,
+        "truthful": 887.89
+      }
+    },
+    "personalitybenchMeans": {
+      "acronymCount": 1.48444444444444,
+      "avgSentenceLength": 15.1746772956732,
+      "boldCount": 8.24,
+      "charCount": 2115.66333333333,
+      "colonCount": 4.51888888888889,
+      "contractionCount": 4.84666666666667,
+      "ellipsisCount": 0.0544444444444444,
+      "emDashCount": 2.71888888888889,
+      "emojiCount": 0.00555555555555556,
+      "endsWithQuestion": 0.137777777777778,
+      "exclamationCount": 0.0233333333333333,
+      "headingCount": 1.01444444444444,
+      "italicsCount": 0.605555555555556,
+      "listCount": 1.25888888888889,
+      "paragraphCount": 6.51888888888889,
+      "parentheticalCount": 0.357777777777778,
+      "questionCount": 1.52444444444444,
+      "quoteCount": 4.93111111111111,
+      "sentenceCount": 21.4744444444444,
+      "tableCount": 0.0811111111111111,
+      "wordCount": 310.26
+    },
+    "price1mBlended0To100To1": 0.21386138613861388,
+    "price1mBlended0To1To1": 0.40499999999999997,
+    "price1mBlended0To3To1": 0.3075,
+    "price1mBlended100To1To1": 0.03245098039215686,
+    "price1mBlended7To2To1": 0.11949999999999998,
+    "price1mInputTokens": 0.21,
+    "price1mOutputTokens": 0.6,
+    "priceDataSource": {
+      "providerName": "Mistral",
+      "type": "firstParty"
+    },
+    "pricePer1k1mpImages": null,
+    "progressIndex": 330.200209646067,
+    "release": {
+      "defaultEffort": {
+        "label": "high",
+        "slug": "high"
+      },
+      "deprecatedTo": null,
+      "name": "Mistral 5 Flash",
+      "slug": "mistral-5-0-flash"
+    },
+    "releaseDate": "2026-12-17",
+    "scicode": null,
+    "shortName": "Mistral 5 Flash (max)",
+    "sizeClass": "large",
+    "slug": "mistral-5-0-flash",
+    "suffix": "Max",
+    "tau2": null,
+    "tauBanking": null,
+    "terminalBench21": null,
+    "terminalBench40": null,
+    "terminalBench41": 0.444444444444444,
+    "terminalBenchScience": 0.228571428571429,
+    "terminalbenchHard": null,
+    "tinkerbench": null,
+    "vials": null,
+    "workloads": {
+      "100k": {
+        "timeToFirstToken": 3.38997771199998
+      },
+      "10k": {
+        "timeToFirstToken": 0.802218580714275
+      },
+      "1k": {
+        "timeToFirstToken": 0.842187612571433
+      }
+    }
+  }
+]

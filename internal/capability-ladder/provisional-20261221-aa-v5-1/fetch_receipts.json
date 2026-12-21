@@ -1,0 +1,123 @@
+{
+  "deepseek-v4-1-flash": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+    "html_bytes": 991244,
+    "html_sha256": "e3cde1eb2bff4587bb32eee5bf6a77e30b144edd45ec991627072a253e71f046",
+    "http_status": 200,
+    "initialModels_len": 31,
+    "release_rows": [
+      [
+        "deepseek-v4-1-flash",
+        "max",
+        "2026-12-14"
+      ],
+      [
+        "deepseek-v4-1-flash-1214-high",
+        "high",
+        "2026-12-14"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+  },
+  "gemini-helium": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/gemini-helium",
+    "html_bytes": 912036,
+    "html_sha256": "794e2218f5061e6cb8f5f224e36e0fe50d5afd8e434751bc1e760a06c6bd0af7",
+    "http_status": 200,
+    "initialModels_len": 34,
+    "release_rows": [
+      [
+        "gemini-helium",
+        "xhigh",
+        "2026-12-18"
+      ],
+      [
+        "gemini-helium-high",
+        "high",
+        "2026-12-18"
+      ],
+      [
+        "gemini-helium-low",
+        "low",
+        "2026-12-18"
+      ],
+      [
+        "gemini-helium-medium",
+        "medium",
+        "2026-12-18"
+      ],
+      [
+        "gemini-helium-minimal",
+        "minimal",
+        "2026-12-18"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/gemini-helium"
+  },
+  "mistral-5-0-flash": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+    "html_bytes": 967778,
+    "html_sha256": "c4a160005de7f0a326a8a80344c2b4f82abb1fefc3e9ddf6772cae9cdb905d21",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "release_rows": [
+      [
+        "mistral-5-0-flash",
+        "max",
+        "2026-12-17"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
+  },
+  "mistral-5-0-nano": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/mistral-5-0-nano",
+    "html_bytes": 930888,
+    "html_sha256": "b4b2795e160d919d8d625eeaf343ae0fbbabd724a0eb5665925061358b8747d1",
+    "http_status": 200,
+    "initialModels_len": 31,
+    "release_rows": [
+      [
+        "mistral-5-0-nano",
+        "max",
+        "2026-12-17"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
+  },
+  "muse-ember-1-1": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/muse-ember-1-1",
+    "html_bytes": 912568,
+    "html_sha256": "dd9effee01c9502570b687831a1a03767e271b50900e305c431c76628f6fde7f",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "release_rows": [
+      [
+        "muse-ember-1-1",
+        "max",
+        "2026-12-08"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/muse-ember-1-1"
+  },
+  "muse-glimmer-1-5": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+    "html_bytes": 767756,
+    "html_sha256": "08a4a4a9fd5e0c24e4a7c385f380ca7958e3738d9697f20ced7a0cbd4bf1674f",
+    "http_status": 200,
+    "initialModels_len": 30,
+    "release_rows": [
+      [
+        "muse-glimmer-1-5",
+        "xhigh",
+        "2026-12-18"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
+  }
+}

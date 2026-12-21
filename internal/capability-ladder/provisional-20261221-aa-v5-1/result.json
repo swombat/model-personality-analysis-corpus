@@ -1,0 +1,208 @@
+{
+  "live:deepseek-v4-1-flash": {
+    "effort": "max",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 37.669652716048,
+    "n": 2,
+    "raw": {
+      "mlcr": 0.322222222222222,
+      "omniscience_accuracy": 0.38766666666666666
+    },
+    "v51_row": true
+  },
+  "live:deepseek-v4-1-flash-1214-high": {
+    "effort": "high",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 35.5895500632918,
+    "n": 1,
+    "raw": {
+      "omniscience_accuracy": 0.37833333333333335
+    },
+    "v51_row": true
+  },
+  "live:gemini-helium": {
+    "effort": "xhigh",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 54.7610961734445,
+    "n": 1,
+    "raw": {
+      "omniscience_accuracy": 0.5593333333333333
+    },
+    "v51_row": true
+  },
+  "live:gemini-helium-high": {
+    "effort": "high",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 49.8110294411515,
+    "n": 1,
+    "raw": {
+      "omniscience_accuracy": 0.5383333333333333
+    },
+    "v51_row": true
+  },
+  "live:gemini-helium-low": {
+    "effort": "low",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 25.1091515509855,
+    "n": 1,
+    "raw": {
+      "omniscience_accuracy": 0.5123333333333333
+    },
+    "v51_row": true
+  },
+  "live:gemini-helium-medium": {
+    "effort": "medium",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 39.9245351842949,
+    "n": 1,
+    "raw": {
+      "omniscience_accuracy": 0.5286666666666666
+    },
+    "v51_row": true
+  },
+  "live:gemini-helium-minimal": {
+    "effort": "minimal",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 20.878648602724,
+    "n": 1,
+    "raw": {
+      "omniscience_accuracy": 0.48733333333333334
+    },
+    "v51_row": true
+  },
+  "live:mistral-5-0-flash": {
+    "effort": "max",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 36.6653457101621,
+    "n": 2,
+    "raw": {
+      "mlcr": 0.305555555555556,
+      "omniscience_accuracy": 0.36733333333333335
+    },
+    "v51_row": true
+  },
+  "live:mistral-5-0-nano": {
+    "effort": "max",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 33.2797757887012,
+    "n": 1,
+    "raw": {
+      "omniscience_accuracy": 0.19666666666666666
+    },
+    "v51_row": true
+  },
+  "live:muse-ember-1-1": {
+    "effort": "max",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 37.0874483926278,
+    "n": 2,
+    "raw": {
+      "mlcr": 0.227777777777778,
+      "omniscience_accuracy": 0.24966666666666668
+    },
+    "v51_row": true
+  },
+  "live:muse-glimmer-1-5": {
+    "effort": "xhigh",
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-21",
+    "intelligence_index": 30.9563487396769,
+    "n": 2,
+    "raw": {
+      "mlcr": 0.233333333333333,
+      "omniscience_accuracy": 0.209
+    },
+    "v51_row": true
+  },
+  "mistral-5-flash": {
+    "excluded": {},
+    "fetched": "2026-12-18",
+    "intelligence_index": 40.3759719427351,
+    "ladder": 159.8,
+    "n": 4,
+    "raw": {
+      "automationbench": 0.7141246919270471,
+      "gdp_pdf": 0.27,
+      "mlcr": 0.305555555555556,
+      "omniscience_accuracy": 0.36733333333333335
+    },
+    "saved_row": "internal/capability-ladder/provisional-20261218-mistral-5/aa_mistral-5-0-flash_initialModels_row_2026-12-18.json",
+    "switch_day_evidence": "fetched 2026-12-18 (committed in 4ad337e6c at 08:12 Madrid); by 2026-12-21 AA's row for the same slug and effort had AutomationBench 0.714->0.793, GDP.pdf 0.270->0.478 and Intelligence Index 40.4->36.7, i.e. AA re-ran it under v5.1 after this fetch",
+    "theta": 163.3,
+    "v51_row": false
+  },
+  "muse-ember-1-1": {
+    "excluded": {},
+    "fetched": "2026-12-17",
+    "intelligence_index": 40.76129367865,
+    "ladder": 156.0,
+    "n": 4,
+    "raw": {
+      "automationbench": 0.7159383396642525,
+      "gdp_pdf": 0.274,
+      "mlcr": 0.227777777777778,
+      "omniscience_accuracy": 0.24966666666666668
+    },
+    "saved_row": "internal/capability-ladder/provisional-20261217-muse-ember-1-1/aa_muse-ember-1-1_initialModels_row_2026-12-17.json",
+    "theta": 162.2,
+    "v51_row": false
+  },
+  "muse-glimmer-1-5": {
+    "excluded": {
+      "automationbench": "AutomationBench-AA v1.5 (ladder calibrated on v1.0.x)",
+      "gdp_pdf": "GDP.pdf v1.1 (ladder calibrated on v1.0)"
+    },
+    "fetched": "2026-12-20",
+    "intelligence_index": 30.9563487396769,
+    "n": 2,
+    "raw": {
+      "mlcr": 0.233333333333333,
+      "omniscience_accuracy": 0.209
+    },
+    "saved_row": "internal/capability-ladder/provisional-20261220-muse-glimmer-1-5/aa_muse-glimmer-1-5_initialModels_row_2026-12-20.json",
+    "v51_row": true
+  }
+}

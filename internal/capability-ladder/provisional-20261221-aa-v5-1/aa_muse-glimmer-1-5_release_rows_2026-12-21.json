@@ -1,0 +1,150 @@
+[
+  {
+    "aime25": null,
+    "analystAgent": null,
+    "apexAgents": null,
+    "atlasFinance": null,
+    "automationbenchPartialScore": 0.5465714757927946,
+    "briefcaseBreakdown": {
+      "overall": {
+        "elo": 1544.67,
+        "lower95ci": 1532.97,
+        "upper95ci": 1556.54
+      }
+    },
+    "cacheHitDiscountPercent": null,
+    "cacheHitPrice": null,
+    "calendarbench": null,
+    "canonicalIntelligenceIndexTokenCount": {
+      "answer": 21911819,
+      "input": 8246390500,
+      "output": 84592997,
+      "reasoning": 62681178
+    },
+    "capabilities": {
+      "economics": 43.5108666666667,
+      "engineering": 35.9620783598126,
+      "financeAndAccounting": 43.1416458467097,
+      "healthcareAndMedical": 37.350630387101,
+      "legal": 37.7835172341423,
+      "strategyAndOps": 45.7301048681977
+    },
+    "chartDefaultSelected": true,
+    "chartHighlighted": false,
+    "contextWindowTokens": 1048576,
+    "creator": {
+      "color": "#0089f4",
+      "country": "us",
+      "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+      "logo": "/img/logos/meta.svg",
+      "name": "Meta",
+      "slug": "meta"
+    },
+    "critpt": null,
+    "critptAgenticHard": 0.385,
+    "deprecated": false,
+    "effort": {
+      "label": "xhigh",
+      "level": 50,
+      "slug": "xhigh"
+    },
+    "frontiercode": null,
+    "frontiercode20": 0.262213888888889,
+    "frontierphysics": 0.015271401998576165,
+    "gdpPdfAllPass": 0.444,
+    "gdpval": null,
+    "gpqa": null,
+    "headline": null,
+    "healthbench": null,
+    "healthbenchProfessional": null,
+    "hle": null,
+    "hleDiamond": 0.247,
+    "hosts": [],
+    "id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+    "ifbench": null,
+    "inboxbench": null,
+    "inferenceParametersActiveBillions": null,
+    "inputModalityImage": true,
+    "inputModalitySpeech": false,
+    "inputModalityText": true,
+    "inputModalityVideo": true,
+    "intelligenceIndex": 30.9563487396769,
+    "intelligenceIndexInputTokensPerTask": 14470691.860574793,
+    "intelligenceIndexOutputTokensPerTask": {
+      "answer": 35085.643900225696,
+      "output": 74546.9917539849,
+      "reasoning": 39461.3478537592
+    },
+    "isOpenWeights": true,
+    "isReasoning": true,
+    "itBenchSre": null,
+    "knowledgeCutoffDate": "2026-02-28",
+    "lcr": null,
+    "licenseName": "Apache 2.0",
+    "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+    "livecodebench": null,
+    "microevalsEnabled": false,
+    "mkaClimbWsr": null,
+    "mlcrOverall": 0.233333333333333,
+    "mmmuPro": 0.802890173410405,
+    "modelWeightsSourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "multiTurn": null,
+    "name": "Muse Glimmer 1.5 (Xhigh)",
+    "omniscience": -5.933333333333334,
+    "omniscienceAccuracy": 0.209,
+    "omniscienceHallucinationRate": 0.3392330383480826,
+    "openSourceCategorization": "permissive",
+    "openness": {
+      "modelAvailability": 6,
+      "opennessIndex": 44.44444444444444,
+      "transparencyMethodology": 2,
+      "transparencyPostTrainingData": 0,
+      "transparencyPreTrainingData": 0
+    },
+    "outputModalityImage": false,
+    "outputModalitySpeech": false,
+    "outputModalityText": true,
+    "outputModalityVideo": false,
+    "parameters": 30,
+    "performanceDataSource": {
+      "type": "median"
+    },
+    "price1mBlended0To100To1": null,
+    "price1mBlended0To1To1": null,
+    "price1mBlended0To3To1": null,
+    "price1mBlended100To1To1": null,
+    "price1mBlended7To2To1": null,
+    "price1mInputTokens": null,
+    "price1mOutputTokens": null,
+    "priceDataSource": {
+      "type": "median"
+    },
+    "pricePer1k1mpImages": null,
+    "progressIndex": 323.750837947693,
+    "release": {
+      "defaultEffort": {
+        "label": "xhigh",
+        "slug": "xhigh"
+      },
+      "deprecatedTo": null,
+      "name": "Muse Glimmer 1.5",
+      "slug": "muse-glimmer-1-5"
+    },
+    "releaseDate": "2026-12-18",
+    "scicode": null,
+    "shortName": "Muse Glimmer 1.5 (xhigh)",
+    "sizeClass": "small",
+    "slug": "muse-glimmer-1-5",
+    "suffix": "Xhigh",
+    "tau2": null,
+    "tauBanking": null,
+    "terminalBench21": null,
+    "terminalBench40": null,
+    "terminalBench41": 0.348484848484849,
+    "terminalBenchScience": 0.180952380952381,
+    "terminalbenchHard": null,
+    "tinkerbench": null,
+    "vials": null,
+    "workloads": {}
+  }
+]

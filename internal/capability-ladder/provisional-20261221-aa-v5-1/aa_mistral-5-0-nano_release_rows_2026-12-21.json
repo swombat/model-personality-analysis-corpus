@@ -1,0 +1,233 @@
+[
+  {
+    "aime25": null,
+    "analystAgent": null,
+    "apexAgents": null,
+    "atlasFinance": null,
+    "automationbenchPartialScore": 0.7520115452348459,
+    "briefcaseBreakdown": {
+      "overall": {
+        "elo": 1591.08,
+        "lower95ci": 1581.41,
+        "upper95ci": 1601.83
+      }
+    },
+    "cacheHitDiscountPercent": 0.8809523809523809,
+    "cacheHitPrice": 0.0125,
+    "calendarbench": null,
+    "canonicalIntelligenceIndexTokenCount": {
+      "answer": 29599742,
+      "input": 19560739250,
+      "output": 142675320,
+      "reasoning": 113075578
+    },
+    "capabilities": {
+      "economics": 46.16625,
+      "engineering": 37.7020524317078,
+      "financeAndAccounting": 48.8838998831114,
+      "legal": 40.8807517887922,
+      "strategyAndOps": 52.8882609338072
+    },
+    "chartDefaultSelected": false,
+    "chartHighlighted": false,
+    "contextWindowTokens": 1000000,
+    "creator": {
+      "color": "#f32e02",
+      "country": "fr",
+      "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+      "logo": "/img/logos/mistral.svg",
+      "name": "Mistral",
+      "slug": "mistral"
+    },
+    "critpt": null,
+    "critptAgenticHard": 0.4,
+    "deprecated": false,
+    "effort": {
+      "label": "max",
+      "level": 60,
+      "slug": "max"
+    },
+    "frontiercode": null,
+    "frontiercode20": 0.281636363636364,
+    "frontierphysics": 0.028500968279008776,
+    "gdpPdfAllPass": 0.456,
+    "gdpval": null,
+    "gpqa": null,
+    "headline": {
+      "outputSpeed": 318.018702442983,
+      "timeToFirstAnswerToken": 25.3140135822778,
+      "timeToFirstToken": 1.03564821718174
+    },
+    "healthbench": null,
+    "healthbenchProfessional": null,
+    "hle": null,
+    "hleDiamond": 0.246,
+    "hosts": [
+      {
+        "logo": "/img/logos/mistral.svg",
+        "name": "Mistral",
+        "slug": "mistral"
+      }
+    ],
+    "id": "50945556-858a-4154-83e5-8a9d0a211eae",
+    "ifbench": null,
+    "inboxbench": null,
+    "inferenceParametersActiveBillions": 7,
+    "inputModalityImage": true,
+    "inputModalitySpeech": false,
+    "inputModalityText": true,
+    "inputModalityVideo": false,
+    "intelligenceIndex": 33.2797757887012,
+    "intelligenceIndexCost": {
+      "answer": 8.879922599999999,
+      "cacheRead": 235.38382729446,
+      "cacheWrite": 76.55799558153599,
+      "input": 312.037299270996,
+      "nonCacheInput": 0.09547639499999999,
+      "output": 42.80259600000001,
+      "reasoning": 33.9226734,
+      "total": 354.839895270996
+    },
+    "intelligenceIndexCostPerTask": {
+      "cost": {
+        "answer": 0.014430126165349094,
+        "cacheRead": 0.4072077996967467,
+        "cacheWrite": 0.12870677541671774,
+        "input": 0.5359220775472144,
+        "nonCacheInput": 7.50243375e-06,
+        "output": 0.04097844066550561,
+        "reasoning": 0.02654831450015651,
+        "total": 0.57690051821272
+      },
+      "evaluations": [
+        {
+          "slug": "aa-briefcase",
+          "weightedCostPerTask": 0.11195867688575273
+        },
+        {
+          "slug": "automationbench-aa",
+          "weightedCostPerTask": 0.00232950054892525
+        },
+        {
+          "slug": "terminalbench-4-1",
+          "weightedCostPerTask": 0.07534507618231666
+        },
+        {
+          "slug": "frontiercode-2-0",
+          "weightedCostPerTask": 0.05809926064176306
+        },
+        {
+          "slug": "omniscience",
+          "weightedCostPerTask": 0.00014255464574999997
+        },
+        {
+          "slug": "gdp-pdf",
+          "weightedCostPerTask": 0.001952739725182001
+        },
+        {
+          "slug": "hle-diamond",
+          "weightedCostPerTask": 0.001525231848
+        },
+        {
+          "slug": "frontierphysics",
+          "weightedCostPerTask": 0.10190659221359348
+        },
+        {
+          "slug": "terminal-bench-science",
+          "weightedCostPerTask": 0.2236408855214369
+        }
+      ]
+    },
+    "intelligenceIndexInputTokensPerTask": 33802474.24098229,
+    "intelligenceIndexOutputTokensPerTask": {
+      "answer": 48100.420551163654,
+      "output": 136594.80221835204,
+      "reasoning": 88494.38166718838
+    },
+    "intelligenceIndexTimePerTask": 429.5181420748103,
+    "isOpenWeights": true,
+    "isReasoning": true,
+    "itBenchSre": null,
+    "knowledgeCutoffDate": null,
+    "lcr": null,
+    "licenseName": "Mistral 5 Ecosystem Open Weight License",
+    "licenseUrl": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE",
+    "livecodebench": null,
+    "microevalsEnabled": false,
+    "mkaClimbWsr": null,
+    "mmmuPro": 0.784393063583815,
+    "modelWeightsSourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "multiTurn": {
+      "timeToFirstToken": 0.776143324161096
+    },
+    "name": "Mistral 5 Nano (Max)",
+    "omniscience": 5.5,
+    "omniscienceAccuracy": 0.19666666666666666,
+    "omniscienceHallucinationRate": 0.17634854771784234,
+    "openSourceCategorization": "commercial-license",
+    "openness": {
+      "modelAvailability": 5,
+      "opennessIndex": 44.44444444444444,
+      "transparencyMethodology": 3,
+      "transparencyPostTrainingData": 0,
+      "transparencyPreTrainingData": 0
+    },
+    "outputModalityImage": false,
+    "outputModalitySpeech": false,
+    "outputModalityText": true,
+    "outputModalityVideo": false,
+    "parameters": 95,
+    "performanceDataSource": {
+      "providerName": "Mistral",
+      "type": "firstParty"
+    },
+    "price1mBlended0To100To1": 0.10693069306930694,
+    "price1mBlended0To1To1": 0.20249999999999999,
+    "price1mBlended0To3To1": 0.15375,
+    "price1mBlended100To1To1": 0.01622549019607843,
+    "price1mBlended7To2To1": 0.05974999999999999,
+    "price1mInputTokens": 0.105,
+    "price1mOutputTokens": 0.3,
+    "priceDataSource": {
+      "providerName": "Mistral",
+      "type": "firstParty"
+    },
+    "pricePer1k1mpImages": null,
+    "progressIndex": 324.028870659846,
+    "release": {
+      "defaultEffort": {
+        "label": "high",
+        "slug": "high"
+      },
+      "deprecatedTo": null,
+      "name": "Mistral 5 Nano",
+      "slug": "mistral-5-0-nano"
+    },
+    "releaseDate": "2026-12-17",
+    "scicode": null,
+    "shortName": "Mistral 5 Nano (max)",
+    "sizeClass": "medium",
+    "slug": "mistral-5-0-nano",
+    "suffix": "Max",
+    "tau2": null,
+    "tauBanking": null,
+    "terminalBench21": null,
+    "terminalBench40": null,
+    "terminalBench41": 0.328282828282828,
+    "terminalBenchScience": 0.180952380952381,
+    "terminalbenchHard": null,
+    "tinkerbench": null,
+    "vials": null,
+    "workloads": {
+      "100k": {
+        "timeToFirstToken": 2.71194023749996
+      },
+      "10k": {
+        "timeToFirstToken": 0.686555021892888
+      },
+      "1k": {
+        "timeToFirstToken": 0.486964071214309
+      }
+    }
+  }
+]
