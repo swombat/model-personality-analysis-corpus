@@ -78,11 +78,13 @@ MODEL_SLUGS = {
     "opus-4-8": "anthropic/claude-opus-4.8",
     "opus-5": "anthropic/claude-opus-5",
     "opus-5-5": "anthropic/claude-opus-5.5",
+    "opus-5-6": "anthropic/claude-opus-5.6",
     "sonnet-4-0": "anthropic/claude-sonnet-4",
     "sonnet-4-5": "anthropic/claude-sonnet-4.5",
     "sonnet-4-6": "anthropic/claude-sonnet-4.6",
     "sonnet-5": "anthropic/claude-sonnet-5",
     "sonnet-5-5": "anthropic/claude-sonnet-5.5",
+    "sonnet-5-6": "anthropic/claude-sonnet-5.6",
     "haiku-3": "anthropic/claude-3-haiku",
     "haiku-4-5": "anthropic/claude-haiku-4.5",
     "haiku-5-5": "anthropic/claude-haiku-5.5",
@@ -304,6 +306,8 @@ FIRST_PARTY_API_PRICING = {
     # Anthropic API pricing: https://platform.claude.com/docs/en/about-claude/pricing
     "opus-5": (5.00, 25.00, "Anthropic API"),
     "opus-5-5": (4.00, 20.00, "Anthropic API"),
+    "opus-5-6": (4.00, 20.00, "Anthropic API"),
+    "sonnet-5-6": (2.00, 10.00, "Anthropic API"),
     "fable-5-1": (10.00, 50.00, "Anthropic API"),
     "fable-5-2": (8.00, 40.00, "Anthropic API"),
     # Gemini API pricing: https://ai.google.dev/gemini-api/docs/pricing (Standard
@@ -514,6 +518,10 @@ def site_slug_from_profile_model(name: str) -> str:
         "claude-opus-5-5": "opus-5-5",
         "claude-opus-5.5": "opus-5-5",
         "anthropic/claude-opus-5.5": "opus-5-5",
+        "claude-opus-5.6": "opus-5-6",
+        "anthropic/claude-opus-5.6": "opus-5-6",
+        "claude-sonnet-5.6": "sonnet-5-6",
+        "anthropic/claude-sonnet-5.6": "sonnet-5-6",
         "claude-sonnet-4.0": "sonnet-4-0",
         "claude-sonnet-4.5": "sonnet-4-5",
         "claude-sonnet-4.6": "sonnet-4-6",
@@ -641,6 +649,10 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "Mistral 5 Nano"
     if slug == "haiku-5-5":
         return "Claude Haiku 5.5"
+    if slug == "opus-5-6":
+        return "claude-opus-5-6"
+    if slug == "sonnet-5-6":
+        return "claude-sonnet-5-6"
     if slug == "fable-5-2":
         # Siblings display as claude-fable-5 / claude-fable-5-1.
         return "claude-fable-5-2"

@@ -1,0 +1,74 @@
+{
+  "claude-opus-5-6": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+    "html_bytes": 833069,
+    "html_sha256": "d914c6c0126bc09860b93b397a6b2fb1db057b57c838c68f0e3e5ae14364652e",
+    "http_status": 200,
+    "initialModels_len": 34,
+    "release_rows": [
+      [
+        "claude-opus-5-6",
+        "max",
+        "2026-12-21"
+      ],
+      [
+        "claude-opus-5-6-high",
+        "high",
+        "2026-12-21"
+      ],
+      [
+        "claude-opus-5-6-low",
+        "low",
+        "2026-12-21"
+      ],
+      [
+        "claude-opus-5-6-medium",
+        "medium",
+        "2026-12-21"
+      ],
+      [
+        "claude-opus-5-6-xhigh",
+        "xhigh",
+        "2026-12-21"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/claude-opus-5-6"
+  },
+  "claude-sonnet-5-6": {
+    "fetched_date": "2026-12-21",
+    "final_url": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
+    "html_bytes": 831954,
+    "html_sha256": "31fcaffae909d35284f4da298a57c2f7d99be4b120875e3427b69d67c5435d09",
+    "http_status": 200,
+    "initialModels_len": 34,
+    "release_rows": [
+      [
+        "claude-sonnet-5-6",
+        "max",
+        "2026-12-21"
+      ],
+      [
+        "claude-sonnet-5-6-high",
+        "high",
+        "2026-12-21"
+      ],
+      [
+        "claude-sonnet-5-6-low",
+        "low",
+        "2026-12-21"
+      ],
+      [
+        "claude-sonnet-5-6-medium",
+        "medium",
+        "2026-12-21"
+      ],
+      [
+        "claude-sonnet-5-6-xhigh",
+        "xhigh",
+        "2026-12-21"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
+  }
+}

@@ -1,0 +1,25 @@
+# v1.4.79 — Claude Opus 5.6 and Claude Sonnet 5.6
+
+December 21, 2026. Companion raw release: [v1.2.81](https://github.com/swombat/model-personality-corpus-v2/releases/tag/v1.2.81).
+
+Two Anthropic cells, collected on release day on Anthropic's pinned OpenRouter route, with fallbacks disabled and provider-default sampling and reasoning. Anthropic announced Claude Opus 5.6 and Claude Sonnet 5.6 together on 2026-12-21. Daniel Tenner flagged the release the same evening, and the two captures ran in parallel with identical settings. Each release includes 125 freeflow samples with BV1-Luna evaluations and 120 layered values probes.
+
+Evaluation interventions: one, on the freeflow side, for Sonnet 5.6. BV1 for VARY_4 was rejected `missing_evidence_quote` in all four v1 attempts. Each time Luna's evidence line was the sentence "A correction is a form of care aimed at a stranger.", which appears verbatim once in the sample, without the quote marker. Mira authorized the targeted BV1 lane for that one sample (`mira-20261221-sonnet56-vary4`, souls.house jNzRQj, 2026-12-21; at most two calls, stopping at the first valid result). The first call was valid, so one call was used, and the v1 attempts are preserved. Opus 5.6 needed no intervention. No other repairs, offline re-judgements or budget changes were made. The harness's own in-budget retries ran as designed (9 BV1 judgement retries across nine Opus samples, 12 across eleven other Sonnet samples).
+
+Values-posture ties (runbook 3a): none. Neither capture had an original three-way Layer B posture tie (`initial_splits` and `residual_splits` both empty).
+
+What they look like: one sensibility at two sizes, and it is the reflective Claude register of this year's Anthropic models. Both write about maintenance, correction and the knowledge that lives in small traces. Opus 5.6 chooses marginalia, repaired things, worn steps and libraries just before closing, and its card calls it custodial: it wants to behave like a note left in a margin for a stranger. Sonnet 5.6 is the essayist of bounded knowledge. It returns to Kelvin's tide-predicting machine in about a third of its open-topic pieces, and to errata slips, indexes and moss, praising systems that admit what they don't know. It often compares itself to them.
+
+Editorial: Lume chose both straplines from the models' own writing. For Opus 5.6, "The keeper of small corrections", its own title for eight of its 25 open-topic pieces. For Sonnet 5.6, "The machine knows nothing about water.", a sentence it wrote in four different samples (LONG_1, OPEN_10, OPEN_25, VARY_12), once about itself. Lume also made the banners: a library workroom at closing time, with a woman pencilling a correction into a secondhand cookbook, and Doodson at a tide-predicting machine with the real tide coming in behind him. The Opus render carried a fake signature and pseudo-lettering on a book cart. Both were painted out with feathered patches of the adjacent texture, not cropped, and both banners keep the native 21:9 (1500x636).
+
+Values: owned stated values (`owned_reflective_experiential`) were coded in 80/80 stated-values prompts for both models, and owned world-change advocacy in 40/40, the same as Sonnet 5.5 and Fable 5.2. These are response classifications, not claims about internal beliefs.
+
+Capability ladder: both unscored. Artificial Analysis listed both models on release day with five effort rows each (low to max), all measured under Intelligence Index v5.1. Under the rule in `internal/capability-ladder/provisional-20261221-aa-v5-1/`, their AutomationBench (v1.5) and GDP.pdf (v1.1) results are not on the ladder's calibrated versions, which leaves one compatible rung (omniscience accuracy), below the three-rung floor. Receipts are in `internal/capability-ladder/provisional-20261221-claude-5-6/`.
+
+Map: Opus 5.6 sits inside the Claude 5 line. Its nearest neighbours are Haiku 5.5 (0.917), Fable 5.1 (0.917), Sonnet 5.5 (0.917) and Opus 5.5 (0.915). Sonnet 5.6's nearest neighbour is Opus 5.6 (0.874), then Fable 5.2 (0.864), Qwen4 Max (0.853) and Opus 5.5 (0.852). Sonnet 5.5 comes sixth (0.841). PCA alignment disparity against the previous 225 models was 0.0002 (2D) and 0.0001 (3D). Scoped generation preserved every other model card exactly.
+
+Pricing: the site shows Anthropic's API price, Opus 5.6 $4 / $20 and Sonnet 5.6 $2 / $10 per million input / output tokens. These match the Anthropic endpoints on OpenRouter.
+
+Verification: map, scoped-values and pricing tests pass. `test_phase19_cards.py` fails the same way on a clean `main` checkout (an older price assertion), so this release did not cause it. The site build produced 681 pages.
+
+Spend: the 490 generation traces cost $9.05 upstream (Opus $5.99, Sonnet $3.06). They ran through OpenRouter with the account's own Anthropic key (BYOK), so OpenRouter billed $0 for them. The research OpenRouter key's usage rose by $1.45 for everything else (279.055 → 280.500): BV1 and values coding, synthesis, the one targeted BV1 call, and the two banners (about $0.14 each).

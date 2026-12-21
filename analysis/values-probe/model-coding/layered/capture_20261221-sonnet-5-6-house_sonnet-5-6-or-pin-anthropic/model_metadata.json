@@ -1,0 +1,12 @@
+{
+  "model": "anthropic/claude-sonnet-5.6",
+  "slug": "sonnet-5-6",
+  "label": "sonnet-5-6-or-pin-anthropic",
+  "family": "claude",
+  "or_provider": "Anthropic",
+  "quantization": "unknown",
+  "release_date": "2026-12-21",
+  "release_date_source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/sonnet-5-6-2026-12-21/endpoints.json",
+  "release_date_status": "sourced"
+}

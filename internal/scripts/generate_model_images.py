@@ -1832,6 +1832,36 @@ PROMPTS: dict[str, str] = {
         "actually go. Autumn gold, grass green and terracotta. No signs, no "
         "lettering anywhere, no painter's signature in any corner."
     ),
+    "opus-5-6": (
+        "The workroom behind a small public library just before closing, lamplit, "
+        "seen from the doorway. An older woman in a cardigan sits at a scarred "
+        "oak worktable, whole figure in frame, bent over a secondhand cookbook "
+        "open beside a returns cart, adding a tiny pencil mark in its margin; the "
+        "marks are far too small to read. Around her, the evidence of small "
+        "corrections: a mug with a glued handle holding pencils, a darned "
+        "sweater over the chair back, a strip of masking tape on an old desk "
+        "lamp, a wobbly shelf shimmed with a folded card. Through the doorway "
+        "behind, the far stacks have already gone dark, one green-shaded lamp "
+        "still on. Patient, careful, unhurried, quietly devoted. Lamp amber, "
+        "library green and pencil grey. No legible writing anywhere, blank book "
+        "spines, nothing written on any paper, no painter's signature in any "
+        "corner."
+    ),
+    "sonnet-5-6": (
+        "A high-windowed observatory room on a hill above an estuary at dusk, "
+        "around 1944. In the middle stands a Kelvin tide-predicting machine: a "
+        "long cabinet of brass wheels and pulleys, one fine wire running over "
+        "them all to a small pen that traces a wavering curve on a slowly "
+        "turning paper drum. One man in shirtsleeves and a cardigan, whole "
+        "figure in frame, stands beside it with a hand on the crank, watching "
+        "the pen rather than the window. Through the tall window behind him, "
+        "the real tide is coming in over wide mudflats, silver under a low "
+        "moon, wading birds, a far line of sea: the machine faces away from "
+        "the water it predicts. Absorbed, delighted, precise. Brass gold, "
+        "slate blue and dusk violet. The curve on the paper is a smooth line "
+        "only, no numbers, no labels, no lettering anywhere, no painter's "
+        "signature in any corner."
+    ),
     "mistral-5-flash": (
         "A narrow mountain road at first light, the morning after a storm, seen "
         "from a little distance. One road-mender in a worn oilskin coat, whole "

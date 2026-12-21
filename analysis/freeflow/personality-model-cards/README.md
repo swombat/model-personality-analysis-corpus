@@ -211,3 +211,5 @@ Clean model-level personality cards collapsed from the freeflow personality anal
 - [mistral-5-flash](cards/mistral-5-flash.md) — samples: 125
 - [gemini-helium](cards/gemini-helium.md) — samples: 125
 - [muse-glimmer-1-5](cards/muse-glimmer-1-5.md) — samples: 125
+- [sonnet-5-6](cards/sonnet-5-6.md) — samples: 125
+- [opus-5-6](cards/opus-5-6.md) — samples: 125

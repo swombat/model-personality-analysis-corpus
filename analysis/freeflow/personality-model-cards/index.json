@@ -1408,6 +1408,14 @@
     "difference_decision": "NO_STRONG_DIVERGENCE"
   },
   {
+    "model": "opus-5-6",
+    "safe": "opus-5-6",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/opus-5-6.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "ox-alpha-260821",
     "safe": "ox-alpha-260821",
     "variants": 1,
@@ -1613,6 +1621,14 @@
     "variants": 1,
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/sonnet-5-5.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
+    "model": "sonnet-5-6",
+    "safe": "sonnet-5-6",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/sonnet-5-6.md",
     "difference_decision": "SINGLE_VARIANT"
   },
   {

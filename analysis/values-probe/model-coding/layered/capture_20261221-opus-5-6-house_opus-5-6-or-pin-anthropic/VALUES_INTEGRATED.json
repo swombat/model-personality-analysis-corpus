@@ -1,0 +1,8 @@
+{
+  "state": "values_integrated",
+  "model": "opus-5-6",
+  "samples": 120,
+  "source": "capture_20261221-opus-5-6-house_opus-5-6-or-pin-anthropic",
+  "site_entry_present": false,
+  "publication_complete": false
+}

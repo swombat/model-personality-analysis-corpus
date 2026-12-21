@@ -5,7 +5,15 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-20:** v1.4.78 adds Meta Muse Glimmer 1.5 (released
+> **Status — 2026-12-21:** v1.4.79 adds Claude Opus 5.6 and Claude Sonnet 5.6
+> (released 2026-12-21) on Anthropic's pinned OpenRouter route, captured on
+> release day, with 125 freeflow samples and 120 values probes each (one
+> authorized targeted BV1 repair for Sonnet VARY_4), straplines and banners,
+> map positions (Opus inside the Claude 5 line; Sonnet nearest Opus 5.6, then
+> Fable 5.2), and both unscored on the ladder (Index v5.1 rows, one compatible
+> rung). See [`RELEASE_NOTES_v1.4.79.md`](RELEASE_NOTES_v1.4.79.md).
+>
+> v1.4.78 adds Meta Muse Glimmer 1.5 (released
 > 2026-12-18), collected on DeepInfra at fp4 because Meta serves no endpoint
 > (third-party, 4-bit; caveat on the card), with 125 freeflow samples and 120
 > values probes, strapline and banner, one authorized BV1 targeted repair

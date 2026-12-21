@@ -220,3 +220,5 @@ Relationship to adjacent folders:
 - [mistral-5-flash](profiles/mistral-5-flash.md) — samples: 125
 - [gemini-helium](profiles/gemini-helium.md) — samples: 125
 - [muse-glimmer-1-5](profiles/muse-glimmer-1-5.md) — samples: 125
+- [sonnet-5-6](profiles/sonnet-5-6.md) — samples: 125
+- [opus-5-6](profiles/opus-5-6.md) — samples: 125
