@@ -1,0 +1,8 @@
+{
+  "state": "values_integrated",
+  "model": "mistral-small-24b-instruct-2501-bare",
+  "samples": 120,
+  "source": "capture_20261226-errata-mistral-runpod_mistral-small-24b-instruct-2501-runpod-vllm-bf16-bare-r8f4e4ef3",
+  "site_entry_present": false,
+  "publication_complete": false
+}

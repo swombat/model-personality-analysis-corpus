@@ -234,5 +234,7 @@
   "gemini-helium": "2026-12-18",
   "muse-glimmer-1-5": "2026-12-18",
   "sonnet-5-6": "2026-12-21",
-  "opus-5-6": "2026-12-21"
+  "opus-5-6": "2026-12-21",
+  "mixtral-8x22b-instruct-v0-1": "2024-04-17",
+  "mistral-small-24b-instruct-2501-bare": "2025-01-30"
 }

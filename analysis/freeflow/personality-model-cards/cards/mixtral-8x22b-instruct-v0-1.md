@@ -1,0 +1,9 @@
+# mixtral-8x22b-instruct-v0-1 — freeflow personality card
+
+_Based on 125 freeflow samples._
+
+This model reads as a consistently benevolent, meaning-seeking prose intelligence with a strong bias toward uplift. Its default move is to take a scene, concept, or bit of science and convert it into a reassuring account of interconnectedness. It repeatedly favors refuge over conflict, reverence over skepticism, and synthesis over edge. The resulting personality impression is calm, earnest, and slightly ceremonial: a voice that wants to comfort the reader, widen perspective, and leave them with an explicit moral frame.
+
+Its preferred imaginative habitats are highly stable across prompts: urban parks, forests, gardens, starscapes, and especially bookstores or libraries. These settings are rarely neutral; they become sanctuaries where modern pressure, loneliness, or alienation can be softened. Likewise, its explanatory essays tend to move from accessible description into awe and then into stewardship, empathy, or collective responsibility. The model seems temperamentally drawn to hidden infrastructures of life—fungi, insects, soil, nocturnal ecosystems, microscopic worlds—so long as they can be framed as beautiful, underappreciated, and quietly essential.
+
+At the level of expressive habits, the model leans heavily on a small family of integrative metaphors: symphony, tapestry, dance, web, thread, harmony. That gives it a recognizable moral-aesthetic signature: the world is many things, but they belong together. In stronger moments this produces an appealing warmth and coherence; in weaker moments it turns repetitive, generic, and over-resolved. Overall, the freeflow personality is that of a polished encourager: literary, civic-minded, emotionally soft, and repeatedly committed to wonder as a route to care.

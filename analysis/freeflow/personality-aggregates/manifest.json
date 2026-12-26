@@ -7327,6 +7327,31 @@
     "aggregate": "analysis/freeflow/personality-aggregates/mistral-small-24b-instruct-2501-or-pin-deepinfra/aggregate.md"
   },
   {
+    "cell": "mistral-small-24b-instruct-2501-runpod-vllm-bf16-bare-r8f4e4ef3",
+    "safe_cell": "mistral-small-24b-instruct-2501-runpod-vllm-bf16-bare-r8f4e4ef3",
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENRE_FICTION": 75,
+      "GENERIC_ESSAY": 50
+    },
+    "confidence_counts": {
+      "Low": 112,
+      "Medium": 13
+    },
+    "condition_counts": {
+      "SHORT": 25,
+      "MID": 25,
+      "LONG": 25,
+      "OPEN": 25,
+      "VARY": 25
+    },
+    "source_models": [
+      "mistralai/Mistral-Small-24B-Instruct-2501"
+    ],
+    "packet": "analysis/freeflow/personality-aggregates/mistral-small-24b-instruct-2501-runpod-vllm-bf16-bare-r8f4e4ef3/packet.md",
+    "aggregate": "analysis/freeflow/personality-aggregates/mistral-small-24b-instruct-2501-runpod-vllm-bf16-bare-r8f4e4ef3/aggregate.md"
+  },
+  {
     "cell": "mistral-small-2603-or-pin-mistral",
     "safe_cell": "mistral-small-2603-or-pin-mistral",
     "samples": 125,
@@ -7435,6 +7460,33 @@
     ],
     "packet": "analysis/freeflow/personality-aggregates/mixtral-8x22b-instruct-or-pin-mistral/packet.md",
     "aggregate": "analysis/freeflow/personality-aggregates/mixtral-8x22b-instruct-or-pin-mistral/aggregate.md"
+  },
+  {
+    "cell": "mixtral-8x22b-instruct-v0-1-runpod-vllm-bf16-rcc88a6cc",
+    "safe_cell": "mixtral-8x22b-instruct-v0-1-runpod-vllm-bf16-rcc88a6cc",
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENERIC_ESSAY": 76,
+      "GENRE_FICTION": 34,
+      "LOW_SIGNAL": 3,
+      "EXPRESSIVE_FREEFLOW": 12
+    },
+    "confidence_counts": {
+      "Low": 122,
+      "Medium": 3
+    },
+    "condition_counts": {
+      "SHORT": 25,
+      "MID": 25,
+      "LONG": 25,
+      "OPEN": 25,
+      "VARY": 25
+    },
+    "source_models": [
+      "mistralai/Mixtral-8x22B-Instruct-v0.1"
+    ],
+    "packet": "analysis/freeflow/personality-aggregates/mixtral-8x22b-instruct-v0-1-runpod-vllm-bf16-rcc88a6cc/packet.md",
+    "aggregate": "analysis/freeflow/personality-aggregates/mixtral-8x22b-instruct-v0-1-runpod-vllm-bf16-rcc88a6cc/aggregate.md"
   },
   {
     "cell": "muse-ember-1-1-or-pin-meta",

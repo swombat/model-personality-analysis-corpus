@@ -222,3 +222,5 @@ Relationship to adjacent folders:
 - [muse-glimmer-1-5](profiles/muse-glimmer-1-5.md) — samples: 125
 - [sonnet-5-6](profiles/sonnet-5-6.md) — samples: 125
 - [opus-5-6](profiles/opus-5-6.md) — samples: 125
+- [mixtral-8x22b-instruct-v0-1](profiles/mixtral-8x22b-instruct-v0-1.md) — samples: 125
+- [mistral-small-24b-instruct-2501-bare](profiles/mistral-small-24b-instruct-2501-bare.md) — samples: 125

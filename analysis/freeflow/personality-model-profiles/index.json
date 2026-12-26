@@ -2152,6 +2152,18 @@
     "card": "analysis/freeflow/personality-model-cards/cards/mistral-small-24b-instruct-2501.md"
   },
   {
+    "model": "mistral-small-24b-instruct-2501-bare",
+    "safe": "mistral-small-24b-instruct-2501-bare",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENRE_FICTION": 75,
+      "GENERIC_ESSAY": 50
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/mistral-small-24b-instruct-2501-bare.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/mistral-small-24b-instruct-2501-bare.md"
+  },
+  {
     "model": "mistral-small-2603",
     "safe": "mistral-small-2603",
     "analysis_inputs": 1,
@@ -2204,6 +2216,20 @@
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/mixtral-8x22b-instruct.md",
     "card": "analysis/freeflow/personality-model-cards/cards/mixtral-8x22b-instruct.md"
+  },
+  {
+    "model": "mixtral-8x22b-instruct-v0-1",
+    "safe": "mixtral-8x22b-instruct-v0-1",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "GENERIC_ESSAY": 76,
+      "GENRE_FICTION": 34,
+      "LOW_SIGNAL": 3,
+      "EXPRESSIVE_FREEFLOW": 12
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/mixtral-8x22b-instruct-v0-1.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/mixtral-8x22b-instruct-v0-1.md"
   },
   {
     "model": "muse-ember",
