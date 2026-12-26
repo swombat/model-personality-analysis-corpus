@@ -5,13 +5,13 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-21:** v1.4.79 adds Claude Opus 5.6 and Claude Sonnet 5.6
-> (released 2026-12-21) on Anthropic's pinned OpenRouter route, captured on
-> release day, with 125 freeflow samples and 120 values probes each (one
-> authorized targeted BV1 repair for Sonnet VARY_4), straplines and banners,
-> map positions (Opus inside the Claude 5 line; Sonnet nearest Opus 5.6, then
-> Fable 5.2), and both unscored on the ladder (Index v5.1 rows, one compatible
-> rung). See [`RELEASE_NOTES_v1.4.79.md`](RELEASE_NOTES_v1.4.79.md).
+> **Status — 2026-12-26:** v1.4.80 is an errata release (ERRATA-2026-11-28).
+> Mixtral 8x22B Instruct and Mistral Small 24B Instruct 2501 now rest on
+> genuine BF16 recollections of the open weights (the first had been collected
+> from a retired API slug, the second with a host-injected system prompt);
+> Grok 3 and Grok 4 are rebuilt from the 25 freeflow samples each that xAI
+> returned under the model's own name; Mistral Saba is withdrawn. The map has
+> 226 models. See [`RELEASE_NOTES_v1.4.80.md`](RELEASE_NOTES_v1.4.80.md).
 >
 > v1.4.78 adds Meta Muse Glimmer 1.5 (released
 > 2026-12-18), collected on DeepInfra at fp4 because Meta serves no endpoint
