@@ -5,13 +5,20 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-26:** v1.4.80 is an errata release (ERRATA-2026-11-28).
+> **Status — 2026-12-26:** v1.4.81 adds Moonshot Kimi K3.2 Flash (released
+> 2026-12-22) on Moonshot's pinned OpenRouter route, with 125 freeflow samples
+> and 120 values probes, strapline and banner, no interventions, a caveat about
+> a system message the model reports and we did not send, and a map position
+> beside Kimi K3.1 Pro. Ladder unscored (two AA rungs). The map has 227 models.
+> See [`RELEASE_NOTES_v1.4.81.md`](RELEASE_NOTES_v1.4.81.md).
+>
+> v1.4.80 is an errata release (ERRATA-2026-11-28).
 > Mixtral 8x22B Instruct and Mistral Small 24B Instruct 2501 now rest on
 > genuine BF16 recollections of the open weights (the first had been collected
 > from a retired API slug, the second with a host-injected system prompt);
 > Grok 3 and Grok 4 are rebuilt from the 25 freeflow samples each that xAI
-> returned under the model's own name; Mistral Saba is withdrawn. The map has
-> 226 models. See [`RELEASE_NOTES_v1.4.80.md`](RELEASE_NOTES_v1.4.80.md).
+> returned under the model's own name; Mistral Saba is withdrawn, which
+> left 226 models on the map. See [`RELEASE_NOTES_v1.4.80.md`](RELEASE_NOTES_v1.4.80.md).
 >
 > v1.4.78 adds Meta Muse Glimmer 1.5 (released
 > 2026-12-18), collected on DeepInfra at fp4 because Meta serves no endpoint

@@ -1,0 +1,12 @@
+{
+  "model": "moonshotai/kimi-k3.2-flash",
+  "slug": "kimi-k3-2-flash",
+  "label": "kimi-k3-2-flash-or-pin-moonshot",
+  "family": "kimi",
+  "or_provider": "Moonshot AI",
+  "quantization": "unknown",
+  "release_date": "2026-12-22",
+  "release_date_source": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+  "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/kimi-k3-2-flash-2026-12-22/endpoints.json",
+  "release_date_status": "sourced"
+}

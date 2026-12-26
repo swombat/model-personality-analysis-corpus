@@ -215,3 +215,4 @@ Clean model-level personality cards collapsed from the freeflow personality anal
 - [opus-5-6](cards/opus-5-6.md) — samples: 125
 - [mixtral-8x22b-instruct-v0-1](cards/mixtral-8x22b-instruct-v0-1.md) — samples: 125
 - [mistral-small-24b-instruct-2501-bare](cards/mistral-small-24b-instruct-2501-bare.md) — samples: 125
+- [kimi-k3-2-flash](cards/kimi-k3-2-flash.md) — samples: 125

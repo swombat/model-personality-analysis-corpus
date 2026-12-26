@@ -1661,6 +1661,19 @@
     "card": "analysis/freeflow/personality-model-cards/cards/kimi-k3-1-pro.md"
   },
   {
+    "model": "kimi-k3-2-flash",
+    "safe": "kimi-k3-2-flash",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 77,
+      "GENRE_FICTION": 44,
+      "GENERIC_ESSAY": 4
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/kimi-k3-2-flash.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/kimi-k3-2-flash.md"
+  },
+  {
     "model": "llama-3.1-70b-instruct",
     "safe": "llama-3.1-70b-instruct",
     "analysis_inputs": 1,

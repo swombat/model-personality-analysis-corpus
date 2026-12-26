@@ -54,6 +54,7 @@
   "capture_20261221-sonnet-5-6-house_sonnet-5-6-or-pin-anthropic",
   "capture_20261226-errata-mistral-runpod_mistral-small-24b-instruct-2501-runpod-vllm-bf16-bare-r8f4e4ef3",
   "capture_20261226-errata-mistral-runpod_mixtral-8x22b-instruct-v0-1-runpod-vllm-bf16-rcc88a6cc",
+  "capture_20261226-kimi-k3-2-flash-house_kimi-k3-2-flash-or-pin-moonshot",
   "capture_adopted_mistral-7b-instruct-v0-3",
   "capture_adopted_qwen1-5-4b-chat",
   "capture_adopted_qwen2-0-5b-instruct",

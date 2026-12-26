@@ -1838,6 +1838,20 @@ PROMPTS: dict[str, str] = {
         "actually go. Autumn gold, grass green and terracotta. No signs, no "
         "lettering anywhere, no painter's signature in any corner."
     ),
+    "kimi-k3-2-flash": (
+        "A wide city intersection at midnight just after rain, completely empty of "
+        "people and cars. One scruffy medium-sized brown dog, no collar, whole "
+        "figure in frame a little left of centre, crosses it on the diagonal at an "
+        "unhurried official trot, head up, tail level, as if on the way to open a "
+        "bridge. The wet asphalt holds long reflections of amber streetlamps and a "
+        "green traffic light, which seems to have changed for him. On the corners, "
+        "small signs that people live here: a closed bakery with one lit window, an "
+        "umbrella left in a doorway, a kitchen glowing on a third floor. Dignified, "
+        "funny, tender, quite certain of itself. Midnight blue, lamp amber and one "
+        "patch of traffic-light green. Shopfronts have plain blank fascias; no "
+        "signs, no lettering, no number plates anywhere, no painter's signature in "
+        "any corner."
+    ),
     "opus-5-6": (
         "The workroom behind a small public library just before closing, lamplit, "
         "seen from the doorway. An older woman in a cardigan sits at a scarred "

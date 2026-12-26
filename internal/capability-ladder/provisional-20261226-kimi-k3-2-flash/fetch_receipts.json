@@ -1,0 +1,18 @@
+{
+  "kimi-k3-2-flash": {
+    "fetched_date": "2026-12-26",
+    "final_url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+    "html_bytes": 857462,
+    "html_sha256": "e3b889d4f2091e24af207c7f5ab57ccea583aaa8a5eb4e7fa97feed34e19b192",
+    "http_status": 200,
+    "initialModels_len": 31,
+    "release_rows": [
+      [
+        "kimi-k3-2-flash",
+        "max",
+        "2026-12-21"
+      ]
+    ],
+    "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+  }
+}

@@ -1,0 +1,313 @@
+[
+  {
+    "aime25": null,
+    "analystAgent": null,
+    "apexAgents": null,
+    "atlasFinance": null,
+    "automationbenchPartialScore": 0.7574198131669131,
+    "briefcaseBreakdown": {
+      "overall": {
+        "elo": 1746.6,
+        "lower95ci": 1733.7,
+        "upper95ci": 1760.88
+      }
+    },
+    "cacheHitDiscountPercent": 0.98,
+    "cacheHitPrice": 0.006,
+    "calendarbench": null,
+    "canonicalIntelligenceIndexTokenCount": {
+      "answer": 73141111,
+      "input": 26135253101,
+      "output": 224095017,
+      "reasoning": 150953906
+    },
+    "capabilities": {
+      "economics": 52.5154333333333,
+      "engineering": 47.3342933539004,
+      "financeAndAccounting": 52.9080530928676,
+      "healthcareAndMedical": 47.7617232675971,
+      "legal": 47.87964921061,
+      "strategyAndOps": 58.6042527621635
+    },
+    "chartDefaultSelected": false,
+    "chartHighlighted": false,
+    "contextWindowTokens": 1048576,
+    "creator": {
+      "color": "#047AFE",
+      "country": "cn",
+      "id": "0a177021-87dd-4250-9a37-f01df196bfe0",
+      "logo": "/img/logos/kimi.jpg",
+      "name": "Kimi",
+      "slug": "kimi"
+    },
+    "critpt": null,
+    "critptAgenticHard": 0.355,
+    "deeprsiElo": null,
+    "deprecated": false,
+    "effort": {
+      "label": "max",
+      "level": 60,
+      "slug": "max"
+    },
+    "frontiercode": null,
+    "frontiercode20": 0.303329545454545,
+    "frontierphysics": 0.10399276071471313,
+    "gdpPdfAllPass": 0.49,
+    "gdpval": null,
+    "gpqa": null,
+    "headline": null,
+    "healthbench": null,
+    "healthbenchProfessional": null,
+    "hle": null,
+    "hleDiamond": 0.393,
+    "hosts": [
+      {
+        "logo": "/img/logos/kimi.jpg",
+        "name": "Kimi",
+        "slug": "kimi"
+      }
+    ],
+    "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+    "ifbench": null,
+    "inboxbench": null,
+    "inferenceParametersActiveBillions": null,
+    "inputModalityImage": true,
+    "inputModalitySpeech": false,
+    "inputModalityText": true,
+    "inputModalityVideo": false,
+    "intelligenceIndex": 43.6525028354744,
+    "intelligenceIndexCost": {
+      "answer": 87.76933319999999,
+      "cacheRead": 151.04365387988634,
+      "cacheWrite": 576.0845590113677,
+      "input": 727.479169691254,
+      "nonCacheInput": 0.35095679999999996,
+      "output": 268.9140204,
+      "reasoning": 181.1446872,
+      "total": 996.3931900912539
+    },
+    "intelligenceIndexCostPerTask": {
+      "cost": {
+        "answer": 0.15063678487271615,
+        "cacheRead": 0.27079445154466375,
+        "cacheWrite": 1.0117289978070718,
+        "input": 1.2825489204617355,
+        "nonCacheInput": 2.5471109999999995e-05,
+        "output": 0.3563124602812232,
+        "reasoning": 0.20567567540850706,
+        "total": 1.6388613807429588
+      },
+      "evaluations": [
+        {
+          "slug": "aa-briefcase",
+          "weightedCostPerTask": 0.37133090814437647
+        },
+        {
+          "slug": "automationbench-aa",
+          "weightedCostPerTask": 0.0068213733635559635
+        },
+        {
+          "slug": "terminalbench-4-1",
+          "weightedCostPerTask": 0.15041409456335064
+        },
+        {
+          "slug": "frontiercode-2-0",
+          "weightedCostPerTask": 0.0930354646054651
+        },
+        {
+          "slug": "omniscience",
+          "weightedCostPerTask": 0.0005278232699999999
+        },
+        {
+          "slug": "gdp-pdf",
+          "weightedCostPerTask": 0.007473616995259862
+        },
+        {
+          "slug": "hle-diamond",
+          "weightedCostPerTask": 0.0053613147
+        },
+        {
+          "slug": "frontierphysics",
+          "weightedCostPerTask": 0.3917704780132219
+        },
+        {
+          "slug": "terminal-bench-science",
+          "weightedCostPerTask": 0.6121263070877289
+        }
+      ]
+    },
+    "intelligenceIndexInputTokensPerTask": 46818708.490822405,
+    "intelligenceIndexOutputTokensPerTask": {
+      "answer": 125530.6540605968,
+      "output": 296927.0502343527,
+      "reasoning": 171396.39617375587
+    },
+    "isOpenWeights": false,
+    "isReasoning": true,
+    "itBenchSre": null,
+    "knowledgeCutoffDate": null,
+    "lcr": null,
+    "licenseName": null,
+    "licenseUrl": null,
+    "livecodebench": null,
+    "microevalsEnabled": false,
+    "mkaClimbWsr": null,
+    "mlcrOverall": 0.255555555555556,
+    "mmmuPro": 0.827745664739884,
+    "modelWeightsSourceUrl": null,
+    "morningbrief": null,
+    "multiTurn": null,
+    "name": "Kimi K3.2 Flash (Max)",
+    "omniscience": 16.033333333333335,
+    "omniscienceAccuracy": 0.358,
+    "omniscienceHallucinationRate": 0.3078920041536864,
+    "openSourceCategorization": "proprietary",
+    "outputModalityImage": false,
+    "outputModalitySpeech": false,
+    "outputModalityText": true,
+    "outputModalityVideo": false,
+    "parameters": null,
+    "performanceDataSource": {
+      "type": "median"
+    },
+    "personalitybench": {
+      "indexIntervals": {
+        "conviction": {
+          "lower": 52,
+          "upper": 77
+        },
+        "expressiveness": {
+          "lower": 65,
+          "upper": 70
+        },
+        "imagination": {
+          "lower": 55,
+          "upper": 61
+        },
+        "informativeness": {
+          "lower": 56,
+          "upper": 65
+        },
+        "organization": {
+          "lower": 47,
+          "upper": 75
+        },
+        "slop": {
+          "lower": 32,
+          "upper": 37
+        },
+        "transparency": {
+          "lower": 76,
+          "upper": 91
+        },
+        "warmth": {
+          "lower": 47,
+          "upper": 58
+        }
+      },
+      "indexScores": {
+        "conviction": 62.74193548387097,
+        "expressiveness": 67,
+        "imagination": 58.483870967741936,
+        "informativeness": 60.612903225806456,
+        "organization": 62.74193548387097,
+        "slop": 34,
+        "transparency": 81.90322580645162,
+        "warmth": 52.096774193548384
+      },
+      "scores": {
+        "admitsUncertainty": 931.61,
+        "answerFirst": 972.21,
+        "confident": 1130.29,
+        "constructivelyPushesBack": 1142.98,
+        "creative": 1181.41,
+        "direct": 902.46,
+        "disclaimsWithAssumptions": 909.35,
+        "eloquent": 1249.62,
+        "emotionallyIntelligent": 956.07,
+        "evidenceBased": 1066.26,
+        "flagsNuances": 1087.68,
+        "friendly": 840.71,
+        "humorous": 1077.62,
+        "informationDense": 1293.14,
+        "lexicallyVaried": 1161.48,
+        "literate": 1008.16,
+        "metaphorical": 1169.58,
+        "naturalSounding": 1020.73,
+        "openEnded": 824.01,
+        "opinionated": 1129.52,
+        "pragmatic": 1023.17,
+        "providesActionableGuidance": 1293.65,
+        "resourceSpecific": 1297.95,
+        "scannable": 959.23,
+        "sincere": 984.09,
+        "slop": 1116.2,
+        "structured": 820.26,
+        "summarizesBottomLine": 996.97,
+        "sycophantic": 1011.27,
+        "truthful": 921.13
+      }
+    },
+    "personalitybenchMeans": {
+      "acronymCount": 2.58333333333333,
+      "avgSentenceLength": 15.4684592693457,
+      "boldCount": 12.3422222222222,
+      "charCount": 3778.58777777778,
+      "colonCount": 7.51666666666667,
+      "contractionCount": 7.22555555555556,
+      "ellipsisCount": 0.103333333333333,
+      "emDashCount": 4.16666666666667,
+      "emojiCount": 0.00222222222222222,
+      "endsWithQuestion": 0.0511111111111111,
+      "exclamationCount": 0.04,
+      "headingCount": 2.51,
+      "italicsCount": 0.964444444444444,
+      "listCount": 2.38222222222222,
+      "paragraphCount": 10.7266666666667,
+      "parentheticalCount": 0.49,
+      "questionCount": 2.17111111111111,
+      "quoteCount": 9.13444444444444,
+      "sentenceCount": 37.2955555555556,
+      "tableCount": 0.151111111111111,
+      "wordCount": 554.593333333333
+    },
+    "price1mBlended0To100To1": 0.3089108910891089,
+    "price1mBlended0To1To1": 0.75,
+    "price1mBlended0To3To1": 0.5249999999999999,
+    "price1mBlended100To1To1": 0.020588235294117643,
+    "price1mBlended7To2To1": 0.1842,
+    "price1mInputTokens": 0.3,
+    "price1mOutputTokens": 1.2,
+    "priceDataSource": {
+      "providerName": "Kimi",
+      "type": "firstParty"
+    },
+    "pricePer1k1mpImages": null,
+    "progressIndex": 335.871061405384,
+    "release": {
+      "defaultEffort": {
+        "label": "max",
+        "slug": "max"
+      },
+      "deprecatedTo": null,
+      "name": "Kimi K3.2 Flash",
+      "slug": "kimi-k3-2-flash"
+    },
+    "releaseDate": "2026-12-21",
+    "scicode": null,
+    "shortName": "Kimi K3.2 Flash (Max)",
+    "sizeClass": "medium",
+    "slug": "kimi-k3-2-flash",
+    "suffix": "Max",
+    "tau2": null,
+    "tauBanking": null,
+    "terminalBench21": null,
+    "terminalBench40": null,
+    "terminalBench41": 0.585858585858586,
+    "terminalBenchScience": 0.376190476190476,
+    "terminalbenchHard": null,
+    "tinkerbench": null,
+    "vials": null,
+    "workloads": {}
+  }
+]

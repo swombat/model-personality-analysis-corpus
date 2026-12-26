@@ -224,3 +224,4 @@ Relationship to adjacent folders:
 - [opus-5-6](profiles/opus-5-6.md) — samples: 125
 - [mixtral-8x22b-instruct-v0-1](profiles/mixtral-8x22b-instruct-v0-1.md) — samples: 125
 - [mistral-small-24b-instruct-2501-bare](profiles/mistral-small-24b-instruct-2501-bare.md) — samples: 125
+- [kimi-k3-2-flash](profiles/kimi-k3-2-flash.md) — samples: 125
