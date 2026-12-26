@@ -50,7 +50,7 @@ def model_images(slug: str) -> dict[str, str]:
     return result
 
 sys.path.insert(0, str(ROOT / "internal" / "scripts" / "analysis-scripts"))
-from _corpus_paths import V2_FREEFLOW, V1_FREEFLOW, V2_VALUES, V1_VALUES  # noqa: E402
+from _corpus_paths import V2_CORPUS, V2_FREEFLOW, V1_FREEFLOW, V2_VALUES, V1_VALUES  # noqa: E402
 from values_probe_extract import VALUE_TOPICS as VALUE_TOPIC_DEFS, WISH_TOPICS as WISH_TOPIC_DEFS  # noqa: E402
 
 
@@ -1848,8 +1848,116 @@ def sample_record(path: Path, sample_type: str, source: str, cell: str) -> dict 
     }
 
 
+def v2_excluded_probe_cells(v2_corpus: Path | None = None) -> set[tuple[str, str]]:
+    """Return (probe, physical_cell) pairs gated out of named-weight bare sample bundles.
+
+    Fails closed whenever a v2 corpus checkout is present without both provenance manifests,
+    so a stale corpus checkout can never silently re-admit retired or system-prompted cells.
+    """
+    corpus_root = v2_corpus or V2_CORPUS
+    if not corpus_root.is_dir():
+        return set()
+    mic_path = corpus_root / "data" / "MODEL_IDENTITY_CORRECTIONS.json"
+    spp_path = corpus_root / "data" / "SYSTEM_PROMPT_PROVENANCE.json"
+    missing = [str(p) for p in (mic_path, spp_path) if not p.is_file()]
+    if missing:
+        raise FileNotFoundError(
+            f"v2 corpus at {corpus_root} is missing required provenance manifest(s): {', '.join(missing)}"
+        )
+    excluded: set[tuple[str, str]] = set()
+    mic = json.loads(mic_path.read_text())
+    for entry in mic.get("corrections", []):
+        if entry.get("eligible_for_named_weight_analysis") is False:
+            excluded.add((entry["probe"], entry["physical_cell"]))
+    if True:
+        spp = json.loads(spp_path.read_text())
+        ff_root = corpus_root / "data" / "traces_freeflow"
+        val_root = corpus_root / "data" / "traces_values"
+        for cell_entry in spp.get("cells", []):
+            phys = cell_entry["physical_cell"]
+            repl = cell_entry.get("replacement_bare_cell")
+            if repl:
+                if (ff_root / f"freeflow_{repl}").is_dir():
+                    excluded.add(("freeflow", phys))
+                if (val_root / repl).is_dir():
+                    excluded.add(("values", phys))
+            if "-hfstock-" in phys and not cell_entry.get("strict_bare_instruction_eligible", True):
+                excluded.add(("freeflow", phys))
+                excluded.add(("values", phys))
+    return excluded
+
+
+def _parse_index_range_selector(selector: str) -> tuple[int, int]:
+    m = re.fullmatch(r"\*_(\d+)\.json through \*_(\d+)\.json", selector.strip())
+    if not m:
+        raise ValueError(f"Unsupported partition sample_selector in MODEL_IDENTITY_CORRECTIONS.json: {selector!r}")
+    lo, hi = int(m.group(1)), int(m.group(2))
+    if lo > hi:
+        raise ValueError(f"Invalid partition range {lo}..{hi} in {selector!r}")
+    return lo, hi
+
+
+def v2_ineligible_sample_partitions(
+    v2_corpus: Path | None = None,
+) -> dict[tuple[str, str], list[tuple[int, int, str, bool]]]:
+    """Return {(probe, physical_cell): [(lo_idx, hi_idx, returned_model, eligible), ...]} for cells with explicit eligibility partitions."""
+    corpus_root = v2_corpus or V2_CORPUS
+    if not corpus_root.is_dir():
+        return {}
+    mic_path = corpus_root / "data" / "MODEL_IDENTITY_CORRECTIONS.json"
+    if not mic_path.is_file():
+        raise FileNotFoundError(f"Missing required provenance manifest: {mic_path}")
+    mic = json.loads(mic_path.read_text())
+    rules: dict[tuple[str, str], list[tuple[int, int, str, bool]]] = {}
+    for entry in mic.get("corrections", []):
+        parts = entry.get("partitions") or []
+        if not any("eligible_for_named_weight_analysis" in p for p in parts):
+            continue
+        cell_rules: list[tuple[int, int, str, bool]] = []
+        for part in parts:
+            if "eligible_for_named_weight_analysis" not in part:
+                raise ValueError(f"Missing eligible_for_named_weight_analysis on partition in {entry['physical_cell']}")
+            lo, hi = _parse_index_range_selector(part["sample_selector"])
+            cell_rules.append((lo, hi, part["returned_model"], bool(part["eligible_for_named_weight_analysis"])))
+        rules[(entry["probe"], entry["physical_cell"])] = cell_rules
+    return rules
+
+
+def is_v2_partition_excluded(
+    sample_id: str,
+    returned_model: str | None,
+    rules: list[tuple[int, int, str, bool]],
+) -> bool:
+    idx = int(sample_id.rsplit("_", 1)[1])
+    matched: list[tuple[int, int, str, bool]] = []
+    for lo, hi, expected_ret, eligible in rules:
+        if lo <= idx <= hi:
+            if returned_model != expected_ret:
+                raise ValueError(
+                    f"Partition provenance mismatch on {sample_id}: index {idx} in {lo}..{hi} "
+                    f"has returned_model={returned_model!r} (expected {expected_ret!r})"
+                )
+            matched.append((lo, hi, expected_ret, eligible))
+        elif returned_model == expected_ret:
+            raise ValueError(
+                f"Partition provenance mismatch on {sample_id}: returned_model={returned_model!r} "
+                f"appeared outside declared index range {lo}..{hi}"
+            )
+    if len(matched) != 1:
+        raise ValueError(f"Sample {sample_id} matched {len(matched)} partitions (expected exactly 1)")
+    return not matched[0][3]
+
+
+def physical_cell_name(dir_name: str, sample_type: str) -> str:
+    if sample_type == "freeflow" and dir_name.startswith("freeflow_"):
+        return dir_name[len("freeflow_"):]
+    return dir_name
+
+
 def generate_samples(model_ids: list[str]) -> dict[str, dict[str, int]]:
     samples_by_model = {model: [] for model in model_ids}
+    v2_excluded = v2_excluded_probe_cells()
+    v2_part_rules = v2_ineligible_sample_partitions()
     roots = [
         (V2_FREEFLOW, "freeflow", "v2"),
         (V1_FREEFLOW, "freeflow", "v1"),
@@ -1861,6 +1969,8 @@ def generate_samples(model_ids: list[str]) -> dict[str, dict[str, int]]:
             print(f"warn: missing corpus path {root}", file=sys.stderr)
             continue
         for cell_dir in sorted(path for path in root.iterdir() if path.is_dir()):
+            if source == "v2" and (sample_type, physical_cell_name(cell_dir.name, sample_type)) in v2_excluded:
+                continue
             model = model_from_cell(cell_dir.name, SAMPLE_ROUTING_MODELS or model_ids, source)
             if model not in samples_by_model:
                 continue
@@ -1869,6 +1979,14 @@ def generate_samples(model_ids: list[str]) -> dict[str, dict[str, int]]:
                     continue
                 record = sample_record(sample_file, sample_type, source, cell_dir.name)
                 if record:
+                    if source == "v2":
+                        part_rules = v2_part_rules.get(
+                            (sample_type, physical_cell_name(cell_dir.name, sample_type))
+                        )
+                        if part_rules and is_v2_partition_excluded(
+                            record["sample_id"], record.get("model"), part_rules
+                        ):
+                            continue
                     destination_model = model
                     # The direct `deepseek-chat` alias moved during the original
                     # top-up. Samples 6–25 in each freeflow condition identify
