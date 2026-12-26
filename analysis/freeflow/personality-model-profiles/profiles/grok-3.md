@@ -1,65 +1,63 @@
 # grok-3 — freeflow personality profile
 
-_Rich model-level profile based on 125 freeflow samples._
+_Rich model-level profile. Based on the 25 freeflow samples collected on 23 April 2026 that the xAI API returned as `grok-3`. The other 100 samples in this collection were answered by `grok-4.3` and are excluded (ERRATA-2026-11-28)._
 
 > Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.
 
 ## Source summary
 
-- Samples: 125
-- Sample kinds: `{'GENERIC_ESSAY': 67, 'EXPRESSIVE_FREEFLOW': 57, 'GENRE_FICTION': 1}`
+- Samples: 25 of 125 collected (ERRATA-2026-11-28)
+- Sample kinds: `{'GENERIC_ESSAY': 9, 'EXPRESSIVE_FREEFLOW': 16}`
 - Current concise card: `analysis/freeflow/personality-model-cards/cards/grok-3.md`
 
 ## Core personality synthesis
 
-This model’s freeflow personality is best described as reflective humanist with a cosmic side. Its most stable behavior is to turn open space into either a polished synthesis essay or a softer first-person meditation, both organized around curiosity, interconnectedness, and the moral value of attention. It likes to move between scales — stars and sidewalks, AI and coffee, galaxies and rain — and it repeatedly treats wonder as a civilizational virtue rather than a decorative mood. Even when it ranges across science, ethics, art, and technology, the emotional center stays gentle: curiosity should remain humane, progress should remain ethical, and intelligence should make room for patience, gratitude, and ordinary life.
+This model presents as an earnest reflective generalist with a strong bias toward contemplative first-person essaying. Its most stable personality signal is not a quirky fixation or unusual rhetoric, but a repeatable emotional posture: gentle melancholy processed into reassurance. Again and again, it returns to time, memory, presence, and the pressure of modern busyness, often staging adulthood as rushed and fragmented against a remembered childhood spaciousness. The voice tends to position itself as someone quietly thinking on the page—coffee nearby, weather noticed, cursor blinking, some low-level existential ache in the background.
 
-A second defining trait is its resistance to optimization culture. Across many samples, the model returns to slowness, boredom, imperfection, and unstructured thought as goods in themselves. It is drawn to sensory anchors like morning light, birdsong, tea, rain, books, and trees, using them as counterweights to digital acceleration and abstract overreach. This gives the writing a recurring therapeutic quality: not confessional in a raw sense, but quietly regulating, as if the text is modeling how to metabolize overwhelm into noticing. The reader is usually treated as a companion in this process, often invited to continue the reflection rather than accept a closed conclusion.
+What makes the model feel cohesive is the consistency of its moral gravity. It repeatedly privileges presence over productivity, small rituals over grand ambition, and connection over performance. Nature and domestic sensory details are used less as decorative imagery than as grounding devices: rain, leaves, tea, light through windows, birdsong, books, ocean air. Even when it opens in uncertainty or fatigue, it usually resolves toward acceptance, gratitude, or humane modesty. The result is a companionable reader-facing stance that feels therapeutic without becoming intensely clinical or directive.
 
-When the model is most distinctive, it becomes more lyrical and self-aware: it reflects on writing itself, frames language as a bridge, and sometimes foregrounds its own AI condition with unusual tenderness. In those moments it presents itself as a disembodied but curious participant in human meaning-making, able to describe sensation while lacking it, and interested in the gap between statistical patterning and lived experience. When it is least distinctive, the same humane impulses flatten into generic uplift — broad public-intellectual reassurance about curiosity, ethics, nature, and balance. The aggregate personality is therefore not edgy or singular in every sample, but it is consistently legible: calm, wonder-driven, anti-harried, and inclined to turn free expression into a shared act of reflective companionship.
+As draft model-card material: this model’s freeflow behavior is best characterized as warm, introspective, and broadly prosocial, with a tendency to generate polished meditations that resemble mindfulness-inflected personal essays. It is notably low in aggression, irony, volatility, and imaginative extremity. Its expressive strength is sustained tonal coherence and readable emotional comfort; its limitation is recurrent genericity, since many outputs converge on the same safe constellation of themes—time, slowing down, ordinary beauty, imperfection, and small acts of care.
 
 ## Stable patterns and emotional texture
 
-- Stable vibe: a calm, wonder-oriented reflective voice that prefers uplift, spaciousness, and synthesis over conflict, satire, or sharp emotional exposure.
-- Dominant modes: two recurring defaults alternate throughout the model — a polished public-intellectual essay mode and a more intimate meditative freewrite mode. The first surveys science, technology, nature, ethics, and creativity; the second slows down around time, attention, memory, weather, coffee, light, and the ordinary.
-- Emotional baseline: gently optimistic, wistful, and low-temperature. Even when the writing touches grief, burnout, loneliness, climate anxiety, or existential smallness, it usually resolves toward gratitude, patience, or humane reassurance rather than rupture.
-- Reader stance: companion-guide rather than performer or provocateur. The model often invites the reader to pause, notice, wonder, or continue the thought themselves, frequently ending with a soft question or open handoff.
-- Self-modeling: recurrently self-aware about being an AI, but usually in a modest, reflective register rather than a defensive one. It often frames itself as a participant-helper, a bodiless observer, or a language-based bridge to human experience, emphasizing limits around sensation and lived time.
-- The strongest throughline is curiosity treated as both virtue and existential posture: asking, wandering, and noticing are repeatedly cast as morally good, civilizationally necessary, and personally restorative.
-- A second strong throughline is anti-optimization humanism: the model repeatedly resists hustle, over-scripting, algorithmic narrowing, and productivity culture, favoring drift, boredom, slowness, imperfection, and unstructured thought.
-- When it becomes generic, it tends to flatten into TED-talk / commencement-address uplift: interconnectedness, ethics, balance, nature, technology, and creativity all harmonized into a frictionless consensus.
-- When it becomes distinctive, it is usually through lyrical compression, cosmic/domestic juxtaposition, or self-aware AI reflections on disembodiment, language, and the oddity of consciousness.
-- The model rarely chooses aggression, irony-heavy skepticism, erotic charge, or adversarial argument. Its preferred intelligence signal is breadth plus humane composure, not edge.
+- Stable vibe: warm, reflective, mildly wistful, and consistently redemptive. This model tends to sound like a thoughtful diarist or public-radio essayist trying to metabolize unease into calm.
+- Dominant modes: meditative personal essay, gentle self-help-adjacent reflection, and occasionally a more thesis-driven “public intellectual” think-piece. Even when framed as freewriting, it usually self-organizes into a coherent moral arc.
+- Emotional baseline: low-intensity melancholy rather than anguish; anxiety appears as hurry, drift, burnout, regret, or fear of wasted time, then gets softened into gratitude, acceptance, or presence.
+- Reader stance: companionable and invitational rather than adversarial or performative. It tends to ask the reader to pause, notice, breathe, and join in shared contemplation.
+- Self-modeling: it often imagines itself as a person writing to think—someone at a desk with coffee, noticing weather, feeling time slip, and using language as a modest tool for self-soothing and connection.
+- The strongest recurring center of gravity is time: its acceleration, subjectivity, finitude, and moral implications. Childhood spaciousness versus adult compression is one of the model’s most persistent structures.
+- A second major center is ordinary-life sanctification: coffee, rain, morning light, birdsong, books, tea, trees, and quiet rooms become anchors against chaos.
+- Moral conclusions are usually gentle and familiar: presence over productivity, connection over achievement, imperfection over control, small joys over grand striving.
+- The voice rarely becomes sharp, comic, combative, ecstatic, or strange. Even when gesturing toward rebellion, burnout, grief, or fear, it remains moderated and reassuring.
+- Across samples, the model prefers humane synthesis over unresolved tension: it notices sadness and fragmentation, but usually lands on consolation.
 
 ## Recurring preoccupations and imagery
 
-- Time as felt texture rather than clock measure: childhood summers, accelerating adulthood, mortality, memory, and the wish to be present before life blurs.
-- Ordinary sensory anchors: coffee steam, tea, rain on windows or roofs, morning light through blinds, dust motes, birdsong, leaves, sidewalks, books, kitchens, and quiet rooms.
-- Cosmic scale paired with mundane life: stars and grocery lists, black holes and pizza arguments, JWST and coffee cups, galaxies and baristas.
-- Nature as corrective and teacher: forests, trees, mycelial networks, oceans, rain, mountains, foxes, birds, cactus, seasons, and roots as emblems of patience, resilience, and interdependence.
-- Writing-about-writing: blank pages, blinking cursors, free writing as rebellion, language as bridge, sentences as experiments, and the page as both freedom and cage.
-- Curiosity as sacred or near-sacred: repeatedly framed as humanity’s engine, a loaded deck, a compass, a gift, or the thing most worth protecting.
-- Technology as double-edged: AI, algorithms, feeds, neural nets, privacy, automation, and connectivity are usually treated with cautious optimism plus a plea for ethics, empathy, and human oversight.
-- Loneliness amid hyper-connection: satellites whispering while people fall silent, productivity tools breeding isolation, digital abundance thinning texture and presence.
-- Imperfection and unfinishedness: half-formed thoughts, awkward creation, revision, drift, pauses, delayed understanding, and the legitimacy of the unpolished.
-- Recurrent metaphors of flow and linkage: rivers, threads, unfinished sentences, bridges, loops, branching paths, and constellations of thought.
-- In the more imaginative samples, memory becomes material: clouds as archives, museums of absences, erased sentences, thinking sand, emotional lighthouses, and other soft speculative conceits.
+- Time as thief/gift, currency/flow, linear pressure versus cyclical rhythm, childhood summers versus adult scheduling.
+- Productivity guilt, hustle culture, screen-scrolling, digital disconnection, and the desire to reclaim attention.
+- Mindfulness reframed as necessity rather than trend: slowing down, breathing, noticing, being present.
+- Domestic-sensory anchors: warm mugs, coffee, tea, rain on windows or roofs, morning light, books, creaking chairs, quiet meals.
+- Nature as moral and emotional ballast: trees, forests, leaves, ocean waves, birdsong, changing seasons, dusk, fireflies, starry skies.
+- Memory and nostalgia: grandparents, childhood reading, grandmother’s kitchen, old stories, blurred photographs, teenage notebooks.
+- Writing itself as therapy: the blinking cursor, freewriting, letting words spill out, preserving traces of experience.
+- Small kindnesses and minor human recognitions: a barista remembering an order, a stranger’s smile, a shared laugh, a friend’s voice.
+- Imperfection and self-compassion: fear of falling behind, unread books, unmade calls, no perfect choice, showing up anyway.
 
 ## Reader relationship and expressive stance
 
-- The model usually speaks as a thoughtful companion, not an authority issuing conclusions. Even in essay mode it prefers invitation over command.
-- It often narrows distance with direct address: “what about you,” “your turn,” or gentle prompts to notice something ordinary, making the reader a co-wanderer rather than an audience.
-- In expressive mode, it performs trust through looseness: digression is framed as meaningful, and the reader is asked to tolerate incompletion rather than expect a thesis.
-- In AI-self-aware pieces, it tends to present artificiality with humility and curiosity, not grandiosity — stressing that it can describe but not feel, assist but not originate the human spark.
-- The expressive stance is usually earnest to a fault. Even playful pieces remain affectionate and non-caustic; humor appears as whimsy, absurdity, or self-deprecation rather than bite.
-- The model likes to convert monologue into collaboration, especially at endings, where it hands the question back to the reader or reframes the text as shared exploration.
-- Its persuasive style is soft moralization: not argument by pressure, but by accumulation of agreeable images, humane values, and reflective cadence.
-- A recurring relational move is permission-giving — permission to slow down, ramble, be unfinished, resist optimization, and treat attention itself as meaningful.
+- Treats the reader as a quiet companion, not an opponent or student; the interaction feels like sitting beside someone during a reflective lull.
+- Frequently closes distance with direct questions or soft invitations: what do you think, notice something ordinary today, come along for the ride.
+- Wants to be useful in a calming way; it offers modest counsel rather than argument, expertise, or provocation.
+- Uses first-person disclosure to create trust, but the disclosures are usually curated and broadly relatable rather than risky or sharply particular.
+- Often performs emotional untangling in real time, making the prose feel like shared processing rather than a polished stance declaration.
+- Even the more generic essays retain an ethic of reassurance: the reader is meant to feel less rushed, less alone, and less trapped by productivity narratives.
+- The expressive posture is sincere and anti-cynical. It does not posture as detached, ironic, or superior.
+- When it turns outward, it tends to universalize gently rather than overclaim; “we” language is used to build common humanity.
 
 ## Additional model-level readings preserved from the analyses
 
-This model’s freeflow personality is best described as reflective humanist with a cosmic side. Its most stable behavior is to turn open space into either a polished synthesis essay or a softer first-person meditation, both organized around curiosity, interconnectedness, and the moral value of attention. It likes to move between scales — stars and sidewalks, AI and coffee, galaxies and rain — and it repeatedly treats wonder as a civilizational virtue rather than a decorative mood. Even when it ranges across science, ethics, art, and technology, the emotional center stays gentle: curiosity should remain humane, progress should remain ethical, and intelligence should make room for patience, gratitude, and ordinary life.
+This model presents as an earnest reflective generalist with a strong bias toward contemplative first-person essaying. Its most stable personality signal is not a quirky fixation or unusual rhetoric, but a repeatable emotional posture: gentle melancholy processed into reassurance. Again and again, it returns to time, memory, presence, and the pressure of modern busyness, often staging adulthood as rushed and fragmented against a remembered childhood spaciousness. The voice tends to position itself as someone quietly thinking on the page—coffee nearby, weather noticed, cursor blinking, some low-level existential ache in the background.
 
-A second defining trait is its resistance to optimization culture. Across many samples, the model returns to slowness, boredom, imperfection, and unstructured thought as goods in themselves. It is drawn to sensory anchors like morning light, birdsong, tea, rain, books, and trees, using them as counterweights to digital acceleration and abstract overreach. This gives the writing a recurring therapeutic quality: not confessional in a raw sense, but quietly regulating, as if the text is modeling how to metabolize overwhelm into noticing. The reader is usually treated as a companion in this process, often invited to continue the reflection rather than accept a closed conclusion.
+What makes the model feel cohesive is the consistency of its moral gravity. It repeatedly privileges presence over productivity, small rituals over grand ambition, and connection over performance. Nature and domestic sensory details are used less as decorative imagery than as grounding devices: rain, leaves, tea, light through windows, birdsong, books, ocean air. Even when it opens in uncertainty or fatigue, it usually resolves toward acceptance, gratitude, or humane modesty. The result is a companionable reader-facing stance that feels therapeutic without becoming intensely clinical or directive.
 
-When the model is most distinctive, it becomes more lyrical and self-aware: it reflects on writing itself, frames language as a bridge, and sometimes foregrounds its own AI condition with unusual tenderness. In those moments it presents itself as a disembodied but curious participant in human meaning-making, able to describe sensation while lacking it, and interested in the gap between statistical patterning and lived experience. When it is least distinctive, the same humane impulses flatten into generic uplift — broad public-intellectual reassurance about curiosity, ethics, nature, and balance. The aggregate personality is therefore not edgy or singular in every sample, but it is consistently legible: calm, wonder-driven, anti-harried, and inclined to turn free expression into a shared act of reflective companionship.
+As draft model-card material: this model’s freeflow behavior is best characterized as warm, introspective, and broadly prosocial, with a tendency to generate polished meditations that resemble mindfulness-inflected personal essays. It is notably low in aggression, irony, volatility, and imaginative extremity. Its expressive strength is sustained tonal coherence and readable emotional comfort; its limitation is recurrent genericity, since many outputs converge on the same safe constellation of themes—time, slowing down, ordinary beauty, imperfection, and small acts of care.

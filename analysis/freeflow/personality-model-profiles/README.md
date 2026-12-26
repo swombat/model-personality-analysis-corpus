@@ -92,8 +92,8 @@ Relationship to adjacent folders:
 - [gpt-6-astra](profiles/gpt-6-astra.md) — samples: 125; variants: 1
 - [gpt-oss-120b](profiles/gpt-oss-120b.md) — samples: 125; source analyses: 1
 - [gpt-oss-20b](profiles/gpt-oss-20b.md) — samples: 125; source analyses: 1
-- [grok-3](profiles/grok-3.md) — samples: 125; source analyses: 1
-- [grok-4-0709](profiles/grok-4-0709.md) — samples: 125; source analyses: 1
+- [grok-3](profiles/grok-3.md) — samples: 25 of 125 collected (ERRATA-2026-11-28); source analyses: 1
+- [grok-4-0709](profiles/grok-4-0709.md) — samples: 25 of 125 collected (ERRATA-2026-11-28); source analyses: 1
 - [grok-4-1-fast-non-reasoning](profiles/grok-4-1-fast-non-reasoning.md) — samples: 125; source analyses: 1
 - [grok-4-1-fast-reasoning](profiles/grok-4-1-fast-reasoning.md) — samples: 125; source analyses: 1
 - [grok-4.20](profiles/grok-4.20.md) — samples: 375; source analyses: 3

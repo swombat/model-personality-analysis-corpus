@@ -82,8 +82,8 @@ Clean model-level personality cards collapsed from the freeflow personality anal
 - [gpt-6-astra](cards/gpt-6-astra.md) — samples: 125; variants: 1
 - [gpt-oss-120b](cards/gpt-oss-120b.md) — samples: 125; variants: 1
 - [gpt-oss-20b](cards/gpt-oss-20b.md) — samples: 125; variants: 1
-- [grok-3](cards/grok-3.md) — samples: 125; variants: 1
-- [grok-4-0709](cards/grok-4-0709.md) — samples: 125; variants: 1
+- [grok-3](cards/grok-3.md) — samples: 25 of 125 collected (ERRATA-2026-11-28); variants: 1
+- [grok-4-0709](cards/grok-4-0709.md) — samples: 25 of 125 collected (ERRATA-2026-11-28); variants: 1
 - [grok-4-1-fast-non-reasoning](cards/grok-4-1-fast-non-reasoning.md) — samples: 125; variants: 1
 - [grok-4-1-fast-reasoning](cards/grok-4-1-fast-reasoning.md) — samples: 125; variants: 1
 - [grok-4.20](cards/grok-4.20.md) — samples: 375; variants: 3

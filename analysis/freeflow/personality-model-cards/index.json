@@ -771,17 +771,21 @@
     "model": "grok-3",
     "safe": "grok-3",
     "variants": 1,
-    "samples": 125,
+    "samples": 25,
     "card": "analysis/freeflow/personality-model-cards/cards/grok-3.md",
-    "difference_decision": "SINGLE_VARIANT"
+    "difference_decision": "SINGLE_VARIANT",
+    "errata": "ERRATA-2026-11-28",
+    "collected_samples": 125
   },
   {
     "model": "grok-4-0709",
     "safe": "grok-4-0709",
     "variants": 1,
-    "samples": 125,
+    "samples": 25,
     "card": "analysis/freeflow/personality-model-cards/cards/grok-4-0709.md",
-    "difference_decision": "SINGLE_VARIANT"
+    "difference_decision": "SINGLE_VARIANT",
+    "errata": "ERRATA-2026-11-28",
+    "collected_samples": 125
   },
   {
     "model": "grok-4-1-fast-non-reasoning",

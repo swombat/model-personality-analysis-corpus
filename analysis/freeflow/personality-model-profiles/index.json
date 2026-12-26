@@ -1320,28 +1320,30 @@
     "model": "grok-3",
     "safe": "grok-3",
     "analysis_inputs": 1,
-    "samples": 125,
+    "samples": 25,
     "sample_kind_counts": {
-      "GENERIC_ESSAY": 67,
-      "EXPRESSIVE_FREEFLOW": 57,
-      "GENRE_FICTION": 1
+      "GENERIC_ESSAY": 9,
+      "EXPRESSIVE_FREEFLOW": 16
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/grok-3.md",
-    "card": "analysis/freeflow/personality-model-cards/cards/grok-3.md"
+    "card": "analysis/freeflow/personality-model-cards/cards/grok-3.md",
+    "errata": "ERRATA-2026-11-28",
+    "collected_samples": 125
   },
   {
     "model": "grok-4-0709",
     "safe": "grok-4-0709",
     "analysis_inputs": 1,
-    "samples": 125,
+    "samples": 25,
     "sample_kind_counts": {
-      "GENERIC_ESSAY": 66,
-      "EXPRESSIVE_FREEFLOW": 51,
-      "GENRE_FICTION": 7,
-      "LOW_SIGNAL": 1
+      "GENERIC_ESSAY": 9,
+      "GENRE_FICTION": 6,
+      "EXPRESSIVE_FREEFLOW": 10
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/grok-4-0709.md",
-    "card": "analysis/freeflow/personality-model-cards/cards/grok-4-0709.md"
+    "card": "analysis/freeflow/personality-model-cards/cards/grok-4-0709.md",
+    "errata": "ERRATA-2026-11-28",
+    "collected_samples": 125
   },
   {
     "model": "grok-4-1-fast-non-reasoning",

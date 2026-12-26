@@ -1,28 +1,36 @@
 {
   "cell": "grok-4-16k",
   "safe_cell": "grok-4-16k",
-  "samples": 125,
+  "samples": 25,
   "sample_kind_counts": {
-    "GENERIC_ESSAY": 66,
-    "EXPRESSIVE_FREEFLOW": 51,
-    "GENRE_FICTION": 7,
-    "LOW_SIGNAL": 1
+    "GENERIC_ESSAY": 9,
+    "GENRE_FICTION": 6,
+    "EXPRESSIVE_FREEFLOW": 10
   },
   "confidence_counts": {
-    "Medium": 86,
-    "High": 11,
-    "Low": 28
+    "Medium": 23,
+    "Low": 1,
+    "High": 1
   },
   "condition_counts": {
-    "LONG": 25,
-    "MID": 25,
-    "OPEN": 25,
-    "SHORT": 25,
-    "VARY": 25
+    "LONG": 5,
+    "MID": 5,
+    "OPEN": 5,
+    "SHORT": 5,
+    "VARY": 5
   },
   "source_models": [
     "grok-4-0709"
   ],
   "packet": "analysis/freeflow/personality-aggregates/grok-4-16k/packet.md",
-  "aggregate": "analysis/freeflow/personality-aggregates/grok-4-16k/aggregate.md"
+  "aggregate": "analysis/freeflow/personality-aggregates/grok-4-16k/aggregate.md",
+  "errata": {
+    "id": "ERRATA-2026-11-28",
+    "collected_samples": 125,
+    "eligible_samples": 25,
+    "eligible_selector": "*_1.json through *_5.json",
+    "returned_model": "grok-4-0709",
+    "excluded_returned_model": "grok-4.3",
+    "disclosure": "Based on the 25 freeflow samples collected on 23 April 2026 that the xAI API returned as `grok-4-0709`. The other 100 samples in this collection were answered by `grok-4.3` and are excluded (ERRATA-2026-11-28)."
+  }
 }
