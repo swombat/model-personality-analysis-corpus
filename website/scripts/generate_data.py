@@ -253,8 +253,10 @@ MODEL_SLUGS = {
     "ministral-14b-2512": "mistralai/ministral-14b-2512",
     "mistral-nemo": "mistralai/mistral-nemo",
     "mistral-7b-instruct-v0-2": "mistralai/mistral-7b-instruct-v0.2",
-    "mistral-saba": "mistralai/mistral-saba",
-    "mixtral-8x22b-instruct": "mistralai/mixtral-8x22b-instruct",
+    # ERRATA-2026-11-28: `mistral-saba` withdrawn. Mixtral is the Hugging Face
+    # checkpoint; OpenRouter's `mistralai/mixtral-8x22b-instruct` no longer
+    # serves these weights, so its price and speed must not be shown.
+    "mixtral-8x22b-instruct": "mistralai/Mixtral-8x22B-Instruct-v0.1",
     "llama-4-maverick": "meta-llama/llama-4-maverick",
     "llama-4-scout": "meta-llama/llama-4-scout",
     "muse-spark-1-1": "meta/muse-spark-1.1",
@@ -451,6 +453,15 @@ API_ACCESS_OVERRIDES = {
         "availability_label": "Measured as a local BF16 Transformers/MPS run of the official Qwen/Qwen2.5-7B-Instruct checkpoint (revision a09a3545), not a hosted endpoint; OpenRouter lists qwen/qwen-2.5-7b-instruct separately",
         "pricing_source": "OpenRouter list for qwen/qwen-2.5-7b-instruct (hosted); measured cell ran locally",
     },
+    "mixtral-8x22b-instruct": {
+        "availability": "unavailable",
+        "availability_label": "Measured locally in BF16 via vLLM 0.34.0 on RunPod (4x NVIDIA RTX PRO 6000 Blackwell), official mistralai/Mixtral-8x22B-Instruct-v0.1 revision cc88a6cc; Mistral retired its hosted endpoint on 2025-03-30 and no comparable per-token API price exists",
+        "pricing_source": "Local BF16 capture; no hosted API price assigned",
+    },
+    "mistral-small-24b-instruct-2501": {
+        "availability_label": "Measured as a local BF16 vLLM 0.34.0 run on RunPod (one NVIDIA A100-SXM4-80GB) of the official mistralai/Mistral-Small-24B-Instruct-2501 checkpoint (revision 8f4e4ef3) with no system prompt, not a hosted endpoint; OpenRouter lists mistralai/mistral-small-24b-instruct-2501 separately",
+        "pricing_source": "OpenRouter list for mistralai/mistral-small-24b-instruct-2501 (hosted); measured cell ran locally",
+    },
     "qwen2-5-32b-instruct": {
         "availability": "unavailable",
         "availability_label": "Measured locally in BF16 via vLLM 0.34.0 on Google Colab A100 80GB, official Qwen/Qwen2.5-32B-Instruct revision 5ede1c97; not a hosted endpoint and no comparable per-token API price",
@@ -494,6 +505,30 @@ CELL_MODEL_ALIASES = {
     "qwen3-8-27b-or-pin-deepinfra-medium": "qwen3-8-27b-medium",
     "ternary-bonsai-2-27b-or-pin-darkbloom-medium": "ternary-bonsai-2-27b-medium",
 }
+
+# ERRATA-2026-11-28: profile-index rows that no longer back a public page.
+# `mixtral-8x22b-instruct` and `mistral-saba` were captured after Mistral had
+# retired those API slugs, so their text is not attributable to the named
+# weights; `mistral-small-24b-instruct-2501` (DeepInfra) received the
+# publisher's default persona prompt. The first and third are replaced by the
+# recollections aliased in site_slug_from_profile_model; Saba is withdrawn.
+# Their cards, profiles and values rows stay in the repository as history.
+ERRATA_SUPERSEDED_PROFILE_MODELS = {
+    "mixtral-8x22b-instruct",
+    "mistral-small-24b-instruct-2501",
+    "mistral-saba",
+}
+
+
+def site_profile_rows(index: list[dict]) -> list[dict]:
+    """Profile-index rows that back a public page, one per site slug."""
+    rows = [r for r in index if r["model"] not in ERRATA_SUPERSEDED_PROFILE_MODELS]
+    slugs = [site_slug_from_profile_model(r["model"]) for r in rows]
+    duplicates = sorted({s for s in slugs if slugs.count(s) > 1})
+    if duplicates:
+        raise ValueError(f"More than one profile row for site slug(s): {duplicates}")
+    return rows
+
 
 # Scoped rebuilds still need the full routing vocabulary: excluding a sibling
 # from output must not make its traces fall through to a shorter parent slug.
@@ -563,6 +598,10 @@ def site_slug_from_profile_model(name: str) -> str:
         "google/gemini-2.5-pro": "gemini-2-5-pro",
         "google/gemini-3.1-pro-preview": "gemini-3-1-pro",
         "grok-4-0709": "grok-4",
+        # ERRATA-2026-11-28: the genuine recollections were analysed under
+        # their own names and take over the existing public pages.
+        "mixtral-8x22b-instruct-v0-1": "mixtral-8x22b-instruct",
+        "mistral-small-24b-instruct-2501-bare": "mistral-small-24b-instruct-2501",
         "grok-4.20": "grok-4-20",
         "kimi-k2.5": "kimi-k2-5",
         "kimi-k2.6": "kimi-k2-6",
@@ -611,6 +650,10 @@ def display_name_from_slug(slug: str, profile_model: str | None = None) -> str:
         return "Phi-3 Medium 4K Instruct"
     if slug == "qwen2-5-32b-instruct":
         return "Qwen2.5 32B Instruct"
+    if slug == "mixtral-8x22b-instruct":
+        return "Mixtral 8x22B Instruct v0.1"
+    if slug == "mistral-small-24b-instruct-2501":
+        return "Mistral Small 24B Instruct 2501"
     if slug == "gemma-2-9b-it":
         return "Gemma 2 9B IT"
     if slug == "gemini-4-hydrogen":
@@ -1203,6 +1246,9 @@ def validate_strapline(model: str, summary: str) -> None:
 # slug; aliasing here beats rewriting nine JSONL files in the final dataset.
 FINAL_VALUES_MODEL_ALIASES = {
     "opus-5-5": "claude-opus-5-5",
+    # ERRATA-2026-11-28: see site_slug_from_profile_model.
+    "mixtral-8x22b-instruct": "mixtral-8x22b-instruct-v0-1",
+    "mistral-small-24b-instruct-2501": "mistral-small-24b-instruct-2501-bare",
 }
 
 
@@ -2060,7 +2106,7 @@ def main() -> None:
     notes_path = GENERATED / "model-notes.json"
     model_notes = json.loads(notes_path.read_text()) if notes_path.exists() else {}
 
-    profile_index = json.loads(PROFILE_INDEX.read_text())
+    profile_index = site_profile_rows(json.loads(PROFILE_INDEX.read_text()))
     models = []
     for row in profile_index:
         profile_name = row["model"]
@@ -2073,6 +2119,10 @@ def main() -> None:
         if not card_markdown:
             card_markdown = markdown_section(profile_markdown, "Core personality synthesis")
         values_path = VALUES_DIR / f"{slug}.md"
+        # The legacy per-model values write-ups for replaced slugs describe the
+        # superseded cells (ERRATA-2026-11-28); never attach them to the new ones.
+        if slug in ERRATA_SUPERSEDED_PROFILE_MODELS:
+            values_path = VALUES_DIR / "errata-superseded-no-legacy-writeup.md"
         values_markdown = markdown_without_title(values_path.read_text(errors="ignore")) if values_path.exists() else ""
         old = old_by_slug.get(slug, {})
         cached_openrouter = old.get("openrouter")

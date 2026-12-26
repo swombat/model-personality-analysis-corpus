@@ -26,9 +26,10 @@ VALUES_ANALYSIS_PENDING = set()
 def main(targets):
     assert targets, "name at least one site slug"
     original = json.loads((g.GENERATED / "models.json").read_text())
-    index = json.loads(g.PROFILE_INDEX.read_text())
+    full_index = json.loads(g.PROFILE_INDEX.read_text())
+    index = g.site_profile_rows(full_index)
     g.SAMPLE_ROUTING_MODELS = sorted(
-        {g.site_slug_from_profile_model(r["model"]) for r in index}
+        {g.site_slug_from_profile_model(r["model"]) for r in full_index}
         | set(g.CELL_MODEL_ALIASES.values())
     )
     rows = [r for r in index if g.site_slug_from_profile_model(r["model"]) in targets]

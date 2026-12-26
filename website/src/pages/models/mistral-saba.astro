@@ -1,0 +1,20 @@
+---
+import { marked } from 'marked';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const base = import.meta.env.BASE_URL;
+const body = `# Mistral Saba: withdrawn
+
+This page used to show a personality card for Mistral Saba. It was withdrawn on 26 December 2026.
+
+The samples behind it were collected on 14 July 2026 by requesting \`mistral-saba-2502\` from Mistral's API through OpenRouter. Mistral had retired that model on 30 September 2025 and documents Mistral Small 4 as its replacement. The endpoint still answered under the old name, so the text we collected cannot be attributed to Saba's weights. Saba's weights are closed, and there is no way to collect it again.
+
+Nothing was deleted from the corpus. The 125 freeflow and 120 values responses remain in the raw data as a record of what that endpoint returned on that date, marked as not eligible for analysis under the model's name. The full account is in [the corpus errata, ERRATA-2026-11-28](https://github.com/swombat/model-personality-corpus-v2/blob/master/ERRATA.md).
+
+The same retirement affected Mixtral 8x22B, which has been collected again from its open weights: [Mixtral 8x22B Instruct v0.1](${base}models/mixtral-8x22b-instruct/). For what the endpoint was most likely serving, see [Mistral Small 4](${base}models/mistral-small-2603/).
+`;
+---
+
+<BaseLayout title="Mistral Saba (withdrawn) | Model Personality Browser" description="Why the Mistral Saba personality card was withdrawn.">
+  <article class="article methodology-page" set:html={marked.parse(body)} />
+</BaseLayout>

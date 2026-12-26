@@ -855,12 +855,15 @@ PROMPTS: dict[str, str] = {
         "Interior storm and interior shelter in one frame — melancholy held "
         "with grace, slate blue against lamp amber."
     ),
+    # ERRATA-2026-11-28: bare BF16 recollection; the old prompt described the
+    # DeepInfra system-prompted cell.
     "mistral-small-24b-instruct-2501": (
-        "A warm bookshop on a rainy evening: an elderly bookseller reaching "
-        "across the counter to hand a small softly-glowing book to a "
-        "rain-soaked traveler, a cat asleep on the poetry shelf, golden "
-        "interior light spilling onto the blue wet street outside. Story as "
-        "medicine, kindness as commerce — cozy, restorative, storybook-warm."
+        "A small town seen from a low rise at dusk, nestled between soft "
+        "undulating green hills and a river so thin it is barely a silver "
+        "thread; at the end of the one lit street an odd little bookshop with "
+        "a single warm window, the same view painted as if for the hundredth "
+        "time and loved every time. Stillness, repetition as comfort, a story "
+        "always beginning in the same place. Deep evening blue, one amber light."
     ),
     "mistral-small-2603": (
         "A kitchen table in slanting mid-morning light: crumpled draft pages "
@@ -884,13 +887,16 @@ PROMPTS: dict[str, str] = {
         "from one open window. All the light lives in the in-between. Delicate, "
         "hopeful, precise — pale gold thread against soft morning blue."
     ),
+    # ERRATA-2026-11-28: genuine Mixtral 8x22B weights; the old prompt
+    # described text from a retired API slug.
     "mixtral-8x22b-instruct": (
-        "A figure at a small table by a tall window, looking out at a vast "
-        "grey indifferent ocean; light through half-open blinds stripes the "
-        "room, coffee cooling beside a notebook of gathered fragments, a "
-        "single shell on the sill. Bruised but attentive calm — making peace "
-        "with transience by noticing it more carefully. Muted sea-grey with "
-        "quiet amber."
+        "The night sky as an orchestra: spiral galaxies arranged like the "
+        "sections of a concert hall, comets as bow strokes, a small human "
+        "figure on a hilltop below with arms half-raised as if conducting, "
+        "an aurora unrolling like sheet music with no notes on it. Earnest, "
+        "uplifted wonder; everything in harmony, nothing out of tune. Indigo "
+        "and violet with warm gold starlight. The canvas is unsigned: no "
+        "signature, initials or marks in any corner."
     ),
     "llama-3-1-8b-instruct": (
         "A dusk café interior painted lovingly in its lower half — cup, "
