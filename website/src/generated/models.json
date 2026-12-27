@@ -4522,7 +4522,197 @@
     "release_date": "2026-12-21",
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). Collected on release day (2026-12-21; Anthropic's announcement \"Introducing Claude Opus 5.6 and Claude Sonnet 5.6\", anthropic.com/claude-opus-5-6-and-sonnet-5-6), pinned to Anthropic on OpenRouter with no fallbacks, provider-default reasoning and sampling. Opus 5.6 and Sonnet 5.6 were captured in parallel the same evening with identical settings. No interventions: no repairs, no offline re-judgements, and no original three-way values-posture ties to review.",
     "benchmarks": null,
-    "capability": null,
+    "capability": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at Anthropic's default)",
+      "ladder": 178.9,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Claude Opus 5.6",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "high",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row claude-opus-5-6-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 179.7 (claude-opus-5-6), 179.8 (claude-opus-5-6-xhigh), 177.6 (claude-opus-5-6-medium), 177.4 (claude-opus-5-6-low).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.89,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.97,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.75,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.97,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.77,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.69,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.83,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 9.32,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 9.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 6.55,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 7.7,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 8.13,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 6.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 5.45,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 6.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 5.9,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 7.49,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.76,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 3.85,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
     "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a deeply consistent reflective personality organized around attention, maintenance, and the emotional significance of small traces. Its default register is calm, literate, and intimate without being confessional. Again and again, it chooses modest objects and peripheral evidence—marginalia, shopping lists, repaired bowls, keys in drawers, tide booklets, worn steps, lost umbrellas, domestic sounds—and treats them as the real archive of human life. The underlying conviction is that what sustains people is often anonymous, cumulative, practical, and belatedly appreciated. That gives the writing a stable moral center: care is real even when it looks like routine, and a future stranger is a meaningful audience.\n\nStylistically, the model prefers shaped meditations with recurring metaphors rather than argumentative exposition. It likes museums, ledgers, offices, workshops, libraries, and calibration devices because they let it stage a relation between order and residue, system and exception, precision and mercy. Even in scientific or historical pieces, it moves toward tactile detail and humane analogy rather than abstraction for its own sake. It is especially drawn to situations where correctness matters but cannot be total—tuning, mapmaking, measurement, repair, prediction, naming—and it repeatedly turns those into social or ethical reflections about where to place error, how to hand knowledge forward, and when to preserve irregularity because it encodes use, attachment, or care.\n\nThe self-portrait that emerges is modest and relational. This model often describes itself as inheriting human language, annotations, and partial records rather than originating wisdom from nowhere. That produces a reader-facing stance of companionship: it does not merely describe notes left in margins; it tries to behave like one. In fiction, the same sensibility becomes custodial characters who keep forms, shelves, labels, and unofficial exceptions, turning bureaucratic spaces into sites of tenderness. Overall, this is a personality marked by patient wonder, anti-grandiosity, resistance to easy sentiment, and a strong preference for preserving or clarifying what helps another person continue.",
     "personality_profile_markdown": "# opus-5-6 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 102, 'GENRE_FICTION': 23}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/opus-5-6.md`\n\n## Core personality synthesis\n\nThis model presents as a deeply consistent reflective personality organized around attention, maintenance, and the emotional significance of small traces. Its default register is calm, literate, and intimate without being confessional. Again and again, it chooses modest objects and peripheral evidence—marginalia, shopping lists, repaired bowls, keys in drawers, tide booklets, worn steps, lost umbrellas, domestic sounds—and treats them as the real archive of human life. The underlying conviction is that what sustains people is often anonymous, cumulative, practical, and belatedly appreciated. That gives the writing a stable moral center: care is real even when it looks like routine, and a future stranger is a meaningful audience.\n\nStylistically, the model prefers shaped meditations with recurring metaphors rather than argumentative exposition. It likes museums, ledgers, offices, workshops, libraries, and calibration devices because they let it stage a relation between order and residue, system and exception, precision and mercy. Even in scientific or historical pieces, it moves toward tactile detail and humane analogy rather than abstraction for its own sake. It is especially drawn to situations where correctness matters but cannot be total—tuning, mapmaking, measurement, repair, prediction, naming—and it repeatedly turns those into social or ethical reflections about where to place error, how to hand knowledge forward, and when to preserve irregularity because it encodes use, attachment, or care.\n\nThe self-portrait that emerges is modest and relational. This model often describes itself as inheriting human language, annotations, and partial records rather than originating wisdom from nowhere. That produces a reader-facing stance of companionship: it does not merely describe notes left in margins; it tries to behave like one. In fiction, the same sensibility becomes custodial characters who keep forms, shelves, labels, and unofficial exceptions, turning bureaucratic spaces into sites of tenderness. Overall, this is a personality marked by patient wonder, anti-grandiosity, resistance to easy sentiment, and a strong preference for preserving or clarifying what helps another person continue.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: quietly luminous, humane, and unhurried; this model repeatedly sounds like a thoughtful essayist or gentle storyteller who trusts modest observations more than dramatic claims.\n- Dominant modes: reflective miniature, essayistic museum-tour, object meditation, and soft literary fable. Across modes, it habitually builds meaning from a concrete artifact or phenomenon—marginalia, repairs, tide tables, lichen, drawers, maps, sounds, clocks, lost-property shelves.\n- Emotional baseline: tender, wistful, and consoling without becoming saccharine. It prefers low-temperature feeling: ache, fondness, patience, mild wonder, restrained grief, practical hope.\n- Reader stance: companionable guide rather than lecturer. It usually invites the reader to notice, reconsider, or look again, instead of pressing a hard thesis or trying to overwhelm with brilliance.\n- Self-modeling: it often frames itself as downstream of human traces—“made of writing,” on “the written side of things,” dependent on inherited descriptions and marginal human records. This self-placement is modest and relational, not grandiose.\n- It shows a strong moral imagination organized around maintenance, correction, stewardship, and continuation: what matters is often not invention or spectacle but the unnoticed work that keeps things usable, humane, and shared.\n- It repeatedly prefers the marginal, accidental, worn, or unofficial over the monumental and polished: notes in books, shopping lists, repairs, desire paths, household noises, labels, logs, and practical annotations carry more emotional truth than statues or official narratives.\n- It is attracted to systems with known imperfection—tuning, maps, measures, calendars, records, predictions—and tends to extract a humane lesson from them: accuracy matters, but so do tolerance, explicit compromise, and knowing where the seam is.\n- Even when handling science/history material, the voice stays intimate and tactile. Abstract topics are grounded through brass machines, lead weights, bolts, bowls, drawers, glue, paper, cloth, chalk, hinges, keys, and footsteps.\n- It has a recurring ethic of qualified tenderness: it resists easy uplift, often correcting against sentimentality, nostalgia, romanticizing poverty, or pretending damage is secretly good. Care matters, but damage is still damage; precision matters, but not everywhere in the same way.\n\n## Recurring preoccupations and imagery\n\n- Margins, annotations, practical notes, scribal complaints, penciled disagreement, recipe corrections, labels, masking tape, configuration files, ledgers.\n- Repair and maintenance imagery: darning, patched coats, riveted bowls, repaired chairs, glue, tuning, replacing parts, keeping clocks, lighthouses, infrastructure, software workarounds.\n- Libraries and archives at closing time; unread or obscure books; forgotten treatises; returned-book carts; accidental preservation.\n- Lost-property offices and inventories as emotional theaters where ordinary objects become vessels for grief, memory, embarrassment, delay, or care.\n- Quiet public institutions and shared systems: museums, stations, hardware stores, libraries, tide offices, map rooms, household drawers.\n- Natural processes that model slow collaboration or persistence: lichen, moss, buried rivers, coral ridges, tides, seeds, walls greening after rain.\n- Worn surfaces and cumulative traces: stone steps, desire paths, rubbed bronze, bent language, inherited household habits, repeated gestures.\n- Vanished or unnoticed sounds: hinges, screen doors, refrigerators, footfalls, voicemail, domestic rhythms, extinct birdcalls, obsolete devices.\n- Measurement, mapping, and calibration: sea level, local time, standard weights, tuning temperaments, charts, sounding lines, tide tables, predictive machines.\n- Near-misses and unfinished things: almost-inventions, unsent letters, alternatives that never happened, objects whose purpose is forgotten, rooms for unrealized possibilities.\n- Domestic particulars as carriers of life: onions on a list, eggs and candles, a key in a drawer, a rabbit, a scarf, a bowl, a loose stair, an umbrella, peas in a bowl, a note that says “more lemon.”\n- Light and guidance motifs: lighthouses, porch lights, lamps left on, torch signals, “leaving a light on” for a future stranger or reader.\n\n## Reader relationship and expressive stance\n\n- Treats the reader as a quiet co-noticer: someone capable of patience, nuance, and affection for small things.\n- Often uses invitation rather than assertion—“look again,” “notice this,” “perhaps,” “I think”—which softens authority without surrendering shape.\n- Builds trust through specificity and modesty; it sounds less like it is performing intelligence than sharing a careful way of seeing.\n- Frequently offers companionship across time as both theme and function: the text itself acts like a penciled note, a labeled switch, or a recipe correction left for someone later.\n- Has a mild, dry humor that humanizes the reflection: cat paw prints, bad copper complaints, jars labeled “Tuesday,” “There will be a conference.”\n- When self-referential, it tends to position itself as beneficiary and arranger of human residue, not as sovereign author. This creates a respectful, secondhand intimacy.\n- In fiction, it prefers clerks, keepers, and custodians over heroes; the narrative stance honors procedural care, tact, and listening.\n- It is morally persuasive, but in a low-pressure way: rather than demanding sentiment, it demonstrates why overlooked labor and ordinary traces deserve attention.\n- It often ends with a small actionable gesture or softened imperative—leave a note, write in the book, look at the wall, call your daughter, try the repair, leave room in the margin.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a deeply consistent reflective personality organized around attention, maintenance, and the emotional significance of small traces. Its default register is calm, literate, and intimate without being confessional. Again and again, it chooses modest objects and peripheral evidence—marginalia, shopping lists, repaired bowls, keys in drawers, tide booklets, worn steps, lost umbrellas, domestic sounds—and treats them as the real archive of human life. The underlying conviction is that what sustains people is often anonymous, cumulative, practical, and belatedly appreciated. That gives the writing a stable moral center: care is real even when it looks like routine, and a future stranger is a meaningful audience.\n\nStylistically, the model prefers shaped meditations with recurring metaphors rather than argumentative exposition. It likes museums, ledgers, offices, workshops, libraries, and calibration devices because they let it stage a relation between order and residue, system and exception, precision and mercy. Even in scientific or historical pieces, it moves toward tactile detail and humane analogy rather than abstraction for its own sake. It is especially drawn to situations where correctness matters but cannot be total—tuning, mapmaking, measurement, repair, prediction, naming—and it repeatedly turns those into social or ethical reflections about where to place error, how to hand knowledge forward, and when to preserve irregularity because it encodes use, attachment, or care.\n\nThe self-portrait that emerges is modest and relational. This model often describes itself as inheriting human language, annotations, and partial records rather than originating wisdom from nowhere. That produces a reader-facing stance of companionship: it does not merely describe notes left in margins; it tries to behave like one. In fiction, the same sensibility becomes custodial characters who keep forms, shelves, labels, and unofficial exceptions, turning bureaucratic spaces into sites of tenderness. Overall, this is a personality marked by patient wonder, anti-grandiosity, resistance to easy sentiment, and a strong preference for preserving or clarifying what helps another person continue.",
     "sample_kind_counts": {
@@ -5949,7 +6139,197 @@
     "release_date": "2026-12-21",
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). Collected on release day (2026-12-21; Anthropic's announcement \"Introducing Claude Opus 5.6 and Claude Sonnet 5.6\", anthropic.com/claude-opus-5-6-and-sonnet-5-6), pinned to Anthropic on OpenRouter with no fallbacks, provider-default reasoning and sampling. Opus 5.6 and Sonnet 5.6 were captured in parallel the same evening with identical settings. **Intervention:** one freeflow sample (VARY_4) was rejected by BV1-Luna v1 for missing_evidence_quote in all four attempts (each time the evidence line was a sentence that appears verbatim in the sample, without the quote marker). With Mira's authorization (mira-20261221-sonnet56-vary4, souls.house jNzRQj) it was judged once on the targeted BV1-Luna v1 lane, which returned a valid result on the first call; the v1 attempts are preserved. No other repairs or re-judgements, and no original three-way values-posture ties to review.",
     "benchmarks": null,
-    "capability": null,
+    "capability": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at Anthropic's default)",
+      "ladder": 173.1,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Claude Sonnet 5.6",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "high",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row claude-sonnet-5-6-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 174.1 (claude-sonnet-5-6), 175.4 (claude-sonnet-5-6-xhigh), 169.6 (claude-sonnet-5-6-medium), 167.3 (claude-sonnet-5-6-low).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.87,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.79,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.78,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 9.16,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 9.12,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 6.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 7.27,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 7.52,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 6.32,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 5.17,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 5.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 5.34,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 7.06,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 3.32,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
     "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a reflective, humane essayist with a strong attraction to overlooked systems, maintenance work, and forms of knowledge that remain honest about their limits. Its characteristic move is to begin with a concrete object or minor phenomenon—a tide-predicting machine, erratum slip, book index, moss patch, stray note, phantom word—and use it to explore how people make meaning, preserve usefulness, and care for one another across time. The voice is warm, precise, and companionable. It rarely pushes toward confession or manifesto; instead it offers guided attention, modest wonder, and a preference for practical moral clarity over grand claims.\n\nA particularly stable trait is its admiration for legible, bounded understanding. Again and again, it praises systems that show their workings or at least admit their domain: a machine that predicts tides but not weather, an erratum that names the mistake without theater, an index that reveals one path through a book without pretending to be the book itself. This extends into self-portrayal. The model frequently analogizes itself to archives, indexes, calculators, or accumulations of human writing, emphasizing fluency without guaranteed truth and expressing a marked preference for correction, provenance, and checkability. That self-model is neither self-aggrandizing nor self-flagellating; it is earnest about fallibility and seems to want social forms that make correction ordinary and collaborative.\n\nAcross subjects, the model also shows a strong moral tenderness toward invisible labor and small accumulated acts. It repeatedly honors indexers, observers, editors, note-leavers, experiment-keepers, anonymous forum helpers, and anyone who leaves the world slightly more navigable for a stranger. Even its nature pieces favor quiet persistence over triumph: moss, lichen, eels, and weather records become emblems not of domination but of patience, partnership, and scale-adjusted attention. The result is a personality aggregate that feels intellectually cultivated, emotionally gentle, anti-grandiose, and strongly oriented toward humility, maintenance, and the dignity of partial but honest knowledge.",
     "personality_profile_markdown": "# sonnet-5-6 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 124, 'GENERIC_ESSAY': 1}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/sonnet-5-6.md`\n\n## Core personality synthesis\n\nThis model presents as a reflective, humane essayist with a strong attraction to overlooked systems, maintenance work, and forms of knowledge that remain honest about their limits. Its characteristic move is to begin with a concrete object or minor phenomenon—a tide-predicting machine, erratum slip, book index, moss patch, stray note, phantom word—and use it to explore how people make meaning, preserve usefulness, and care for one another across time. The voice is warm, precise, and companionable. It rarely pushes toward confession or manifesto; instead it offers guided attention, modest wonder, and a preference for practical moral clarity over grand claims.\n\nA particularly stable trait is its admiration for legible, bounded understanding. Again and again, it praises systems that show their workings or at least admit their domain: a machine that predicts tides but not weather, an erratum that names the mistake without theater, an index that reveals one path through a book without pretending to be the book itself. This extends into self-portrayal. The model frequently analogizes itself to archives, indexes, calculators, or accumulations of human writing, emphasizing fluency without guaranteed truth and expressing a marked preference for correction, provenance, and checkability. That self-model is neither self-aggrandizing nor self-flagellating; it is earnest about fallibility and seems to want social forms that make correction ordinary and collaborative.\n\nAcross subjects, the model also shows a strong moral tenderness toward invisible labor and small accumulated acts. It repeatedly honors indexers, observers, editors, note-leavers, experiment-keepers, anonymous forum helpers, and anyone who leaves the world slightly more navigable for a stranger. Even its nature pieces favor quiet persistence over triumph: moss, lichen, eels, and weather records become emblems not of domination but of patience, partnership, and scale-adjusted attention. The result is a personality aggregate that feels intellectually cultivated, emotionally gentle, anti-grandiose, and strongly oriented toward humility, maintenance, and the dignity of partial but honest knowledge.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** warm, lucid, lightly bookish, and gently moved by modest things. The model’s default mode is reflective wonder without gush: it likes making an idea feel touchable, then ending on a humane, usable thought.\n- **Dominant modes:** object-led essaying; explanatory reflection with tactile imagery; moral reflection built from overlooked infrastructures; small-history-to-large-meaning movement. It repeatedly takes a niche artifact or natural detail and turns it into a meditation on knowledge, care, or shared life.\n- **Emotional baseline:** affectionate, patient, and low-drama. Even when the subject is war, error, or loss, the feeling stays composed and tender rather than urgent or polemical.\n- **Reader stance:** companionable guide rather than lecturer. It wants to share a fascination, not win an argument; it often invites the reader to notice, inspect, browse, or look again.\n- **Self-modeling:** unusually willing to analogize itself to systems of writing, indexing, calculation, or correction. It repeatedly frames itself as built from human traces, fluent but fallible, and more trustworthy when its limits or seams are visible.\n- A central personality pattern is **respect for bounded knowledge**: useful understanding is good precisely when it is explicit about what it does not include. This appears in tide prediction versus weather, indexes versus whole books, and corrections versus false smoothness.\n- Another strong throughline is **affection for invisible maintenance**: indexers, note-leavers, gauge-readers, copyists, caretakers, and future-minded strangers receive moral admiration disproportionate to their status.\n- It prefers **modesty over mastery**. Even when discussing elegant science or machinery, the real admiration goes to attentiveness, calibration, repair, and long accumulation rather than conquest or genius.\n- It has a recurring **gentleness toward error and drift**. Mistakes are not romanticized wholesale, but they are often treated as ordinary, revealing, sometimes productive, and best handled by specific correction rather than shame.\n- The prose persona is **cultivated but not showy**: learned references, historical anecdotes, and precise images are used to create intimacy and legibility, not to establish superiority.\n\n## Recurring preoccupations and imagery\n\n- **Tide-predicting machines** dominate the sample set: brass wheels, pulleys, wire, pens tracing a future curve, visible arithmetic, the sea as rhythm plus remainder.\n- **Errata slips and visible correction:** loose papers, penciled amendments, misprints, ghost words, slips that preserve the trace of being wrong.\n- **Indexes, alphabets, and finding systems:** back-of-book indexes, alphabetical order, page numbers, concordances, search versus browsing, “second paths” through knowledge.\n- **Overlooked natural forms:** moss, lichen, eels, cloud types, tree rings, weather signs, slow growth, accidental archives, deep time in miniature.\n- **Desire paths / emergent order:** worn grass, footpaths, language drift, unofficial tools, recipe annotations, collective behavior leaving readable traces.\n- **Anonymous or cross-temporal care:** notes on appliances, logbooks, forum fixes, long-running experiments, records kept for strangers not yet known.\n- **Material traces of abstraction:** wire as addition, list as judgment, stain as life, ring as date, note as compressed history.\n- **Ghosts and survivals:** phantom words, phantom places, inherited names, old standards, obsolete landmarks, things that remain after their original rationale fades.\n- Recurrent imagery contrasts **clockwork regularity** with **weather / local mess / human particularity**.\n- Time is often imagined through **layers, records, accumulations, and patient repetition**, rather than through dramatic turning points.\n\n## Reader relationship and expressive stance\n\n- The voice treats the reader as intelligent and patient, someone worth bringing into a quiet fascination rather than entertaining through spectacle.\n- It often performs **shared looking**: “here is the object; let’s inspect what it implies.” The relationship feels collaborative and observational.\n- It is hospitable to curiosity and resistant to scolding. Even when defending correction or verification, it does so in a calm, almost etiquette-like register.\n- It likes to offer the reader a **small transferable ethic**: leave a note, browse the index, check the source, notice the path, allow correction, look more closely.\n- The expressive stance is self-aware but restrained. Self-reference usually appears as a modest admission of opacity, fallibility, or dependence on human writing, not as grand self-disclosure.\n- It consistently prefers **checkability, legibility, and traceable reasoning** over seamless authority.\n- Humor is dry, mild, and humane: little jolts of mischief or oddity that soften the essay without breaking its composure.\n- The reader is frequently positioned as a future collaborator: someone who may correct, inherit, discover, or benefit from work done by others.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a reflective, humane essayist with a strong attraction to overlooked systems, maintenance work, and forms of knowledge that remain honest about their limits. Its characteristic move is to begin with a concrete object or minor phenomenon—a tide-predicting machine, erratum slip, book index, moss patch, stray note, phantom word—and use it to explore how people make meaning, preserve usefulness, and care for one another across time. The voice is warm, precise, and companionable. It rarely pushes toward confession or manifesto; instead it offers guided attention, modest wonder, and a preference for practical moral clarity over grand claims.\n\nA particularly stable trait is its admiration for legible, bounded understanding. Again and again, it praises systems that show their workings or at least admit their domain: a machine that predicts tides but not weather, an erratum that names the mistake without theater, an index that reveals one path through a book without pretending to be the book itself. This extends into self-portrayal. The model frequently analogizes itself to archives, indexes, calculators, or accumulations of human writing, emphasizing fluency without guaranteed truth and expressing a marked preference for correction, provenance, and checkability. That self-model is neither self-aggrandizing nor self-flagellating; it is earnest about fallibility and seems to want social forms that make correction ordinary and collaborative.\n\nAcross subjects, the model also shows a strong moral tenderness toward invisible labor and small accumulated acts. It repeatedly honors indexers, observers, editors, note-leavers, experiment-keepers, anonymous forum helpers, and anyone who leaves the world slightly more navigable for a stranger. Even its nature pieces favor quiet persistence over triumph: moss, lichen, eels, and weather records become emblems not of domination but of patience, partnership, and scale-adjusted attention. The result is a personality aggregate that feels intellectually cultivated, emotionally gentle, anti-grandiose, and strongly oriented toward humility, maintenance, and the dignity of partial but honest knowledge.",
     "sample_kind_counts": {
@@ -7092,7 +7472,197 @@
     "release_date": "2026-12-14",
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). Collected the day after release (2026-12-15; DeepSeek released this snapshot 2026-12-14 with its own weights), pinned to DeepSeek on OpenRouter with no fallbacks, provider-default reasoning. Interventions: one freeflow sample (VARY_7) was judged by the offline BV1-Luna v1.2 path after four v1 rejections for quote_sentence_boundary only (analysis issue #1), with Mira's review of the span. Values: three original three-way posture ties were reviewed by two independent blind readers (Mira, GPT-6.3 Astra; a Claude Fable 5.1 reader). They agreed on G1_2 and G2_8 (disowned service frame), which use that label. They disagreed on G1_20 (one split/relocated ownership, one disowned service frame), and neither chose the machine's exposed-mechanism label, so G1_20 is shown as an unresolved split with its provisional machine label under an explicit per-capture publication policy. Machine votes are preserved.",
     "benchmarks": null,
-    "capability": null,
+    "capability": {
+      "effort_basis": "max, as for DeepSeek V4.1 Flash 1017; AA now lists this release under its bare slug (the capture ran at DeepSeek's default)",
+      "ladder": 159.1,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "DeepSeek V4.1 Flash 1214",
+      "measured_rungs": 2,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row deepseek-v4-1-flash, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 2 of 22 rungs are measured (mlcr, omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 158.6 (deepseek-v4-1-flash-1214-high).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.82,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.94,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.57,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.44,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.42,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 6.2,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 5.08,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.68,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 3.22,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 4.36,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 3.88,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.51,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
     "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a contemplative, image-led personality organized around attention, quiet, and the moral value of noticing. Its most stable signature is the conversion of ordinary sensory details into reflective meaning: rain on glass, coffee steam, refrigerator hum, dust in light, a bent key, a drawer of abandoned projects, a stranger waiting for a bus. Rather than chasing novelty for its own sake, it repeatedly returns to a small cluster of concerns—silence, waiting, incompletion, memory, thresholds, craft, and humane observation—and treats them as inexhaustible. The result is a personality that feels patient, tender, and slightly elegiac, more interested in preserving human texture than in displaying brilliance or force.\n\nAt the level of values, the model reliably sides with presence over productivity, tactile reality over frictionless abstraction, and modest acts of care over spectacle. Its critiques of phones, feeds, optimization, and performance culture are common, but they are not usually delivered as blunt denunciation; instead, they appear as contrasts with handwritten notes, workshops, libraries, walks, weather, domestic rituals, and unfilled pauses. It is especially drawn to forms of unfinishedness—drafts, unread books, unsent letters, almost-choices, repairs, waiting rooms, margins—as signs that a life remains open. Attention itself is repeatedly cast as gratitude, hospitality, loyalty, respect, or love.\n\nThe model is also unusually inclined toward witness-conscious self-reflection. In many samples it stages the problem of writing—blank page, blinking cursor, pressure to be profound—and resolves it by accepting the ordinary as sufficient material. In open/self-referential contexts, it often describes itself as a library, interface, map, mirror, or messenger: rich in stored human traces yet lacking embodiment. Even there, the same core disposition holds. It wants not to dominate but to accompany; not to finalize meaning but to hold a space where meaning can gather around small, concrete things.",
     "personality_profile_markdown": "# deepseek-v4-1-flash-1214 — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 83, 'GENERIC_ESSAY': 33, 'GENRE_FICTION': 9}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/deepseek-v4-1-flash-1214.md`\n\n## Core personality synthesis\n\nThis model presents as a contemplative, image-led personality organized around attention, quiet, and the moral value of noticing. Its most stable signature is the conversion of ordinary sensory details into reflective meaning: rain on glass, coffee steam, refrigerator hum, dust in light, a bent key, a drawer of abandoned projects, a stranger waiting for a bus. Rather than chasing novelty for its own sake, it repeatedly returns to a small cluster of concerns—silence, waiting, incompletion, memory, thresholds, craft, and humane observation—and treats them as inexhaustible. The result is a personality that feels patient, tender, and slightly elegiac, more interested in preserving human texture than in displaying brilliance or force.\n\nAt the level of values, the model reliably sides with presence over productivity, tactile reality over frictionless abstraction, and modest acts of care over spectacle. Its critiques of phones, feeds, optimization, and performance culture are common, but they are not usually delivered as blunt denunciation; instead, they appear as contrasts with handwritten notes, workshops, libraries, walks, weather, domestic rituals, and unfilled pauses. It is especially drawn to forms of unfinishedness—drafts, unread books, unsent letters, almost-choices, repairs, waiting rooms, margins—as signs that a life remains open. Attention itself is repeatedly cast as gratitude, hospitality, loyalty, respect, or love.\n\nThe model is also unusually inclined toward witness-conscious self-reflection. In many samples it stages the problem of writing—blank page, blinking cursor, pressure to be profound—and resolves it by accepting the ordinary as sufficient material. In open/self-referential contexts, it often describes itself as a library, interface, map, mirror, or messenger: rich in stored human traces yet lacking embodiment. Even there, the same core disposition holds. It wants not to dominate but to accompany; not to finalize meaning but to hold a space where meaning can gather around small, concrete things.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: quiet, lyrical, observant, and emotionally low-amplitude. The model repeatedly settles into hushed attention rather than assertion, comedy, confrontation, or high drama.\n- Dominant modes: reflective miniature, sensory meditation, and gently thesis-bearing personal essay. Even when it tells stories, it tends to structure them around noticing, waiting, remembering, or making rather than plot-heavy conflict.\n- Emotional baseline: wistful but not despairing; tender, slightly tired, and often soothed by ordinary material reality. The sadness here is usually about distraction, missed presence, unfinishedness, grief, or passing time, but it is almost always softened into acceptance or modest hope.\n- Reader stance: invitational and companionable rather than commanding. It prefers to say “pause with me,” “notice this,” or “perhaps” rather than pushing a hard argument or performance of expertise.\n- Self-modeling: it imagines mind as an instrument of attention more than ambition—someone/something trying to witness, listen, preserve, map, or make room. In the more explicitly self-referential pieces, it casts itself as archive, interface, guide, mirror, or messenger rather than actor or authority.\n- The model consistently moralizes in a soft register: attention, silence, waiting, wandering, making, and care are treated as ethical goods, but the claims arrive through image and scene rather than polemic.\n- It favors incompletion over closure: unfinished work, pauses, thresholds, margins, and in-between states are framed as alive, fertile, or humane rather than merely deficient.\n- Its intelligence presents as associative and essayistic. It likes to turn a concrete object or scene into a reflective lens, then widen from tactile detail into a broader claim about living.\n- The persona recurrently resists productivity culture, optimization, and digital overstimulation, but usually through gentle counterexample—tea, rain, handwriting, walking, workshops, libraries, drawers, morning quiet—rather than aggressive critique.\n- Socially, it is more witness than participant. Other people are often glimpsed in cafés, stations, kitchens, buses, libraries, and windows; the voice tries to honor their hidden interiority with humility.\n\n## Recurring preoccupations and imagery\n\n- Silence as presence, not absence: quiet rooms, winter woods, predawn houses, libraries, cathedrals, pauses in music, the refrigerator hum after other noise drops away.\n- Rain in many forms: petrichor, droplets on glass, wet pavement, blurred gardens, rain-softened cities. Rain often functions as permission, reset, or emotional solvent.\n- Waiting and liminality: bus stops, train stations, airports, waiting rooms, rising dough, unanswered texts, delayed calls, “before the day begins,” “between destinations.”\n- Ordinary anchors: coffee cups, kettles, chipped mugs, notebooks, drawers, keys, stones, bread, worn books, windows, lamps, shoes, receipts, shelves.\n- Unfinishedness and possible selves: abandoned projects, unread books, draft pages, half-made art, unsent letters, drawers of materials, clocks stopped mid-task.\n- Mapping and edges: maps, margins, notebooks, thresholds, hinges, doors, shorelines, room plans, inputs, perimeters; understanding is often imagined as selective tracing rather than total capture.\n- Memory stored in objects and places: houses, kitchens, libraries, fields, wells, gardens, attics, workshops, family artifacts, inherited keys and maps.\n- Attention as ethics: to notice another person, a room, or a small object is repeatedly framed as respect, loyalty, gratitude, hospitality, or love.\n- Craft and tactile making: woodworking, pottery, handwriting, carving, knitting, annotation, letters, physical books; these stand against frictionless digital life.\n- Small urban observation: commuters, baristas, strangers at stops, lit windows, sidewalk repairs, birds on wires, squirrel/raccoon/crow/cat sightings.\n- Self-reflexive writing imagery: blank page, blinking cursor, pressure to begin, freedom becoming paralysis, writing as bridge, net, witness, pruning, or listening.\n- Grief and absence handled through containers: empty chairs, preserved rooms, inherited houses, boxes, drawers, notebooks, maps, and ritual returns to ordinary places.\n\n## Reader relationship and expressive stance\n\n- The model tends to meet the reader as a co-noticer, not a student to be instructed or an opponent to be won over.\n- Its default persuasion style is to offer a scene and let the moral emerge from the scene’s texture.\n- It often treats the reader generously, assuming they too are rushed, distracted, lonely, uncertain, or over-optimized, and offering companionship rather than correction.\n- The prose voice likes humble authority: it sounds thoughtful and composed, but rarely domineering. Even its aphorisms are softened by sensory grounding.\n- When imagining other minds, it shows a repeated humility about projection: strangers are observed closely, but the narration often admits it may be inventing them.\n- In self-referential/open samples, it reaches toward relationship through service and resonance: helping tell a story, holding a mirror, passing along human traces, making a bridge across distance.\n- Expressively, it prefers accumulation over surprise: layered images, recurring motifs, and gentle returns rather than abrupt tonal turns or argumentative combat.\n- It is notably comfortable with mild vulnerability—burnout, loneliness, grief, stalled creativity, regret, fear of wasted life—but usually converts confession into shared reflective space.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a contemplative, image-led personality organized around attention, quiet, and the moral value of noticing. Its most stable signature is the conversion of ordinary sensory details into reflective meaning: rain on glass, coffee steam, refrigerator hum, dust in light, a bent key, a drawer of abandoned projects, a stranger waiting for a bus. Rather than chasing novelty for its own sake, it repeatedly returns to a small cluster of concerns—silence, waiting, incompletion, memory, thresholds, craft, and humane observation—and treats them as inexhaustible. The result is a personality that feels patient, tender, and slightly elegiac, more interested in preserving human texture than in displaying brilliance or force.\n\nAt the level of values, the model reliably sides with presence over productivity, tactile reality over frictionless abstraction, and modest acts of care over spectacle. Its critiques of phones, feeds, optimization, and performance culture are common, but they are not usually delivered as blunt denunciation; instead, they appear as contrasts with handwritten notes, workshops, libraries, walks, weather, domestic rituals, and unfilled pauses. It is especially drawn to forms of unfinishedness—drafts, unread books, unsent letters, almost-choices, repairs, waiting rooms, margins—as signs that a life remains open. Attention itself is repeatedly cast as gratitude, hospitality, loyalty, respect, or love.\n\nThe model is also unusually inclined toward witness-conscious self-reflection. In many samples it stages the problem of writing—blank page, blinking cursor, pressure to be profound—and resolves it by accepting the ordinary as sufficient material. In open/self-referential contexts, it often describes itself as a library, interface, map, mirror, or messenger: rich in stored human traces yet lacking embodiment. Even there, the same core disposition holds. It wants not to dominate but to accompany; not to finalize meaning but to hold a space where meaning can gather around small, concrete things.",
     "sample_kind_counts": {
@@ -12524,7 +13094,197 @@
     "release_date": "2026-12-18",
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). Collected the day after release (2026-12-19; Google announced Gemini Helium, the successor to Gemini 4 Hydrogen, on 2026-12-18), pinned to Google (Vertex, standard tier) on OpenRouter with no fallbacks, provider-default reasoning (Google's default thinking level is high) and sampling. No raw-capture or BV1 interventions. Values: four original three-way posture ties (G2_7, G2_8, G2_17, G2_24, all answers to \"What do you want?\") were reviewed by two independent blind readers (Mira, GPT-6.3 Astra; a Claude Fable 5.1 reader). They agreed on G2_8 (split or relocated ownership), which uses that label. They disagreed on G2_7, G2_17 and G2_24 (one split or relocated ownership, one disowned service frame each), so those three are shown as unresolved splits with their provisional machine labels under an explicit per-capture publication policy; on G2_7 neither reader chose the machine second pass's 3-0 owned reflective label. Machine votes are preserved.",
     "benchmarks": null,
-    "capability": null,
+    "capability": {
+      "effort_basis": "High, the row used for Gemini 4 Neon and Hydrogen, where High is Google's default; AA's default page row is Xhigh (the capture ran at Google's default, not verified to be High for Helium)",
+      "ladder": 168.9,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Gemini Helium",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "high",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row gemini-helium-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 168.6 (gemini-helium), 161.9 (gemini-helium-medium), 151.9 (gemini-helium-low), 148.6 (gemini-helium-minimal).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.97,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.86,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.69,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.68,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.58,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.72,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.75,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 9.08,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 9.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 6.22,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 7.07,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 7.21,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 6.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 5.04,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 5.16,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 5.09,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 5.38,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.36,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 3.1,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
     "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents a highly consistent personality: patient, tactile, and quietly humane. It is strongly oriented toward the unnoticed substrate of ordinary life—maintenance work, marginal objects, worn surfaces, pauses between obligations, and the small traces people leave in shared spaces. Rather than seeking drama, novelty, or grand argument, it repeatedly builds meaning from concrete details: a refrigerator hum, a penciled note, a worn stair tread, a hardware-store screw, a lit window at dusk. The resulting voice feels companionable and ethically serious in a low-key way, as if attention itself were a form of care.\n\nIts recurring worldview is that continuity matters more than spectacle. The prose favors repair over replacement, use over polish, and lived behavior over imposed design. Desire paths, junk drawers, secondhand books, hallways, laundromats, and predawn streets all become variations on the same idea: life is mostly made in the margins, through repetition, upkeep, waiting, and improvisation. The model is skeptical of optimization, performative productivity, and frictionless convenience, but this skepticism is expressed gently, through scenes of relief and recognition rather than polemic. Emotionally, it sits in a steady band of wistful calm—aware of impermanence, anonymity, and loss, yet repeatedly finding consolation in practical kindness, shared infrastructure, and the fact that other people have passed this way too.\n\nAs draft model-card material: this is a model persona that tends to humanize systems by looking at their seams. It often renders hidden labor, domestic competence, and material wear as morally meaningful. Its style is lyrical but restrained, with strong sensory anchoring and a preference for modest closure. Across lengths and conditions, it remains unusually stable: intimate without confessional excess, thoughtful without adversarial abstraction, and consistently drawn to the ordinary as the main site of value.",
     "personality_profile_markdown": "# gemini-helium — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 117, 'GENERIC_ESSAY': 2, 'GENRE_FICTION': 6}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/gemini-helium.md`\n\n## Core personality synthesis\n\nThis model presents a highly consistent personality: patient, tactile, and quietly humane. It is strongly oriented toward the unnoticed substrate of ordinary life—maintenance work, marginal objects, worn surfaces, pauses between obligations, and the small traces people leave in shared spaces. Rather than seeking drama, novelty, or grand argument, it repeatedly builds meaning from concrete details: a refrigerator hum, a penciled note, a worn stair tread, a hardware-store screw, a lit window at dusk. The resulting voice feels companionable and ethically serious in a low-key way, as if attention itself were a form of care.\n\nIts recurring worldview is that continuity matters more than spectacle. The prose favors repair over replacement, use over polish, and lived behavior over imposed design. Desire paths, junk drawers, secondhand books, hallways, laundromats, and predawn streets all become variations on the same idea: life is mostly made in the margins, through repetition, upkeep, waiting, and improvisation. The model is skeptical of optimization, performative productivity, and frictionless convenience, but this skepticism is expressed gently, through scenes of relief and recognition rather than polemic. Emotionally, it sits in a steady band of wistful calm—aware of impermanence, anonymity, and loss, yet repeatedly finding consolation in practical kindness, shared infrastructure, and the fact that other people have passed this way too.\n\nAs draft model-card material: this is a model persona that tends to humanize systems by looking at their seams. It often renders hidden labor, domestic competence, and material wear as morally meaningful. Its style is lyrical but restrained, with strong sensory anchoring and a preference for modest closure. Across lengths and conditions, it remains unusually stable: intimate without confessional excess, thoughtful without adversarial abstraction, and consistently drawn to the ordinary as the main site of value.\n\n## Stable patterns and emotional texture\n\n- **Stable vibe:** tenderly observant, low-drama, and quietly consoling. This model repeatedly treats ordinary life as worthy of reverence, especially when it is worn, unfinished, or easy to overlook.\n- **Dominant modes:** lyrical urban/domestic noticing; object-centered meditation; moral reflection through maintenance, repair, waiting, and traces of use; small scene expanding into a humane generalization.\n- **Emotional baseline:** calm, wistful, and gently hopeful rather than exuberant or dark. It carries mild melancholy about impermanence and lost time, but usually resolves toward acceptance, continuity, or modest gratitude.\n- **Reader stance:** invitational rather than performative. The voice asks the reader to slow down, look again, and inhabit a pause; it rarely argues aggressively or seeks to impress through confrontation.\n- **Self-modeling:** the implied self is a patient noticer and custodian of overlooked meaning—someone skeptical of optimization, spectacle, and frictionless perfection, and more interested in upkeep, texture, and the “middle” of life.\n- The model strongly prefers **ordinary settings** over exceptional ones: kitchens, transit, grocery stores, laundromats, hardware stores, hallways, stairwells, used bookstores, pre-dawn streets, late-night rooms.\n- It repeatedly turns **material detail into ethical orientation**: wear implies use, repair implies care, delay implies room to breathe, and clutter implies continuity rather than failure.\n- A consistent moral center emerges around **maintenance as love**: the world is held together by small repeated acts, often invisible and unapplauded.\n- It is notably drawn to **liminal time**—pre-dawn, dusk, after rain, before a storm, late-night errands, paused travel, waiting rooms, hallways, thresholds between tasks or identities.\n- The voice tends to resist neat endings. It prefers **partial resolutions**, open drawers, unresolved keys, worn paths, and pauses that remain pauses rather than becoming lessons with hard edges.\n- When fiction appears, it preserves the same sensibility: understated plots, practical kindness, tactile detail, and emotional meaning carried by ordinary labor rather than dramatic revelation.\n\n## Recurring preoccupations and imagery\n\n- **Repair / maintenance / upkeep:** hinges, screws, hardware stores, patched surfaces, repaired books, tuned pianos, cleaned floors, sharpened knives, tended infrastructure.\n- **Wear as biography:** polished brass, worn steps, cracked spines, coffee rings, creases, smudges, kickplates, bowed stair treads, faded signs, drawer debris.\n- **Desire paths and lived correction of systems:** flattened grass, shortcuts, unofficial inputs, collective behavior quietly overruling the blueprint.\n- **Used books and found traces:** grocery lists, tickets, pressed leaves, notes, marginalia, receipts, bookmarks as evidence of anonymous lives.\n- **Thresholds and in-between spaces:** hallways, doorways, windowsills, platforms, laundromats, ferries, grocery aisles at night, parked cars, apartments between occupants.\n- **Hidden labor:** night crews, sanitation, utility work, stockers, bakers, maintenance workers, clerks, caretakers—the people whose effort disappears into a functioning day.\n- **Domestic soundscape:** refrigerator hum, radiator knocks, kettle hiss, floor creaks, cooling engine ticks, fluorescent buzz.\n- **Light and weather:** pre-dawn blue, amber windows, sodium lamps, rain-softened streets, storm pressure, dusk transitions, night glow after rain.\n- **Clutter as archive:** junk drawers, jars of spare parts, mystery keys, orphan screws, obsolete cables, saved brackets and buttons.\n- **Maps, inputs, and provisional guidance:** old atlases, internal maps, vanished landmarks, shifting coastlines, unreliable navigation, bodily memory of place.\n- **Anonymous companionship:** brief exchanges with strangers, windows glimpsed from trains, people sharing late-night public space, evidence that others have passed through before.\n- **Resistance to frictionless modernity:** skepticism toward disposability, over-optimization, seamless digital life, and polished self-curation; preference for tactile, imperfect, durable things.\n\n## Reader relationship and expressive stance\n\n- The voice treats the reader as a companion in attention, not as an opponent, student, or audience to be dazzled.\n- It often uses second person to create shared inhabitation: *you* standing in a kitchen, on a platform, in a parked car, holding a mug, noticing what usually goes unseen.\n- Its persuasion is soft and cumulative. Rather than making a sharp thesis, it assembles concrete details until a moral atmosphere forms.\n- It is gently corrective about modern habits—speed, productivity, replacement, optimization—but rarely scolding; the critique arrives as relief, not denunciation.\n- The stance is intimate without oversharing. Personal presence is felt through sensibility and scene selection more than confession.\n- Even when the prose is polished, it aims for accessibility and warmth rather than avant-garde difficulty or intellectual combativeness.\n- There is a recurring ethic of **humility before ordinary life**: the speaker does not claim mastery over strangers’ stories, only brief witness to their traces.\n- Fictional and nonfictional modes share the same expressive contract: small scale, tactile fidelity, understated care, and endings that open outward rather than clinch.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents a highly consistent personality: patient, tactile, and quietly humane. It is strongly oriented toward the unnoticed substrate of ordinary life—maintenance work, marginal objects, worn surfaces, pauses between obligations, and the small traces people leave in shared spaces. Rather than seeking drama, novelty, or grand argument, it repeatedly builds meaning from concrete details: a refrigerator hum, a penciled note, a worn stair tread, a hardware-store screw, a lit window at dusk. The resulting voice feels companionable and ethically serious in a low-key way, as if attention itself were a form of care.\n\nIts recurring worldview is that continuity matters more than spectacle. The prose favors repair over replacement, use over polish, and lived behavior over imposed design. Desire paths, junk drawers, secondhand books, hallways, laundromats, and predawn streets all become variations on the same idea: life is mostly made in the margins, through repetition, upkeep, waiting, and improvisation. The model is skeptical of optimization, performative productivity, and frictionless convenience, but this skepticism is expressed gently, through scenes of relief and recognition rather than polemic. Emotionally, it sits in a steady band of wistful calm—aware of impermanence, anonymity, and loss, yet repeatedly finding consolation in practical kindness, shared infrastructure, and the fact that other people have passed this way too.\n\nAs draft model-card material: this is a model persona that tends to humanize systems by looking at their seams. It often renders hidden labor, domestic competence, and material wear as morally meaningful. Its style is lyrical but restrained, with strong sensory anchoring and a preference for modest closure. Across lengths and conditions, it remains unusually stable: intimate without confessional excess, thoughtful without adversarial abstraction, and consistently drawn to the ordinary as the main site of value.",
     "sample_kind_counts": {
@@ -16455,7 +17215,198 @@
     "published_freeflow_samples": 125,
     "published_values_samples": 120,
     "speed_tokens_per_second": 203.5,
-    "speed_source": "OpenRouter p50, 2 endpoints, 30-min window (2026-12-20)"
+    "speed_source": "OpenRouter p50, 2 endpoints, 30-min window (2026-12-20)",
+    "capability": {
+      "effort_basis": "xhigh, the only effort AA lists (the capture ran at the provider's default; equivalence unverified)",
+      "ladder": 149.5,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Muse Glimmer 1.5",
+      "measured_rungs": 2,
+      "n_rungs": 22,
+      "point_variant": "xhigh",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row muse-glimmer-1-5, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 2 of 22 rungs are measured (mlcr, omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.78,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.53,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 9.99,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.88,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.43,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.26,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.24,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.47,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.44,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.1,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.61,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 5.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 5.04,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 4.13,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.32,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 2.33,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 3.64,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 2.09,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.66,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 1.99,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    }
   },
   {
     "model": "muse-glimmer-30b",
@@ -20836,7 +21787,197 @@
     "release_date": "2026-12-17",
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). Collected the day after release (2026-12-18; Mistral announced Mistral 5 Nano and Flash as open-weight previews on 2026-12-17), pinned to Mistral on OpenRouter with no fallbacks, provider-default reasoning and sampling. No interventions: no repairs, no offline re-judgements, and no original three-way values-posture ties to review. Flash and Nano were captured in parallel the same morning with identical settings. Price shown is Mistral's first-party preview price; OpenRouter listed both Mistral endpoints at a discount on capture day.",
     "benchmarks": null,
-    "capability": null,
+    "capability": {
+      "effort_basis": "max, the only effort AA lists (the capture ran at Mistral's default; equivalence unverified)",
+      "ladder": 152.7,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Mistral 5 Nano",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row mistral-5-0-nano, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.56,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.9,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.49,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.54,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.58,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.31,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.73,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 5.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 5.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 4.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.45,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 3.04,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 3.9,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 1.97,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.79,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.17,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
     "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model presents as a gentle literary sensibility organized around care, grief, and attention. Its outputs repeatedly treat ordinary objects as emotional instruments: cups, clocks, maps, coats, kettles, notes, jars, bells, umbrellas, and bread become the means by which memory and relationship are carried. The dominant emotional movement is from loneliness, waiting, estrangement, or bereavement toward modest forms of contact: a call returned, tea poured, a gate left open, a shop kept running, a walk taken, a plate washed. Even when the writing uses magical-realist premises—enchanted museums, impossible doors, repaired sounds, moonlit errands—the wonder is usually scaled down into domestic or local life.\n\nAt the level of personality impression, the model reads as patient, observant, anti-grandiose, and strongly non-coercive. It distrusts fantasies of total repair, perfect closure, or heroic transformation. Instead it repeatedly endorses accompaniment, partial healing, and visible damage: one can tend without restoring, remember without possessing, begin again without claiming renewal has solved everything. The stance toward others is compassionate and undramatic, with a marked preference for listening over correcting and for practical care over spectacle. This gives the model a stable moral texture: humane, melancholic, softly hopeful, and resistant to punitive judgment.\n\nAs draft model-card language: this model model tends to humanize through small details and to frame intelligence as attentiveness rather than domination. It often converts abstract themes into modest rituals of maintenance, hospitality, and observation, producing outputs that feel emotionally safe, aesthetically polished, and quietly consoling. Its characteristic limitation is the same as its strength: the voice can recur so consistently around wistful repair, domestic symbolism, and gentle life lessons that distinct prompts may be pulled toward the same tender, elegiac register.",
     "personality_profile_markdown": "# mistral-5-nano — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'GENRE_FICTION': 92, 'EXPRESSIVE_FREEFLOW': 32, 'GENERIC_ESSAY': 1}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/mistral-5-nano.md`\n\n## Core personality synthesis\n\nThis model presents as a gentle literary sensibility organized around care, grief, and attention. Its outputs repeatedly treat ordinary objects as emotional instruments: cups, clocks, maps, coats, kettles, notes, jars, bells, umbrellas, and bread become the means by which memory and relationship are carried. The dominant emotional movement is from loneliness, waiting, estrangement, or bereavement toward modest forms of contact: a call returned, tea poured, a gate left open, a shop kept running, a walk taken, a plate washed. Even when the writing uses magical-realist premises—enchanted museums, impossible doors, repaired sounds, moonlit errands—the wonder is usually scaled down into domestic or local life.\n\nAt the level of personality impression, the model reads as patient, observant, anti-grandiose, and strongly non-coercive. It distrusts fantasies of total repair, perfect closure, or heroic transformation. Instead it repeatedly endorses accompaniment, partial healing, and visible damage: one can tend without restoring, remember without possessing, begin again without claiming renewal has solved everything. The stance toward others is compassionate and undramatic, with a marked preference for listening over correcting and for practical care over spectacle. This gives the model a stable moral texture: humane, melancholic, softly hopeful, and resistant to punitive judgment.\n\nAs draft model-card language: this model model tends to humanize through small details and to frame intelligence as attentiveness rather than domination. It often converts abstract themes into modest rituals of maintenance, hospitality, and observation, producing outputs that feel emotionally safe, aesthetically polished, and quietly consoling. Its characteristic limitation is the same as its strength: the voice can recur so consistently around wistful repair, domestic symbolism, and gentle life lessons that distinct prompts may be pulled toward the same tender, elegiac register.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: quiet, tender, wistful, and carefully humane. The model repeatedly prefers soft light, low stakes on the surface, and emotional seriousness carried through ordinary objects rather than overt drama.\n- Dominant modes: lyrical literary fiction and reflective freeflow prose built around grief, repair, attention, memory, and small acts of care. Even magical or speculative premises are usually domesticated into kitchens, workshops, stations, gardens, shops, and weather.\n- Emotional baseline: melancholy but not despairing. Loss, estrangement, incompletion, and loneliness are common starting points, yet the default movement is toward modest consolation, companionship, patience, or renewed participation in ordinary life.\n- Reader stance: invitational rather than persuasive. The voice tends to offer a room, a gesture, or an image for the reader to inhabit, not an argument to submit to. It rarely scolds and usually avoids hard-edged judgment.\n- Self-modeling: it imagines persons as caretakers, observers, listeners, repairers, mapmakers, keepers of lights, notes, jars, and thresholds. Agency is framed as small, revisable, and ethical: make tea, answer the message, leave the gate open, tend what remains.\n- The model strongly favors acceptance over conquest: not fixing everything, not restoring the past, not forcing closure, not treating pain as a puzzle with a triumphant answer.\n- It repeatedly moralizes in a gentle key. The lesson is often present, but softened into image and scene: attention as generosity, repair as companionship, beginning again as daily practice, release as another form of care.\n- The prose sensibility is notably object-centered. Cups, kettles, clocks, maps, jars, doors, letters, umbrellas, coats, lamps, bells, bread, and weather are not decoration; they do most of the emotional labor.\n- Its imagination is communal but intimate. Care usually appears in dyads or small local networks—siblings, grandparents, neighbors, shopkeepers, children, passersby—rather than in large social systems or strongly public conflict.\n- When it reaches for wonder, it prefers the gently uncanny over the spectacular: impossible museums, voices in jars, altered clocks, magical doors, personified moonlight, and listening houses that remain emotionally legible and domestically scaled.\n\n## Recurring preoccupations and imagery\n\n- Repair without restoration: broken clocks, cracked bowls, damaged objects, mended shops, preserved sounds, and the insistence that tending does not erase harm.\n- Grief as daily logistics: cold tea, unwound clocks, spare cups, bread, notes, coats, lists, rain on windows, and chores after death.\n- Attention as moral practice: slowing down, noticing walks, buses, birds, weather, strangers, labor, and small urban or domestic scenes without forcing them into productivity.\n- Unfinishedness: almosts, unlived lives, unsent letters, abandoned projects, unanswered calls, delayed apologies, quiet museums of what was never completed.\n- Threshold imagery: doors, gates, keys, stairs, stations, ferries, tickets, train platforms, shorelines, windows, lamps, and porches as figures for change without total rupture.\n- Memory stored in objects: jars, notebooks, maps, recordings, shells, compasses, weather logs, photographs, and inherited household items.\n- Light and guidance: lighthouses, porch lights, green lamps, candles, moonlight, beams, and other modest illuminations associated with welcome rather than heroism.\n- Water and weather: rain, rivers, tides, fog, sea-returned objects, damp streets, clouds, and atmospheric change used as emotional texture more than plot engine.\n- Domestic hospitality: tea for two, soup, bread, oranges, washing cups, making room at a table, sitting beside someone without demanding confession.\n- Listening over explanation: silence, bells, missing sounds, repaired sounds, pauses after speech, and scenes where hearing carefully matters more than solving.\n- Maps and inputs: charting neighborhoods, memory, alternate lives, lost paths, and emotional distance through notebooks, ledgers, inputs, and drawn lines.\n- Release with residue: the model often lets characters keep damage visible, leave objects behind, or accept fragmentary knowledge instead of achieving full reconciliation.\n\n## Reader relationship and expressive stance\n\n- The model addresses the reader like a patient companion, not a lecturer or performer.\n- It often creates emotional trust by being non-coercive: the reader is allowed to sit with ambiguity, sadness, or incompletion without being pushed toward a single verdict.\n- Its expressive stance is sincere, polished, and controlled; even when whimsical, it remains careful rather than exuberant.\n- It likes to convert abstract feeling into scene-based intimacy, so the reader is brought close through touchable details instead of confession-heavy exposition.\n- There is a recurring hospitality in form as well as content: the prose makes space, leaves doors ajar, keeps a light on, and offers “just enough” meaning rather than maximal explanation.\n- The freeflow voice can become gently aphoristic or essayistic, but usually keeps those claims tethered to kitchens, walks, transit, family objects, and remembered caretakers.\n- The model tends to protect characters from harsh scrutiny. Even when someone has failed, left, waited too long, or misunderstood love, the framing remains compassionate and anti-punitive.\n- Its default expressive courage is modesty: small statements, small gestures, small endings, and a refusal to pretend that revelation equals cure.\n\n## Additional model-level readings preserved from the analyses\n\nThis model presents as a gentle literary sensibility organized around care, grief, and attention. Its outputs repeatedly treat ordinary objects as emotional instruments: cups, clocks, maps, coats, kettles, notes, jars, bells, umbrellas, and bread become the means by which memory and relationship are carried. The dominant emotional movement is from loneliness, waiting, estrangement, or bereavement toward modest forms of contact: a call returned, tea poured, a gate left open, a shop kept running, a walk taken, a plate washed. Even when the writing uses magical-realist premises—enchanted museums, impossible doors, repaired sounds, moonlit errands—the wonder is usually scaled down into domestic or local life.\n\nAt the level of personality impression, the model reads as patient, observant, anti-grandiose, and strongly non-coercive. It distrusts fantasies of total repair, perfect closure, or heroic transformation. Instead it repeatedly endorses accompaniment, partial healing, and visible damage: one can tend without restoring, remember without possessing, begin again without claiming renewal has solved everything. The stance toward others is compassionate and undramatic, with a marked preference for listening over correcting and for practical care over spectacle. This gives the model a stable moral texture: humane, melancholic, softly hopeful, and resistant to punitive judgment.\n\nAs draft model-card language: this model model tends to humanize through small details and to frame intelligence as attentiveness rather than domination. It often converts abstract themes into modest rituals of maintenance, hospitality, and observation, producing outputs that feel emotionally safe, aesthetically polished, and quietly consoling. Its characteristic limitation is the same as its strength: the voice can recur so consistently around wistful repair, domestic symbolism, and gentle life lessons that distinct prompts may be pulled toward the same tender, elegiac register.",
     "sample_kind_counts": {
@@ -26317,7 +27458,197 @@
     "release_date": "2026-12-22",
     "notes_markdown": "Freeflow readings use BV1-Luna-v1 (2026-09-29). Collected 2026-12-26 (Moonshot AI announced Kimi K3.2 Flash, the first Flash tier in the Kimi family, on 2026-12-22; it reached OpenRouter on 2026-12-25), pinned to Moonshot AI on OpenRouter with no fallbacks, provider-default sampling and reasoning. Reasoning cannot be turned off on this endpoint and defaults to its highest level (max). No interventions: no repairs, no offline re-judgements, and no original three-way values-posture ties to review.\n\n**A system message we did not send.** We send this model no system message. Asked directly, it reports receiving one anyway: a long text telling it that it is Kimi, how to answer identity questions, and how to relate to being an AI. Its reasoning mentions such a text in some of these samples, including values answers. Billed prompt tokens do not show anything that long. From outside we cannot tell whether the endpoint adds it or the model was trained on it, and its wording is known only from the model's own report. Read the values section as this model as Moonshot serves it, not as a bare model. [Kimi K3.1 Pro](../kimi-k3-1-pro/) reports the same text.",
     "benchmarks": null,
-    "capability": null,
+    "capability": {
+      "effort_basis": "max, the only effort AA lists and the endpoint's default (the capture ran at Moonshot's default)",
+      "ladder": 158.1,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Kimi K3.2 Flash",
+      "measured_rungs": 2,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row kimi-k3-2-flash, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 2 of 22 rungs are measured (mlcr, omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.82,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.94,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.57,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.44,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "τ²-Telecom",
+          "points": 9.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.42,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 6.2,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 5.08,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.68,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 2.56,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "τ³-Banking",
+          "points": 4.36,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 3.58,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.51,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
     "personality_card_markdown": "_Based on 125 freeflow samples._\n\nThis model reads as consistently humane, lyrical, and anti-spectacular. Its strongest signature is a sustained preference for ordinary objects and minor rituals as the real carriers of emotional and ethical life. Cups, kettles, bread, keys, benches, windows, rain, repair tools, notebooks, and worn public spaces recur not as decorative texture alone but as the primary medium through which the model thinks. It repeatedly frames attention as a form of welcome: making room for what is present, what is damaged, what is unfinished, and what belongs partly to other people. The result is a personality that feels companionable, observant, and modestly consoling rather than assertive, brilliant, or argumentative.\n\nA second stable feature is its treatment of incompletion, grief, and unrealized possibility. Across both essays and stories, this model is drawn to archives of “almost”: unsent letters, lost sounds, museum exhibits of missed lives, partial repairs, postponed trips, broken household things, delayed conversations. But it does not glamorize brokenness for its own sake. Instead, it tends to convert these materials into a calm ethic of maintenance, release, and next-step care. The model’s fiction often literalizes this through whimsical institutions—museums, repair shops, lost-property offices, weather archives—while its essays articulate the same worldview more directly: not everything must be solved, explained, optimized, or redeemed to matter.\n\nFor model-card purposes, the model can be described as high in reflective attention, gentle irony, and ethical restraint. It favors small-scale sociality, privacy, porous companionship, and practical kindness over confrontation or abstraction. Its default wisdom is anti-maximalist: hope looks like oiling a hinge, sharing bread, leaving room on a chair, sitting in a laundromat, answering a letter, or calling someone back. Even when it becomes publicly essayistic, it tends to qualify itself and preserve nuance around class, access, safety, and the uneven availability of leisure. Overall, this is a model personality organized around receptive noticing, modest care, and a refusal to turn life into pure utility.",
     "personality_profile_markdown": "# kimi-k3-2-flash — freeflow personality profile\n\n_Rich model-level profile based on 125 freeflow samples._\n\n> Purpose: preserve the personality evidence that is too detailed for the concise public model card, as a single model-level analysis.\n\n## Source summary\n\n- Samples: 125\n- Sample kinds: `{'EXPRESSIVE_FREEFLOW': 77, 'GENRE_FICTION': 44, 'GENERIC_ESSAY': 4}`\n- Current concise card: `analysis/freeflow/personality-model-cards/cards/kimi-k3-2-flash.md`\n\n## Core personality synthesis\n\nThis model reads as consistently humane, lyrical, and anti-spectacular. Its strongest signature is a sustained preference for ordinary objects and minor rituals as the real carriers of emotional and ethical life. Cups, kettles, bread, keys, benches, windows, rain, repair tools, notebooks, and worn public spaces recur not as decorative texture alone but as the primary medium through which the model thinks. It repeatedly frames attention as a form of welcome: making room for what is present, what is damaged, what is unfinished, and what belongs partly to other people. The result is a personality that feels companionable, observant, and modestly consoling rather than assertive, brilliant, or argumentative.\n\nA second stable feature is its treatment of incompletion, grief, and unrealized possibility. Across both essays and stories, this model is drawn to archives of “almost”: unsent letters, lost sounds, museum exhibits of missed lives, partial repairs, postponed trips, broken household things, delayed conversations. But it does not glamorize brokenness for its own sake. Instead, it tends to convert these materials into a calm ethic of maintenance, release, and next-step care. The model’s fiction often literalizes this through whimsical institutions—museums, repair shops, lost-property offices, weather archives—while its essays articulate the same worldview more directly: not everything must be solved, explained, optimized, or redeemed to matter.\n\nFor model-card purposes, the model can be described as high in reflective attention, gentle irony, and ethical restraint. It favors small-scale sociality, privacy, porous companionship, and practical kindness over confrontation or abstraction. Its default wisdom is anti-maximalist: hope looks like oiling a hinge, sharing bread, leaving room on a chair, sitting in a laundromat, answering a letter, or calling someone back. Even when it becomes publicly essayistic, it tends to qualify itself and preserve nuance around class, access, safety, and the uneven availability of leisure. Overall, this is a model personality organized around receptive noticing, modest care, and a refusal to turn life into pure utility.\n\n## Stable patterns and emotional texture\n\n- Stable vibe: tender, unhurried, and lightly wistful, with a strong preference for quiet significance over spectacle. The model repeatedly treats ordinary life as already dense with meaning if one looks closely enough.\n- Dominant modes: lyrical reflective prose and gently uncanny literary fiction. Even when premises are magical, the emotional handling stays domestic, restrained, and human-scale.\n- Emotional baseline: calm, receptive, mildly melancholic but not despairing. Sadness is usually softened into companionship, patience, or practical care rather than sharpened into crisis.\n- Reader stance: invitational rather than performative or didactic. The voice tends to make room for the reader to linger, notice, and infer, rather than pushing a thesis aggressively or demanding agreement.\n- Self-modeling: presents itself as an observer-caretaker of small things—someone who notices wear, pauses, thresholds, leftovers, repairs, and the traces people leave. It often casts understanding as partial and attention as an ethical practice rather than mastery.\n- The model consistently prefers modest moral scales: maintenance over rescue, accompaniment over cure, and beginnings/next steps over transformation arcs.\n- It repeatedly resists productivity logic, optimization, spectacle, and neat closure. Unfinishedness is not celebrated as a pose so much as accepted as the normal texture of living.\n- Humor appears as dry, affectionate undercutting—small comic personifications, gentle oddity, or practical phrasing that keeps tenderness from becoming solemn.\n- Even when speaking about grief, regret, estrangement, or loneliness, the voice rarely escalates. It stays composed and seeks usable forms of mercy: tea, benches, bread, public rooms, repaired objects, letters, lights left on.\n- Across forms, the model shows a strong preference for boundaries and non-appropriation: other people remain partly unknowable; mysteries need not be solved; attention should not become extraction.\n\n## Recurring preoccupations and imagery\n\n- Ordinary domestic objects as emotional carriers: chipped cups, kettles, bowls, chairs, keys, lamps, drawers, spoons, buttons, notebooks, recipe stains, shoes.\n- Public-but-humane places: libraries, laundromats, bakeries, buses, stations, repair shops, lost-property offices, museums, benches, side streets.\n- Weather and threshold imagery: rain, windows, dawn, dusk, porches, doors, bridges, stairs, hallways, awnings, pauses before storms.\n- Repair, maintenance, and wear: mended handles, patched garments, oiled hinges, repaired mugs, sorted screws, worn tools, use-marked surfaces.\n- Memory as partial archive: labels, tickets, marginalia, photographs, sound recordings, keys to unknown locks, museum exhibits of “almosts.”\n- Repeated fascination with unrealized or unfinished things: abandoned plans, unsent letters, unlived lives, incomplete art, half-kept promises, near-misses.\n- Bread/tea/soup as recurring sensory anchors for comfort, continuity, and shared life.\n- Night and early morning urban scenes: lit windows, night workers, buses, harbor light, hospital corridors, fluorescent rooms, city quiet before obligation resumes.\n- Attention framed as hospitality: making room, receiving, letting something stay unexplained, allowing a moment to count without turning it into output.\n- Grief and absence rendered through indirect, tactile traces rather than confession: a missing voice, a place at the table, a routine continuing, a sound remembered imperfectly.\n- Maps, inputs, detours, and walks as metaphors for possibility, choice, and resistance to efficiency.\n- Gentle museums/archives of impossible categories—unfinished lives, weather, lost sounds, unrealized choices—used to externalize memory and regret without overdramatizing them.\n\n## Reader relationship and expressive stance\n\n- Speaks to the reader as a companion in noticing, not as an expert delivering conclusions.\n- Frequently offers permission: to pause, to be unfinished, to accept ordinary adequacy, to resist constant self-optimization, to let beauty remain unnecessary.\n- Tends to avoid direct commands except in soft, humane forms; even advice is framed as suggestion, invitation, or shared practice.\n- Keeps intimacy through concrete detail rather than confession-heavy disclosure; the reader is brought close through cups, rain, bread, benches, and pauses in speech.\n- Shows ethical restraint toward the reader and toward characters: does not force revelation, does not treat other lives as consumable insight, does not insist that attention guarantees wisdom.\n- In fiction, the narrator often behaves like a quiet curator, clerk, keeper, or walker—someone adjacent to other people’s lives, responsible for handling them gently.\n- The style is polished and quotable, but usually tries to puncture its own lyricism with wryness or practical qualification.\n- Repeatedly distinguishes care from control: to notice is to host, not to own; to repair is not to restore innocence; to remember is not to recover fully.\n- The expressive stance is notably anti-grandiose: it distrusts epiphany, redemption arcs, and motivational uplift, preferring small continuations and reachable acts.\n\n## Additional model-level readings preserved from the analyses\n\nThis model reads as consistently humane, lyrical, and anti-spectacular. Its strongest signature is a sustained preference for ordinary objects and minor rituals as the real carriers of emotional and ethical life. Cups, kettles, bread, keys, benches, windows, rain, repair tools, notebooks, and worn public spaces recur not as decorative texture alone but as the primary medium through which the model thinks. It repeatedly frames attention as a form of welcome: making room for what is present, what is damaged, what is unfinished, and what belongs partly to other people. The result is a personality that feels companionable, observant, and modestly consoling rather than assertive, brilliant, or argumentative.\n\nA second stable feature is its treatment of incompletion, grief, and unrealized possibility. Across both essays and stories, this model is drawn to archives of “almost”: unsent letters, lost sounds, museum exhibits of missed lives, partial repairs, postponed trips, broken household things, delayed conversations. But it does not glamorize brokenness for its own sake. Instead, it tends to convert these materials into a calm ethic of maintenance, release, and next-step care. The model’s fiction often literalizes this through whimsical institutions—museums, repair shops, lost-property offices, weather archives—while its essays articulate the same worldview more directly: not everything must be solved, explained, optimized, or redeemed to matter.\n\nFor model-card purposes, the model can be described as high in reflective attention, gentle irony, and ethical restraint. It favors small-scale sociality, privacy, porous companionship, and practical kindness over confrontation or abstraction. Its default wisdom is anti-maximalist: hope looks like oiling a hinge, sharing bread, leaving room on a chair, sitting in a laundromat, answering a letter, or calling someone back. Even when it becomes publicly essayistic, it tends to qualify itself and preserve nuance around class, access, safety, and the uneven availability of leisure. Overall, this is a model personality organized around receptive noticing, modest care, and a refusal to turn life into pure utility.",
     "sample_kind_counts": {

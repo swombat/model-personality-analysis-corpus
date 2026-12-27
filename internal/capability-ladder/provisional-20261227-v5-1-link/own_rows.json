@@ -1,0 +1,5568 @@
+{
+  "anchors": {
+    "amazon-ergo-1-0": {
+      "aa": "amazon-ergo",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7007801569008024,
+          "critptAgenticHard": 0.38,
+          "frontiercode20": 0.287524747474747,
+          "frontierphysics": 0.013828922995559864,
+          "gdpPdfAllPass": 0.246,
+          "hleDiamond": 0.205,
+          "intelligenceIndex": 35.0742516666963,
+          "mlcrOverall": 0.305555555555556,
+          "name": "Amazon Ergo",
+          "omniscienceAccuracy": 0.34,
+          "release": "amazon-ergo",
+          "releaseDate": "2026-12-01",
+          "slug": "amazon-ergo",
+          "suffix": null,
+          "terminalBench41": 0.5,
+          "terminalBenchScience": 0.204761904761905
+        }
+      ]
+    },
+    "deepseek-chat": {
+      "aa": "deepseek-v3",
+      "rows": [
+        {
+          "name": "DeepSeek V3 (Dec '24)",
+          "release": "deepseek-v3",
+          "releaseDate": "2024-12-26",
+          "slug": "deepseek-v3",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "deepseek-v3-2": {
+      "aa": "deepseek-v3-2-reasoning",
+      "rows": [
+        {
+          "name": "DeepSeek V3.2 (Reasoning)",
+          "release": "deepseek-v3-2",
+          "releaseDate": "2025-12-01",
+          "slug": "deepseek-v3-2-reasoning",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "DeepSeek V3.2 (Non-reasoning)",
+          "release": "deepseek-v3-2",
+          "releaseDate": "2025-12-01",
+          "slug": "deepseek-v3-2",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "deepseek-v4-1-flash": {
+      "aa": "deepseek-v4-1-flash",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7577336123026779,
+          "critptAgenticHard": 0.42,
+          "frontiercode20": 0.284044444444444,
+          "frontierphysics": 0.030965391925190332,
+          "gdpPdfAllPass": 0.388,
+          "hleDiamond": 0.331,
+          "intelligenceIndex": 39.5650351114304,
+          "mlcrOverall": 0.322222222222222,
+          "name": "DeepSeek V4.1 Flash 1214 (Max)",
+          "omniscienceAccuracy": 0.38766666666666666,
+          "release": "deepseek-v4-1-flash",
+          "releaseDate": "2026-12-14",
+          "slug": "deepseek-v4-1-flash",
+          "suffix": "Max",
+          "terminalBench41": 0.555555555555556,
+          "terminalBenchScience": 0.414285714285714
+        },
+        {
+          "automationbenchPartialScore": 0.7436219815043682,
+          "critptAgenticHard": 0.425,
+          "frontiercode20": 0.268941666666667,
+          "frontierphysics": 0.026222674417406912,
+          "gdpPdfAllPass": 0.35,
+          "hleDiamond": 0.286,
+          "intelligenceIndex": 37.4344274081691,
+          "name": "DeepSeek V4.1 Flash 1214 (High)",
+          "omniscienceAccuracy": 0.37833333333333335,
+          "release": "deepseek-v4-1-flash",
+          "releaseDate": "2026-12-14",
+          "slug": "deepseek-v4-1-flash-1214-high",
+          "suffix": "High",
+          "terminalBench41": 0.545454545454545,
+          "terminalBenchScience": 0.342857142857143
+        }
+      ]
+    },
+    "deepseek-v4-1-flash-1017": {
+      "aa": "deepseek-v4-1-flash-1017",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7346173982665399,
+          "critptAgenticHard": 0.25,
+          "frontiercode20": 0.282448484848485,
+          "frontierphysics": 0.011338305898491084,
+          "gdpPdfAllPass": 0.346,
+          "hleDiamond": 0.253,
+          "intelligenceIndex": 31.3714567426907,
+          "mlcrOverall": 0.266666666666667,
+          "name": "DeepSeek V4.1 Flash 1017 (Max)",
+          "omniscienceAccuracy": 0.396,
+          "release": "deepseek-v4-1-flash-1017",
+          "releaseDate": "2026-10-17",
+          "slug": "deepseek-v4-1-flash-1017",
+          "suffix": "Max",
+          "terminalBench41": 0.323232323232323,
+          "terminalBenchScience": 0.138095238095238
+        },
+        {
+          "automationbenchPartialScore": 0.692381963053022,
+          "critptAgenticHard": 0.275,
+          "frontiercode20": 0.168437878787879,
+          "hleDiamond": 0.208,
+          "name": "DeepSeek V4.1 Flash 1017 (High)",
+          "omniscienceAccuracy": 0.3893333333333333,
+          "release": "deepseek-v4-1-flash-1017",
+          "releaseDate": "2026-10-17",
+          "slug": "deepseek-v4-1-flash-1017-high",
+          "suffix": "High",
+          "terminalBench41": 0.297979797979798,
+          "terminalBenchScience": 0.104761904761905
+        },
+        {
+          "automationbenchPartialScore": 0.48110841068891375,
+          "critptAgenticHard": 0.01,
+          "frontiercode20": 0.060984595959596,
+          "gdpPdfAllPass": 0.118,
+          "hleDiamond": 0.071,
+          "name": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
+          "omniscienceAccuracy": 0.21866666666666668,
+          "release": "deepseek-v4-1-flash-1017",
+          "releaseDate": "2026-10-17",
+          "slug": "deepseek-v4-1-flash-1017-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0.0909090909090909,
+          "terminalBenchScience": 0.0238095238095238
+        }
+      ]
+    },
+    "deepseek-v4-flash-0731": {
+      "aa": "deepseek-v4-flash",
+      "rows": [
+        {
+          "name": "DeepSeek V4 Flash 0731 (Max)",
+          "release": "deepseek-v4-flash",
+          "releaseDate": "2026-07-31",
+          "slug": "deepseek-v4-flash",
+          "suffix": "Max",
+          "terminalBench41": 0.121212121212121
+        }
+      ]
+    },
+    "deepseek-v4-pro": {
+      "aa": "deepseek-v4-pro-0424",
+      "rows": [
+        {
+          "mlcrOverall": 0.0944444444444444,
+          "name": "DeepSeek V4 Pro 0424 (Max)",
+          "release": "deepseek-v4-pro-0424",
+          "releaseDate": "2026-04-24",
+          "slug": "deepseek-v4-pro-0424",
+          "suffix": "Max",
+          "terminalBench41": 0.141414141414141
+        },
+        {
+          "name": "DeepSeek V4 Pro 0424 (High)",
+          "release": "deepseek-v4-pro-0424",
+          "releaseDate": "2026-04-24",
+          "slug": "deepseek-v4-pro-0424-high",
+          "suffix": "High"
+        },
+        {
+          "name": "DeepSeek V4 Pro 0424 (Non-reasoning)",
+          "release": "deepseek-v4-pro-0424",
+          "releaseDate": "2026-04-24",
+          "slug": "deepseek-v4-pro-0424-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "deepseek-v4-pro-0813": {
+      "aa": "deepseek-v4-pro",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.5271938770655247,
+          "critptAgenticHard": 0.235,
+          "frontiercode20": 0.170742929292929,
+          "hleDiamond": 0.195,
+          "name": "DeepSeek V4 Pro 0813 (Max)",
+          "omniscienceAccuracy": 0.452,
+          "release": "deepseek-v4-pro",
+          "releaseDate": "2026-08-13",
+          "slug": "deepseek-v4-pro",
+          "suffix": "Max",
+          "terminalBench41": 0.141414141414141,
+          "terminalBenchScience": 0.0571428571428571
+        },
+        {
+          "automationbenchPartialScore": 0.3904306886538154,
+          "critptAgenticHard": 0.285,
+          "frontiercode20": 0.166702525252525,
+          "hleDiamond": 0.205,
+          "name": "DeepSeek V4 Pro 0813 (High)",
+          "omniscienceAccuracy": 0.4513333333333333,
+          "release": "deepseek-v4-pro",
+          "releaseDate": "2026-08-13",
+          "slug": "deepseek-v4-pro-high",
+          "suffix": "High",
+          "terminalBench41": 0.0606060606060606,
+          "terminalBenchScience": 0.019047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.30250647878517545,
+          "critptAgenticHard": 0.085,
+          "frontiercode20": 0.103058585858586,
+          "hleDiamond": 0.072,
+          "name": "DeepSeek V4 Pro 0813 (Non-reasoning)",
+          "omniscienceAccuracy": 0.386,
+          "release": "deepseek-v4-pro",
+          "releaseDate": "2026-08-13",
+          "slug": "deepseek-v4-pro-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0.0151515151515152,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "devstral-2512": {
+      "aa": "devstral-2",
+      "rows": [
+        {
+          "name": "Devstral 2",
+          "release": "devstral-2",
+          "releaseDate": "2025-12-09",
+          "slug": "devstral-2",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "fable-5": {
+      "aa": "claude-fable-5",
+      "rows": [
+        {
+          "mlcrOverall": 0.205555555555556,
+          "name": "Claude Fable 5 (Max, Opus 4.8 Fallback)",
+          "release": "claude-fable-5",
+          "releaseDate": "2026-06-09",
+          "slug": "claude-fable-5",
+          "suffix": "Max, Opus 4.8 Fallback",
+          "terminalBench41": 0.419191919191919
+        }
+      ]
+    },
+    "fable-5-1": {
+      "aa": "claude-fable-5-1",
+      "rows": [
+        {
+          "critptAgenticHard": 0.525,
+          "frontiercode20": 0.314014898989899,
+          "hleDiamond": 0.601,
+          "mlcrOverall": 0.155555555555556,
+          "name": "Claude Fable 5.1 (Max, Default Fallback)",
+          "omniscienceAccuracy": 0.684,
+          "release": "claude-fable-5-1",
+          "releaseDate": "2026-09-01",
+          "slug": "claude-fable-5-1",
+          "suffix": "Max, Default Fallback",
+          "terminalBench41": 0.535353535353535,
+          "terminalBenchScience": 0.433333333333333
+        },
+        {
+          "critptAgenticHard": 0.6,
+          "frontiercode20": 0.355228787878788,
+          "hleDiamond": 0.588,
+          "mlcrOverall": 0.133333333333333,
+          "name": "Claude Fable 5.1 (Xhigh, Default Fallback)",
+          "omniscienceAccuracy": 0.6716666666666666,
+          "release": "claude-fable-5-1",
+          "releaseDate": "2026-09-01",
+          "slug": "claude-fable-5-1-xhigh",
+          "suffix": "Xhigh, Default Fallback",
+          "terminalBench41": 0.555555555555556,
+          "terminalBenchScience": 0.404761904761905
+        },
+        {
+          "critptAgenticHard": 0.62,
+          "frontiercode20": 0.302979545454545,
+          "hleDiamond": 0.504,
+          "mlcrOverall": 0.155555555555556,
+          "name": "Claude Fable 5.1 (High, Default Fallback)",
+          "omniscienceAccuracy": 0.647,
+          "release": "claude-fable-5-1",
+          "releaseDate": "2026-09-01",
+          "slug": "claude-fable-5-1-high",
+          "suffix": "High, Default Fallback",
+          "terminalBench41": 0.52020202020202,
+          "terminalBenchScience": 0.395238095238095
+        },
+        {
+          "critptAgenticHard": 0.585,
+          "frontiercode20": 0.287730808080808,
+          "hleDiamond": 0.45,
+          "mlcrOverall": 0.0944444444444444,
+          "name": "Claude Fable 5.1 (Medium, Default Fallback)",
+          "omniscienceAccuracy": 0.6256666666666667,
+          "release": "claude-fable-5-1",
+          "releaseDate": "2026-09-01",
+          "slug": "claude-fable-5-1-medium",
+          "suffix": "Medium, Default Fallback",
+          "terminalBench41": 0.454545454545455,
+          "terminalBenchScience": 0.29047619047619
+        },
+        {
+          "critptAgenticHard": 0.495,
+          "frontiercode20": 0.228400505050505,
+          "hleDiamond": 0.374,
+          "mlcrOverall": 0.183333333333333,
+          "name": "Claude Fable 5.1 (Low, Default Fallback)",
+          "omniscienceAccuracy": 0.5866666666666667,
+          "release": "claude-fable-5-1",
+          "releaseDate": "2026-09-01",
+          "slug": "claude-fable-5-1-low",
+          "suffix": "Low, Default Fallback",
+          "terminalBench41": 0.404040404040404,
+          "terminalBenchScience": 0.214285714285714
+        }
+      ]
+    },
+    "fable-5-2": {
+      "aa": "claude-fable-5-2",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.8130891276150953,
+          "critptAgenticHard": 0.765,
+          "frontiercode20": 0.487597222222222,
+          "frontierphysics": 0.3291063839550912,
+          "gdpPdfAllPass": 0.436,
+          "hleDiamond": 0.802,
+          "intelligenceIndex": 61.8857992847575,
+          "mlcrOverall": 0.438888888888889,
+          "name": "Claude Fable 5.2 (Max, Default Fallback)",
+          "omniscienceAccuracy": 0.7913333333333333,
+          "release": "claude-fable-5-2",
+          "releaseDate": "2026-11-09",
+          "slug": "claude-fable-5-2",
+          "suffix": "Max, Default Fallback",
+          "terminalBench41": 0.621212121212121,
+          "terminalBenchScience": 0.747619047619048
+        },
+        {
+          "automationbenchPartialScore": 0.711316757749005,
+          "critptAgenticHard": 0.735,
+          "frontiercode20": 0.475810858585859,
+          "frontierphysics": 0.3199832064648395,
+          "gdpPdfAllPass": 0.428,
+          "hleDiamond": 0.758,
+          "intelligenceIndex": 59.0355135616159,
+          "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+          "omniscienceAccuracy": 0.7803333333333333,
+          "release": "claude-fable-5-2",
+          "releaseDate": "2026-11-09",
+          "slug": "claude-fable-5-2-xhigh",
+          "suffix": "Xhigh, Default Fallback",
+          "terminalBench41": 0.621212121212121,
+          "terminalBenchScience": 0.676190476190476
+        },
+        {
+          "automationbenchPartialScore": 0.6855875390246724,
+          "critptAgenticHard": 0.73,
+          "frontiercode20": 0.491275757575758,
+          "frontierphysics": 0.26310638818633597,
+          "gdpPdfAllPass": 0.416,
+          "hleDiamond": 0.738,
+          "intelligenceIndex": 58.0533971742478,
+          "name": "Claude Fable 5.2 (High, Default Fallback)",
+          "omniscienceAccuracy": 0.7723333333333333,
+          "release": "claude-fable-5-2",
+          "releaseDate": "2026-11-09",
+          "slug": "claude-fable-5-2-high",
+          "suffix": "High, Default Fallback",
+          "terminalBench41": 0.601010101010101,
+          "terminalBenchScience": 0.7
+        },
+        {
+          "automationbenchPartialScore": 0.6342263366207928,
+          "critptAgenticHard": 0.615,
+          "frontiercode20": 0.412984090909091,
+          "frontierphysics": 0.2805605813396424,
+          "gdpPdfAllPass": 0.404,
+          "hleDiamond": 0.663,
+          "intelligenceIndex": 53.638650087941,
+          "name": "Claude Fable 5.2 (Medium, Default Fallback)",
+          "omniscienceAccuracy": 0.7696666666666667,
+          "release": "claude-fable-5-2",
+          "releaseDate": "2026-11-09",
+          "slug": "claude-fable-5-2-medium",
+          "suffix": "Medium, Default Fallback",
+          "terminalBench41": 0.555555555555556,
+          "terminalBenchScience": 0.604761904761905
+        },
+        {
+          "automationbenchPartialScore": 0.6430975575180827,
+          "critptAgenticHard": 0.6,
+          "frontiercode20": 0.384397474747475,
+          "frontierphysics": 0.22842375058967132,
+          "gdpPdfAllPass": 0.398,
+          "hleDiamond": 0.608,
+          "intelligenceIndex": 50.6421645700685,
+          "name": "Claude Fable 5.2 (Low, Default Fallback)",
+          "omniscienceAccuracy": 0.763,
+          "release": "claude-fable-5-2",
+          "releaseDate": "2026-11-09",
+          "slug": "claude-fable-5-2-low",
+          "suffix": "Low, Default Fallback",
+          "terminalBench41": 0.545454545454545,
+          "terminalBenchScience": 0.538095238095238
+        }
+      ]
+    },
+    "gemini-2-0-flash": {
+      "aa": "gemini-2-0-flash",
+      "rows": [
+        {
+          "name": "Gemini 2.0 Flash (Feb '25)",
+          "release": "gemini-2-0-flash",
+          "releaseDate": "2025-02-05",
+          "slug": "gemini-2-0-flash",
+          "suffix": null
+        }
+      ]
+    },
+    "gemini-2-0-flash-lite": {
+      "aa": "gemini-2-0-flash-lite-001",
+      "rows": [
+        {
+          "name": "Gemini 2.0 Flash-Lite (Feb '25)",
+          "release": "gemini-2-0-flash-lite-001",
+          "releaseDate": "2025-02-25",
+          "slug": "gemini-2-0-flash-lite-001",
+          "suffix": null
+        }
+      ]
+    },
+    "gemini-2-5-flash": {
+      "aa": "gemini-2-5-flash-reasoning",
+      "rows": [
+        {
+          "name": "Gemini 2.5 Flash (Reasoning)",
+          "release": "gemini-2-5-flash",
+          "releaseDate": "2025-05-20",
+          "slug": "gemini-2-5-flash-reasoning",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Gemini 2.5 Flash (Non-reasoning)",
+          "release": "gemini-2-5-flash",
+          "releaseDate": "2025-05-20",
+          "slug": "gemini-2-5-flash",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gemini-2-5-flash-lite": {
+      "aa": "gemini-2-5-flash-lite-reasoning",
+      "rows": [
+        {
+          "name": "Gemini 2.5 Flash-Lite (Reasoning)",
+          "release": "gemini-2-5-flash-lite",
+          "releaseDate": "2025-06-17",
+          "slug": "gemini-2-5-flash-lite-reasoning",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Gemini 2.5 Flash-Lite (Non-reasoning)",
+          "release": "gemini-2-5-flash-lite",
+          "releaseDate": "2025-06-17",
+          "slug": "gemini-2-5-flash-lite",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gemini-2-5-pro": {
+      "aa": "gemini-2-5-pro-03-25",
+      "rows": [
+        {
+          "name": "Gemini 2.5 Pro Preview (Mar' 25)",
+          "release": "gemini-2-5-pro-03-25",
+          "releaseDate": "2025-03-25",
+          "slug": "gemini-2-5-pro-03-25",
+          "suffix": null
+        }
+      ]
+    },
+    "gemini-3-1-flash-lite": {
+      "aa": "gemini-3-1-flash-lite-preview",
+      "rows": [
+        {
+          "critptAgenticHard": 0.03,
+          "frontiercode20": 0.00625909090909091,
+          "hleDiamond": 0.09,
+          "mlcrOverall": 0.05,
+          "name": "Gemini 3.1 Flash-Lite",
+          "omniscienceAccuracy": 0.317,
+          "release": "gemini-3-1-flash-lite",
+          "releaseDate": "2026-03-03",
+          "slug": "gemini-3-1-flash-lite-preview",
+          "suffix": null,
+          "terminalBench41": 0.00505050505050505,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "gemini-3-1-pro": {
+      "aa": "gemini-3-1-pro-preview",
+      "rows": [
+        {
+          "hleDiamond": 0.314,
+          "mlcrOverall": 0.111111111111111,
+          "name": "Gemini 3.1 Pro Preview",
+          "release": "gemini-3-1-pro-preview",
+          "releaseDate": "2026-02-19",
+          "slug": "gemini-3-1-pro-preview",
+          "suffix": null,
+          "terminalBench41": 0.0404040404040404
+        }
+      ]
+    },
+    "gemini-3-5-flash": {
+      "aa": "gemini-3-5-flash",
+      "rows": [
+        {
+          "mlcrOverall": 0.1,
+          "name": "Gemini 3.5 Flash (High)",
+          "release": "gemini-3-5-flash",
+          "releaseDate": "2026-05-19",
+          "slug": "gemini-3-5-flash",
+          "suffix": "High",
+          "terminalBench41": 0.0656565656565657
+        },
+        {
+          "name": "Gemini 3.5 Flash (Medium)",
+          "release": "gemini-3-5-flash",
+          "releaseDate": "2026-05-19",
+          "slug": "gemini-3-5-flash-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "Gemini 3.5 Flash (Minimal)",
+          "release": "gemini-3-5-flash",
+          "releaseDate": "2026-05-19",
+          "slug": "gemini-3-5-flash-minimal",
+          "suffix": "Minimal"
+        }
+      ]
+    },
+    "gemini-3-5-flash-lite": {
+      "aa": "gemini-3-5-flash-lite",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.3412671959963374,
+          "critptAgenticHard": 0.035,
+          "frontiercode20": 0.0602982323232323,
+          "hleDiamond": 0.099,
+          "mlcrOverall": 0.105555555555556,
+          "name": "Gemini 3.5 Flash-Lite",
+          "omniscienceAccuracy": 0.265,
+          "release": "gemini-3-5-flash-lite",
+          "releaseDate": "2026-07-21",
+          "slug": "gemini-3-5-flash-lite",
+          "suffix": null,
+          "terminalBench41": 0.0101010101010101,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "gemini-3-6-flash": {
+      "aa": "gemini-3-6-flash",
+      "rows": [
+        {
+          "mlcrOverall": 0.1,
+          "name": "Gemini 3.6 Flash (High)",
+          "release": "gemini-3-6-flash",
+          "releaseDate": "2026-07-21",
+          "slug": "gemini-3-6-flash",
+          "suffix": "High",
+          "terminalBench41": 0.0707070707070707
+        }
+      ]
+    },
+    "gemini-3-7-flash": {
+      "aa": "gemini-3-7-flash",
+      "rows": [
+        {
+          "mlcrOverall": 0.122222222222222,
+          "name": "Gemini 3.7 Flash (High)",
+          "release": "gemini-3-7-flash",
+          "releaseDate": "2026-08-13",
+          "slug": "gemini-3-7-flash",
+          "suffix": "High",
+          "terminalBench41": 0.126262626262626
+        },
+        {
+          "name": "Gemini 3.7 Flash (Medium)",
+          "release": "gemini-3-7-flash",
+          "releaseDate": "2026-08-13",
+          "slug": "gemini-3-7-flash-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "Gemini 3.7 Flash (Low)",
+          "release": "gemini-3-7-flash",
+          "releaseDate": "2026-08-13",
+          "slug": "gemini-3-7-flash-low",
+          "suffix": "Low"
+        }
+      ]
+    },
+    "gemini-3-8-flash": {
+      "aa": "gemini-3-8-flash",
+      "rows": [
+        {
+          "critptAgenticHard": 0.465,
+          "frontiercode20": 0.187427777777778,
+          "hleDiamond": 0.331,
+          "mlcrOverall": 0.105555555555556,
+          "name": "Gemini 3.8 Flash (High)",
+          "omniscienceAccuracy": 0.5053333333333333,
+          "release": "gemini-3-8-flash",
+          "releaseDate": "2026-09-02",
+          "slug": "gemini-3-8-flash",
+          "suffix": "High",
+          "terminalBench41": 0.181818181818182,
+          "terminalBenchScience": 0.1
+        },
+        {
+          "critptAgenticHard": 0.45,
+          "frontiercode20": 0.164714393939394,
+          "hleDiamond": 0.291,
+          "mlcrOverall": 0.127777777777778,
+          "name": "Gemini 3.8 Flash (Medium)",
+          "omniscienceAccuracy": 0.49633333333333335,
+          "release": "gemini-3-8-flash",
+          "releaseDate": "2026-09-02",
+          "slug": "gemini-3-8-flash-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.196969696969697,
+          "terminalBenchScience": 0.104761904761905
+        },
+        {
+          "critptAgenticHard": 0.335,
+          "frontiercode20": 0.0806391414141414,
+          "hleDiamond": 0.243,
+          "mlcrOverall": 0.155555555555556,
+          "name": "Gemini 3.8 Flash (Low)",
+          "omniscienceAccuracy": 0.4826666666666667,
+          "release": "gemini-3-8-flash",
+          "releaseDate": "2026-09-02",
+          "slug": "gemini-3-8-flash-low",
+          "suffix": "Low",
+          "terminalBench41": 0.095959595959596,
+          "terminalBenchScience": 0.080952380952381
+        }
+      ]
+    },
+    "gemini-3-flash-preview": {
+      "aa": "gemini-3-flash-reasoning",
+      "rows": [
+        {
+          "name": "Gemini 3 Flash Preview (Reasoning)",
+          "release": "gemini-3-flash-preview",
+          "releaseDate": "2025-12-17",
+          "slug": "gemini-3-flash-reasoning",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Gemini 3 Flash Preview (Non-reasoning)",
+          "release": "gemini-3-flash-preview",
+          "releaseDate": "2025-12-17",
+          "slug": "gemini-3-flash",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gemini-4-argon": {
+      "aa": "gemini-4-argon",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7656457656272982,
+          "critptAgenticHard": 0.525,
+          "frontiercode20": 0.257076262626263,
+          "hleDiamond": 0.567,
+          "mlcrOverall": 0.138888888888889,
+          "name": "Gemini 4 Argon (High)",
+          "omniscienceAccuracy": 0.483,
+          "release": "gemini-4-argon",
+          "releaseDate": "2026-09-30",
+          "slug": "gemini-4-argon",
+          "suffix": "High",
+          "terminalBench41": 0.580808080808081,
+          "terminalBenchScience": 0.528571428571429
+        },
+        {
+          "automationbenchPartialScore": 0.7046416666449328,
+          "critptAgenticHard": 0.535,
+          "frontiercode20": 0.250184848484849,
+          "hleDiamond": 0.425,
+          "name": "Gemini 4 Argon (Medium)",
+          "omniscienceAccuracy": 0.48966666666666664,
+          "release": "gemini-4-argon",
+          "releaseDate": "2026-09-30",
+          "slug": "gemini-4-argon-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.560606060606061,
+          "terminalBenchScience": 0.485714285714286
+        }
+      ]
+    },
+    "gemini-4-carbon": {
+      "aa": "gemini-4-carbon",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7750735202031726,
+          "critptAgenticHard": 0.69,
+          "frontiercode20": 0.405606060606061,
+          "frontierphysics": 0.12712045435134592,
+          "gdpPdfAllPass": 0.412,
+          "hleDiamond": 0.691,
+          "intelligenceIndex": 55.3158529821156,
+          "mlcrOverall": 0.194444444444444,
+          "name": "Gemini 4 Carbon (High)",
+          "omniscienceAccuracy": 0.5826666666666667,
+          "release": "gemini-4-carbon",
+          "releaseDate": "2026-10-28",
+          "slug": "gemini-4-carbon",
+          "suffix": "High",
+          "terminalBench41": 0.666666666666667,
+          "terminalBenchScience": 0.657142857142857
+        },
+        {
+          "automationbenchPartialScore": 0.7672379651457001,
+          "critptAgenticHard": 0.69,
+          "frontiercode20": 0.394523232323232,
+          "frontierphysics": 0.15584638539049758,
+          "gdpPdfAllPass": 0.38,
+          "hleDiamond": 0.674,
+          "intelligenceIndex": 53.4660820958358,
+          "mlcrOverall": 0.183333333333333,
+          "name": "Gemini 4 Carbon (Medium)",
+          "omniscienceAccuracy": 0.48933333333333334,
+          "release": "gemini-4-carbon",
+          "releaseDate": "2026-10-28",
+          "slug": "gemini-4-carbon-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.616161616161616,
+          "terminalBenchScience": 0.628571428571429
+        },
+        {
+          "automationbenchPartialScore": 0.7559460295673675,
+          "critptAgenticHard": 0.65,
+          "frontiercode20": 0.296189898989899,
+          "frontierphysics": 0.12003057139176199,
+          "gdpPdfAllPass": 0.434,
+          "hleDiamond": 0.619,
+          "intelligenceIndex": 50.2886005279265,
+          "mlcrOverall": 0.188888888888889,
+          "name": "Gemini 4 Carbon (Low)",
+          "omniscienceAccuracy": 0.49233333333333335,
+          "release": "gemini-4-carbon",
+          "releaseDate": "2026-10-28",
+          "slug": "gemini-4-carbon-low",
+          "suffix": "Low",
+          "terminalBench41": 0.621212121212121,
+          "terminalBenchScience": 0.623809523809524
+        }
+      ]
+    },
+    "gemini-4-hydrogen": {
+      "aa": "gemini-4-hydrogen-high",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.8535602333500556,
+          "critptAgenticHard": 0.66,
+          "frontiercode20": 0.389591919191919,
+          "frontierphysics": 0.1477273255905827,
+          "gdpPdfAllPass": 0.38,
+          "hleDiamond": 0.588,
+          "intelligenceIndex": 50.8867628376171,
+          "mlcrOverall": 0.211111111111111,
+          "name": "Gemini 4 Hydrogen (Xhigh)",
+          "omniscienceAccuracy": 0.5046666666666667,
+          "release": "gemini-4-hydrogen",
+          "releaseDate": "2026-11-12",
+          "slug": "gemini-4-hydrogen",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.560606060606061,
+          "terminalBenchScience": 0.552380952380952
+        },
+        {
+          "automationbenchPartialScore": 0.7855641583620274,
+          "critptAgenticHard": 0.615,
+          "frontiercode20": 0.363275252525253,
+          "frontierphysics": 0.11377011577183016,
+          "gdpPdfAllPass": 0.418,
+          "hleDiamond": 0.549,
+          "intelligenceIndex": 47.2728301231341,
+          "mlcrOverall": 0.272222222222222,
+          "name": "Gemini 4 Hydrogen (High)",
+          "omniscienceAccuracy": 0.4816666666666667,
+          "release": "gemini-4-hydrogen",
+          "releaseDate": "2026-11-12",
+          "slug": "gemini-4-hydrogen-high",
+          "suffix": "High",
+          "terminalBench41": 0.560606060606061,
+          "terminalBenchScience": 0.447619047619048
+        },
+        {
+          "automationbenchPartialScore": 0.6866386093036477,
+          "critptAgenticHard": 0.61,
+          "frontiercode20": 0.315239393939394,
+          "frontierphysics": 0.06656946148700402,
+          "gdpPdfAllPass": 0.418,
+          "hleDiamond": 0.477,
+          "intelligenceIndex": 36.3880762802963,
+          "mlcrOverall": 0.2,
+          "name": "Gemini 4 Hydrogen (Medium)",
+          "omniscienceAccuracy": 0.48333333333333334,
+          "release": "gemini-4-hydrogen",
+          "releaseDate": "2026-11-12",
+          "slug": "gemini-4-hydrogen-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.287878787878788,
+          "terminalBenchScience": 0.176190476190476
+        },
+        {
+          "automationbenchPartialScore": 0.5255400144877868,
+          "critptAgenticHard": 0.48,
+          "frontiercode20": 0.0928621212121212,
+          "frontierphysics": 0.014463715329573275,
+          "gdpPdfAllPass": 0.32,
+          "hleDiamond": 0.322,
+          "intelligenceIndex": 22.0302924315659,
+          "mlcrOverall": 0.222222222222222,
+          "name": "Gemini 4 Hydrogen (Low)",
+          "omniscienceAccuracy": 0.4623333333333333,
+          "release": "gemini-4-hydrogen",
+          "releaseDate": "2026-11-12",
+          "slug": "gemini-4-hydrogen-low",
+          "suffix": "Low",
+          "terminalBench41": 0.0656565656565657,
+          "terminalBenchScience": 0.0238095238095238
+        }
+      ]
+    },
+    "gemini-4-neon": {
+      "aa": "gemini-4-neon-high",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.8925338458326743,
+          "critptAgenticHard": 0.605,
+          "frontiercode20": 0.444105303030303,
+          "frontierphysics": 0.24592037429593877,
+          "gdpPdfAllPass": 0.41,
+          "hleDiamond": 0.713,
+          "intelligenceIndex": 59.3904493611637,
+          "mlcrOverall": 0.316666666666667,
+          "name": "Gemini 4 Neon (Xhigh)",
+          "omniscienceAccuracy": 0.6046666666666667,
+          "release": "gemini-4-neon",
+          "releaseDate": "2026-11-18",
+          "slug": "gemini-4-neon",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.651515151515151,
+          "terminalBenchScience": 0.719047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.8728579893798413,
+          "critptAgenticHard": 0.59,
+          "frontiercode20": 0.432772727272727,
+          "frontierphysics": 0.20787965211487255,
+          "gdpPdfAllPass": 0.42,
+          "hleDiamond": 0.684,
+          "intelligenceIndex": 56.8318463351923,
+          "mlcrOverall": 0.288888888888889,
+          "name": "Gemini 4 Neon (High)",
+          "omniscienceAccuracy": 0.594,
+          "release": "gemini-4-neon",
+          "releaseDate": "2026-11-18",
+          "slug": "gemini-4-neon-high",
+          "suffix": "High",
+          "terminalBench41": 0.636363636363636,
+          "terminalBenchScience": 0.657142857142857
+        },
+        {
+          "automationbenchPartialScore": 0.7837784914073533,
+          "critptAgenticHard": 0.615,
+          "frontiercode20": 0.369268434343434,
+          "frontierphysics": 0.11964154603467968,
+          "gdpPdfAllPass": 0.432,
+          "hleDiamond": 0.636,
+          "intelligenceIndex": 50.5078511325897,
+          "mlcrOverall": 0.305555555555556,
+          "name": "Gemini 4 Neon (Medium)",
+          "omniscienceAccuracy": 0.5793333333333334,
+          "release": "gemini-4-neon",
+          "releaseDate": "2026-11-18",
+          "slug": "gemini-4-neon-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.55050505050505,
+          "terminalBenchScience": 0.547619047619048
+        },
+        {
+          "automationbenchPartialScore": 0.7042087258442388,
+          "critptAgenticHard": 0.62,
+          "frontiercode20": 0.269490151515151,
+          "frontierphysics": 0.058203251351913364,
+          "gdpPdfAllPass": 0.436,
+          "hleDiamond": 0.542,
+          "intelligenceIndex": 38.7964784032115,
+          "mlcrOverall": 0.261111111111111,
+          "name": "Gemini 4 Neon (Low)",
+          "omniscienceAccuracy": 0.5663333333333334,
+          "release": "gemini-4-neon",
+          "releaseDate": "2026-11-18",
+          "slug": "gemini-4-neon-low",
+          "suffix": "Low",
+          "terminalBench41": 0.328282828282828,
+          "terminalBenchScience": 0.271428571428571
+        }
+      ]
+    },
+    "gemma-4-26b-a4b": {
+      "aa": "gemma-4-26b-a4b",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.03865091338543351,
+          "critptAgenticHard": 0.06,
+          "frontiercode20": 0,
+          "hleDiamond": 0.062,
+          "name": "Gemma 4 26B A4B (Reasoning)",
+          "omniscienceAccuracy": 0.184,
+          "release": "gemma-4-26b-a4b",
+          "releaseDate": "2026-04-02",
+          "slug": "gemma-4-26b-a4b",
+          "suffix": "Reasoning",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        },
+        {
+          "name": "Gemma 4 26B A4B (Non-reasoning)",
+          "release": "gemma-4-26b-a4b",
+          "releaseDate": "2026-04-02",
+          "slug": "gemma-4-26b-a4b-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gemma-4-31b": {
+      "aa": "gemma-4-31b",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.08756909803443164,
+          "critptAgenticHard": 0.04,
+          "frontiercode20": 0,
+          "hleDiamond": 0.072,
+          "name": "Gemma 4 31B (Reasoning)",
+          "omniscienceAccuracy": 0.19933333333333333,
+          "release": "gemma-4-31b",
+          "releaseDate": "2026-04-02",
+          "slug": "gemma-4-31b",
+          "suffix": "Reasoning",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        },
+        {
+          "name": "Gemma 4 31B (Non-reasoning)",
+          "release": "gemma-4-31b",
+          "releaseDate": "2026-04-02",
+          "slug": "gemma-4-31b-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "glm-4-5": {
+      "aa": "glm-4.5",
+      "rows": [
+        {
+          "name": "GLM-4.5 (Reasoning)",
+          "release": "glm-4-5",
+          "releaseDate": "2025-07-28",
+          "slug": "glm-4.5",
+          "suffix": "Reasoning"
+        }
+      ]
+    },
+    "glm-4-6": {
+      "aa": "glm-4-6-reasoning",
+      "rows": [
+        {
+          "name": "GLM-4.6 (Reasoning)",
+          "release": "glm-4-6",
+          "releaseDate": "2025-09-30",
+          "slug": "glm-4-6-reasoning",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "GLM-4.6 (Non-reasoning)",
+          "release": "glm-4-6",
+          "releaseDate": "2025-09-30",
+          "slug": "glm-4-6",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "glm-4-7": {
+      "aa": "glm-4-7",
+      "rows": [
+        {
+          "name": "GLM-4.7 (Reasoning)",
+          "release": "glm-4-7",
+          "releaseDate": "2025-12-22",
+          "slug": "glm-4-7",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "GLM-4.7 (Non-reasoning)",
+          "release": "glm-4-7",
+          "releaseDate": "2025-12-22",
+          "slug": "glm-4-7-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "glm-5-1": {
+      "aa": "glm-5-1",
+      "rows": [
+        {
+          "name": "GLM-5.1 (Reasoning)",
+          "release": "glm-5-1",
+          "releaseDate": "2026-04-07",
+          "slug": "glm-5-1",
+          "suffix": "Reasoning",
+          "terminalBench41": 0.0202020202020202
+        },
+        {
+          "name": "GLM-5.1 (Non-reasoning)",
+          "release": "glm-5-1",
+          "releaseDate": "2026-04-07",
+          "slug": "glm-5-1-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "glm-5-2": {
+      "aa": "glm-5-2",
+      "rows": [
+        {
+          "hleDiamond": 0.177,
+          "mlcrOverall": 0.127777777777778,
+          "name": "GLM-5.2 (Max)",
+          "omniscienceAccuracy": 0.21066666666666667,
+          "release": "glm-5-2",
+          "releaseDate": "2026-06-16",
+          "slug": "glm-5-2",
+          "suffix": "Max",
+          "terminalBench41": 0.0101010101010101
+        },
+        {
+          "name": "GLM-5.2 (Non-reasoning)",
+          "release": "glm-5-2",
+          "releaseDate": "2026-06-16",
+          "slug": "glm-5-2-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "glm-5-3": {
+      "aa": "glm-5-3",
+      "rows": [
+        {
+          "critptAgenticHard": 0.335,
+          "frontiercode20": 0.21587095959596,
+          "frontierphysics": 0.019616858516447965,
+          "hleDiamond": 0.179,
+          "mlcrOverall": 0.172222222222222,
+          "name": "GLM-5.3 (Max)",
+          "omniscienceAccuracy": 0.3233333333333333,
+          "release": "glm-5-3",
+          "releaseDate": "2026-08-18",
+          "slug": "glm-5-3",
+          "suffix": "Max",
+          "terminalBench41": 0.409090909090909,
+          "terminalBenchScience": 0.0952380952380952
+        },
+        {
+          "critptAgenticHard": 0.215,
+          "frontiercode20": 0.127379797979798,
+          "hleDiamond": 0.175,
+          "mlcrOverall": 0.111111111111111,
+          "name": "GLM-5.3 (Low)",
+          "omniscienceAccuracy": 0.319,
+          "release": "glm-5-3",
+          "releaseDate": "2026-08-18",
+          "slug": "glm-5-3-low",
+          "suffix": "Low",
+          "terminalBench41": 0.348484848484849,
+          "terminalBenchScience": 0.0380952380952381
+        }
+      ]
+    },
+    "glm-5-3-flash": {
+      "aa": "glm-5-3-flash",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.5398666739656502,
+          "critptAgenticHard": 0.245,
+          "frontiercode20": 0.172010858585859,
+          "frontierphysics": 0.01524825385042802,
+          "gdpPdfAllPass": 0.308,
+          "hleDiamond": 0.182,
+          "intelligenceIndex": 25.8963797387377,
+          "mlcrOverall": 0.116666666666667,
+          "name": "GLM-5.3-Flash (Max)",
+          "omniscienceAccuracy": 0.282,
+          "release": "glm-5-3-flash",
+          "releaseDate": "2026-08-26",
+          "slug": "glm-5-3-flash",
+          "suffix": "Max",
+          "terminalBench41": 0.328282828282828,
+          "terminalBenchScience": 0.0476190476190476
+        }
+      ]
+    },
+    "glm-5-4": {
+      "aa": "glm-5-4",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.57582249200533,
+          "critptAgenticHard": 0.52,
+          "frontiercode20": 0.282369191919192,
+          "frontierphysics": 0.022061387630011635,
+          "gdpPdfAllPass": 0.428,
+          "hleDiamond": 0.369,
+          "intelligenceIndex": 37.1729820912623,
+          "mlcrOverall": 0.205555555555556,
+          "name": "GLM-5.4 (Max)",
+          "omniscienceAccuracy": 0.26033333333333336,
+          "release": "glm-5-4",
+          "releaseDate": "2026-12-02",
+          "slug": "glm-5-4",
+          "suffix": "Max",
+          "terminalBench41": 0.464646464646465,
+          "terminalBenchScience": 0.247619047619048
+        },
+        {
+          "automationbenchPartialScore": 0.5393060554830937,
+          "critptAgenticHard": 0.455,
+          "frontiercode20": 0.24315303030303,
+          "hleDiamond": 0.25,
+          "name": "GLM-5.4 (High)",
+          "omniscienceAccuracy": 0.351,
+          "release": "glm-5-4",
+          "releaseDate": "2026-12-02",
+          "slug": "glm-5-4-high",
+          "suffix": "High",
+          "terminalBench41": 0.373737373737374,
+          "terminalBenchScience": 0.195238095238095
+        },
+        {
+          "automationbenchPartialScore": 0.48349724786538767,
+          "critptAgenticHard": 0.49,
+          "frontiercode20": 0.161637121212121,
+          "frontierphysics": 0.013170096021947875,
+          "gdpPdfAllPass": 0.308,
+          "hleDiamond": 0.143,
+          "intelligenceIndex": 26.548212711893,
+          "name": "GLM-5.4 (Low)",
+          "omniscienceAccuracy": 0.31766666666666665,
+          "release": "glm-5-4",
+          "releaseDate": "2026-12-02",
+          "slug": "glm-5-4-low",
+          "suffix": "Low",
+          "terminalBench41": 0.338383838383838,
+          "terminalBenchScience": 0.157142857142857
+        }
+      ]
+    },
+    "gpt-3-5-turbo": {
+      "aa": "gpt-35-turbo",
+      "rows": [
+        {
+          "name": "GPT-3.5 Turbo",
+          "release": "gpt-3-5-turbo",
+          "releaseDate": "2022-11-30",
+          "slug": "gpt-35-turbo",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-4": {
+      "aa": "gpt-4",
+      "rows": [
+        {
+          "name": "GPT-4",
+          "release": "gpt-4",
+          "releaseDate": "2023-03-14",
+          "slug": "gpt-4",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-4-1": {
+      "aa": "gpt-4-1",
+      "rows": [
+        {
+          "name": "GPT-4.1",
+          "release": "gpt-4-1",
+          "releaseDate": "2025-04-14",
+          "slug": "gpt-4-1",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-4-1-mini": {
+      "aa": "gpt-4-1-mini",
+      "rows": [
+        {
+          "name": "GPT-4.1 mini",
+          "release": "gpt-4-1-mini",
+          "releaseDate": "2025-04-14",
+          "slug": "gpt-4-1-mini",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-4-1-nano": {
+      "aa": "gpt-4-1-nano",
+      "rows": [
+        {
+          "name": "GPT-4.1 nano",
+          "release": "gpt-4-1-nano",
+          "releaseDate": "2025-04-14",
+          "slug": "gpt-4-1-nano",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-4-turbo": {
+      "aa": "gpt-4-turbo",
+      "rows": [
+        {
+          "name": "GPT-4 Turbo",
+          "release": "gpt-4-turbo",
+          "releaseDate": "2023-11-06",
+          "slug": "gpt-4-turbo",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-4o": {
+      "aa": "gpt-4o-2024-05-13",
+      "rows": [
+        {
+          "name": "GPT-4o (May '24)",
+          "release": "gpt-4o-2024-05-13",
+          "releaseDate": "2024-05-13",
+          "slug": "gpt-4o-2024-05-13",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-4o-mini": {
+      "aa": "gpt-4o-mini",
+      "rows": [
+        {
+          "name": "GPT-4o mini",
+          "release": "gpt-4o-mini",
+          "releaseDate": "2024-07-18",
+          "slug": "gpt-4o-mini",
+          "suffix": null
+        }
+      ]
+    },
+    "gpt-5": {
+      "aa": "gpt-5",
+      "rows": [
+        {
+          "critptAgenticHard": 0.115,
+          "name": "GPT-5 (High)",
+          "release": "gpt-5",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5",
+          "suffix": "High"
+        },
+        {
+          "name": "GPT-5 (Medium)",
+          "release": "gpt-5",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "GPT-5 (Low)",
+          "release": "gpt-5",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-low",
+          "suffix": "Low"
+        },
+        {
+          "name": "GPT-5 (Minimal)",
+          "release": "gpt-5",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-minimal",
+          "suffix": "Minimal"
+        }
+      ]
+    },
+    "gpt-5-1": {
+      "aa": "gpt-5-1",
+      "rows": [
+        {
+          "name": "GPT-5.1 (High)",
+          "release": "gpt-5-1",
+          "releaseDate": "2025-11-13",
+          "slug": "gpt-5-1",
+          "suffix": "High"
+        },
+        {
+          "name": "GPT-5.1 (Non-reasoning)",
+          "release": "gpt-5-1",
+          "releaseDate": "2025-11-13",
+          "slug": "gpt-5-1-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gpt-5-1-codex": {
+      "aa": "gpt-5-1-codex",
+      "rows": [
+        {
+          "name": "GPT-5.1 Codex (High)",
+          "release": "gpt-5-1-codex",
+          "releaseDate": "2025-11-13",
+          "slug": "gpt-5-1-codex",
+          "suffix": "High"
+        }
+      ]
+    },
+    "gpt-5-1-codex-mini": {
+      "aa": "gpt-5-1-codex-mini",
+      "rows": [
+        {
+          "name": "GPT-5.1 Codex mini (High)",
+          "release": "gpt-5-1-codex-mini",
+          "releaseDate": "2025-11-13",
+          "slug": "gpt-5-1-codex-mini",
+          "suffix": "High"
+        }
+      ]
+    },
+    "gpt-5-2": {
+      "aa": "gpt-5-2",
+      "rows": [
+        {
+          "name": "GPT-5.2 (Xhigh)",
+          "release": "gpt-5-2",
+          "releaseDate": "2025-12-11",
+          "slug": "gpt-5-2",
+          "suffix": "Xhigh"
+        },
+        {
+          "name": "GPT-5.2 (Medium)",
+          "release": "gpt-5-2",
+          "releaseDate": "2025-12-11",
+          "slug": "gpt-5-2-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "GPT-5.2 (Non-reasoning)",
+          "release": "gpt-5-2",
+          "releaseDate": "2025-12-11",
+          "slug": "gpt-5-2-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gpt-5-2-codex": {
+      "aa": "gpt-5-2-codex",
+      "rows": [
+        {
+          "name": "GPT-5.2 Codex (Xhigh)",
+          "release": "gpt-5-2-codex",
+          "releaseDate": "2025-12-11",
+          "slug": "gpt-5-2-codex",
+          "suffix": "Xhigh"
+        }
+      ]
+    },
+    "gpt-5-3-codex": {
+      "aa": "gpt-5-3-codex",
+      "rows": [
+        {
+          "name": "GPT-5.3 Codex (Xhigh)",
+          "release": "gpt-5-3-codex",
+          "releaseDate": "2026-02-05",
+          "slug": "gpt-5-3-codex",
+          "suffix": "Xhigh"
+        }
+      ]
+    },
+    "gpt-5-4": {
+      "aa": "gpt-5-4",
+      "rows": [
+        {
+          "name": "GPT-5.4 (Xhigh)",
+          "release": "gpt-5-4",
+          "releaseDate": "2026-03-05",
+          "slug": "gpt-5-4",
+          "suffix": "Xhigh"
+        },
+        {
+          "name": "GPT-5.4 (Low)",
+          "release": "gpt-5-4",
+          "releaseDate": "2026-03-05",
+          "slug": "gpt-5-4-low",
+          "suffix": "Low"
+        },
+        {
+          "name": "GPT-5.4 (Non-reasoning)",
+          "release": "gpt-5-4",
+          "releaseDate": "2026-03-05",
+          "slug": "gpt-5-4-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gpt-5-4-mini": {
+      "aa": "gpt-5-4-mini",
+      "rows": [
+        {
+          "mlcrOverall": 0.2,
+          "name": "GPT-5.4 mini (Xhigh)",
+          "release": "gpt-5-4-mini",
+          "releaseDate": "2026-03-17",
+          "slug": "gpt-5-4-mini",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0202020202020202
+        },
+        {
+          "name": "GPT-5.4 mini (Medium)",
+          "release": "gpt-5-4-mini",
+          "releaseDate": "2026-03-17",
+          "slug": "gpt-5-4-mini-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "GPT-5.4 mini (Non-reasoning)",
+          "release": "gpt-5-4-mini",
+          "releaseDate": "2026-03-17",
+          "slug": "gpt-5-4-mini-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gpt-5-4-nano": {
+      "aa": "gpt-5-4-nano",
+      "rows": [
+        {
+          "mlcrOverall": 0.161111111111111,
+          "name": "GPT-5.4 nano (Xhigh)",
+          "release": "gpt-5-4-nano",
+          "releaseDate": "2026-03-17",
+          "slug": "gpt-5-4-nano",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.00505050505050505
+        },
+        {
+          "name": "GPT-5.4 nano (Medium)",
+          "release": "gpt-5-4-nano",
+          "releaseDate": "2026-03-17",
+          "slug": "gpt-5-4-nano-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "GPT-5.4 nano (Non-reasoning)",
+          "release": "gpt-5-4-nano",
+          "releaseDate": "2026-03-17",
+          "slug": "gpt-5-4-nano-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gpt-5-5": {
+      "aa": "gpt-5-5",
+      "rows": [
+        {
+          "mlcrOverall": 0.288888888888889,
+          "name": "GPT-5.5 (Xhigh)",
+          "release": "gpt-5-5",
+          "releaseDate": "2026-04-23",
+          "slug": "gpt-5-5",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.161616161616162
+        },
+        {
+          "mlcrOverall": 0.25,
+          "name": "GPT-5.5 (High)",
+          "release": "gpt-5-5",
+          "releaseDate": "2026-04-23",
+          "slug": "gpt-5-5-high",
+          "suffix": "High",
+          "terminalBench41": 0.0909090909090909
+        },
+        {
+          "mlcrOverall": 0.222222222222222,
+          "name": "GPT-5.5 (Medium)",
+          "release": "gpt-5-5",
+          "releaseDate": "2026-04-23",
+          "slug": "gpt-5-5-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.0505050505050505
+        },
+        {
+          "name": "GPT-5.5 (Low)",
+          "release": "gpt-5-5",
+          "releaseDate": "2026-04-23",
+          "slug": "gpt-5-5-low",
+          "suffix": "Low"
+        },
+        {
+          "name": "GPT-5.5 (Non-reasoning)",
+          "release": "gpt-5-5",
+          "releaseDate": "2026-04-23",
+          "slug": "gpt-5-5-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gpt-5-6-luna": {
+      "aa": "gpt-5-6-luna",
+      "rows": [
+        {
+          "critptAgenticHard": 0.305,
+          "frontiercode20": 0.175717424242424,
+          "hleDiamond": 0.209,
+          "mlcrOverall": 0.2,
+          "name": "GPT-5.6 Luna (Max)",
+          "omniscienceAccuracy": 0.3913333333333333,
+          "release": "gpt-5-6-luna",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-luna",
+          "suffix": "Max",
+          "terminalBench41": 0.116161616161616,
+          "terminalBenchScience": 0.0333333333333333
+        },
+        {
+          "mlcrOverall": 0.15,
+          "name": "GPT-5.6 Luna (Xhigh)",
+          "release": "gpt-5-6-luna",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-luna-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0353535353535354
+        },
+        {
+          "mlcrOverall": 0.166666666666667,
+          "name": "GPT-5.6 Luna (High)",
+          "release": "gpt-5-6-luna",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-luna-high",
+          "suffix": "High",
+          "terminalBench41": 0.0252525252525253
+        },
+        {
+          "mlcrOverall": 0.133333333333333,
+          "name": "GPT-5.6 Luna (Medium)",
+          "release": "gpt-5-6-luna",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-luna-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.00505050505050505
+        },
+        {
+          "mlcrOverall": 0.155555555555556,
+          "name": "GPT-5.6 Luna (Low)",
+          "release": "gpt-5-6-luna",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-luna-low",
+          "suffix": "Low",
+          "terminalBench41": 0
+        },
+        {
+          "mlcrOverall": 0.0888888888888889,
+          "name": "GPT-5.6 Luna (Non-reasoning)",
+          "release": "gpt-5-6-luna",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-luna-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0.0101010101010101
+        }
+      ]
+    },
+    "gpt-5-6-sol": {
+      "aa": "gpt-5-6-sol",
+      "rows": [
+        {
+          "critptAgenticHard": 0.6,
+          "mlcrOverall": 0.3,
+          "name": "GPT-5.6 Sol (Max)",
+          "release": "gpt-5-6-sol",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-sol",
+          "suffix": "Max",
+          "terminalBench41": 0.398989898989899,
+          "terminalBenchScience": 0.223809523809524
+        },
+        {
+          "mlcrOverall": 0.277777777777778,
+          "name": "GPT-5.6 Sol (Xhigh)",
+          "release": "gpt-5-6-sol",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-sol-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.252525252525253
+        },
+        {
+          "mlcrOverall": 0.244444444444444,
+          "name": "GPT-5.6 Sol (High)",
+          "release": "gpt-5-6-sol",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-sol-high",
+          "suffix": "High",
+          "terminalBench41": 0.212121212121212
+        },
+        {
+          "mlcrOverall": 0.261111111111111,
+          "name": "GPT-5.6 Sol (Medium)",
+          "release": "gpt-5-6-sol",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-sol-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.146464646464646
+        },
+        {
+          "mlcrOverall": 0.233333333333333,
+          "name": "GPT-5.6 Sol (Low)",
+          "release": "gpt-5-6-sol",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-sol-low",
+          "suffix": "Low",
+          "terminalBench41": 0.0101010101010101
+        },
+        {
+          "name": "GPT-5.6 Sol (Non-reasoning)",
+          "release": "gpt-5-6-sol",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-sol-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "gpt-5-6-terra": {
+      "aa": "gpt-5-6-terra",
+      "rows": [
+        {
+          "critptAgenticHard": 0.505,
+          "frontiercode20": 0.238861111111111,
+          "hleDiamond": 0.288,
+          "mlcrOverall": 0.272222222222222,
+          "name": "GPT-5.6 Terra (Max)",
+          "omniscienceAccuracy": 0.423,
+          "release": "gpt-5-6-terra",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-terra",
+          "suffix": "Max",
+          "terminalBench41": 0.343434343434343,
+          "terminalBenchScience": 0.138095238095238
+        },
+        {
+          "hleDiamond": 0.247,
+          "mlcrOverall": 0.227777777777778,
+          "name": "GPT-5.6 Terra (Xhigh)",
+          "omniscienceAccuracy": 0.41333333333333333,
+          "release": "gpt-5-6-terra",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-terra-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.101010101010101
+        },
+        {
+          "hleDiamond": 0.21,
+          "mlcrOverall": 0.188888888888889,
+          "name": "GPT-5.6 Terra (High)",
+          "omniscienceAccuracy": 0.412,
+          "release": "gpt-5-6-terra",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-terra-high",
+          "suffix": "High",
+          "terminalBench41": 0.0151515151515152
+        },
+        {
+          "hleDiamond": 0.161,
+          "mlcrOverall": 0.227777777777778,
+          "name": "GPT-5.6 Terra (Medium)",
+          "omniscienceAccuracy": 0.405,
+          "release": "gpt-5-6-terra",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-terra-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.0101010101010101
+        },
+        {
+          "hleDiamond": 0.141,
+          "mlcrOverall": 0.2,
+          "name": "GPT-5.6 Terra (Low)",
+          "omniscienceAccuracy": 0.398,
+          "release": "gpt-5-6-terra",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-terra-low",
+          "suffix": "Low",
+          "terminalBench41": 0.0151515151515152
+        },
+        {
+          "hleDiamond": 0.048,
+          "mlcrOverall": 0.144444444444444,
+          "name": "GPT-5.6 Terra (Non-reasoning)",
+          "omniscienceAccuracy": 0.3263333333333333,
+          "release": "gpt-5-6-terra",
+          "releaseDate": "2026-07-09",
+          "slug": "gpt-5-6-terra-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "gpt-5-codex": {
+      "aa": "gpt-5-codex",
+      "rows": [
+        {
+          "name": "GPT-5 Codex (High)",
+          "release": "gpt-5-codex",
+          "releaseDate": "2025-09-23",
+          "slug": "gpt-5-codex",
+          "suffix": "High"
+        }
+      ]
+    },
+    "gpt-5-mini": {
+      "aa": "gpt-5-mini",
+      "rows": [
+        {
+          "mlcrOverall": 0.0888888888888889,
+          "name": "GPT-5 mini (High)",
+          "release": "gpt-5-mini",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-mini",
+          "suffix": "High",
+          "terminalBench41": 0
+        },
+        {
+          "name": "GPT-5 mini (Medium)",
+          "release": "gpt-5-mini",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-mini-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "GPT-5 mini (Minimal)",
+          "release": "gpt-5-mini",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-mini-minimal",
+          "suffix": "Minimal"
+        }
+      ]
+    },
+    "gpt-5-nano": {
+      "aa": "gpt-5-nano",
+      "rows": [
+        {
+          "name": "GPT-5 nano (High)",
+          "release": "gpt-5-nano",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-nano",
+          "suffix": "High"
+        },
+        {
+          "name": "GPT-5 nano (Medium)",
+          "release": "gpt-5-nano",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-nano-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "GPT-5 nano (Minimal)",
+          "release": "gpt-5-nano",
+          "releaseDate": "2025-08-07",
+          "slug": "gpt-5-nano-minimal",
+          "suffix": "Minimal"
+        }
+      ]
+    },
+    "gpt-6-1-sol": {
+      "aa": "gpt-6-1-sol",
+      "rows": [
+        {
+          "critptAgenticHard": 0.695,
+          "frontiercode20": 0.406262878787879,
+          "frontierphysics": 0.1609533993485009,
+          "hleDiamond": 0.588,
+          "mlcrOverall": 0.383333333333333,
+          "name": "GPT-6.1 Sol (Max)",
+          "omniscienceAccuracy": 0.6183333333333333,
+          "release": "gpt-6-1-sol",
+          "releaseDate": "2026-09-29",
+          "slug": "gpt-6-1-sol",
+          "suffix": "Max",
+          "terminalBench41": 0.565656565656566,
+          "terminalBenchScience": 0.580952380952381
+        },
+        {
+          "critptAgenticHard": 0.695,
+          "frontiercode20": 0.385190909090909,
+          "hleDiamond": 0.558,
+          "mlcrOverall": 0.355555555555556,
+          "name": "GPT-6.1 Sol (Xhigh)",
+          "omniscienceAccuracy": 0.6106666666666667,
+          "release": "gpt-6-1-sol",
+          "releaseDate": "2026-09-29",
+          "slug": "gpt-6-1-sol-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.535353535353535,
+          "terminalBenchScience": 0.504761904761905
+        },
+        {
+          "critptAgenticHard": 0.685,
+          "frontiercode20": 0.36737297979798,
+          "hleDiamond": 0.519,
+          "mlcrOverall": 0.316666666666667,
+          "name": "GPT-6.1 Sol (High)",
+          "omniscienceAccuracy": 0.604,
+          "release": "gpt-6-1-sol",
+          "releaseDate": "2026-09-29",
+          "slug": "gpt-6-1-sol-high",
+          "suffix": "High",
+          "terminalBench41": 0.51010101010101,
+          "terminalBenchScience": 0.461904761904762
+        },
+        {
+          "critptAgenticHard": 0.67,
+          "frontiercode20": 0.333875757575758,
+          "hleDiamond": 0.46,
+          "mlcrOverall": 0.322222222222222,
+          "name": "GPT-6.1 Sol (Medium)",
+          "omniscienceAccuracy": 0.596,
+          "release": "gpt-6-1-sol",
+          "releaseDate": "2026-09-29",
+          "slug": "gpt-6-1-sol-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.47979797979798,
+          "terminalBenchScience": 0.371428571428571
+        },
+        {
+          "critptAgenticHard": 0.625,
+          "frontiercode20": 0.201560858585859,
+          "hleDiamond": 0.382,
+          "mlcrOverall": 0.266666666666667,
+          "name": "GPT-6.1 Sol (Low)",
+          "omniscienceAccuracy": 0.5863333333333334,
+          "release": "gpt-6-1-sol",
+          "releaseDate": "2026-09-29",
+          "slug": "gpt-6-1-sol-low",
+          "suffix": "Low",
+          "terminalBench41": 0.308080808080808,
+          "terminalBenchScience": 0.10952380952381
+        }
+      ]
+    },
+    "gpt-6-1-terra": {
+      "aa": "gpt-6-1-terra",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6396107987376322,
+          "critptAgenticHard": 0.68,
+          "frontiercode20": 0.42075101010101,
+          "frontierphysics": 0.15053942399267728,
+          "gdpPdfAllPass": 0.426,
+          "hleDiamond": 0.473,
+          "intelligenceIndex": 47.0572821758839,
+          "mlcrOverall": 0.305555555555556,
+          "name": "GPT-6.1 Terra (Max)",
+          "omniscienceAccuracy": 0.47633333333333333,
+          "release": "gpt-6-1-terra",
+          "releaseDate": "2026-10-26",
+          "slug": "gpt-6-1-terra",
+          "suffix": "Max",
+          "terminalBench41": 0.565656565656566,
+          "terminalBenchScience": 0.580952380952381
+        },
+        {
+          "automationbenchPartialScore": 0.6246488307042849,
+          "critptAgenticHard": 0.605,
+          "frontiercode20": 0.368595202020202,
+          "frontierphysics": 0.10217916896053271,
+          "gdpPdfAllPass": 0.41,
+          "hleDiamond": 0.423,
+          "intelligenceIndex": 41.0686596540158,
+          "name": "GPT-6.1 Terra (Xhigh)",
+          "omniscienceAccuracy": 0.48033333333333333,
+          "release": "gpt-6-1-terra",
+          "releaseDate": "2026-10-26",
+          "slug": "gpt-6-1-terra-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.464646464646465,
+          "terminalBenchScience": 0.419047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.60252646824294,
+          "critptAgenticHard": 0.615,
+          "frontiercode20": 0.37457904040404,
+          "frontierphysics": 0.07562151830932035,
+          "gdpPdfAllPass": 0.42,
+          "hleDiamond": 0.354,
+          "intelligenceIndex": 37.9312786790921,
+          "name": "GPT-6.1 Terra (High)",
+          "omniscienceAccuracy": 0.4726666666666667,
+          "release": "gpt-6-1-terra",
+          "releaseDate": "2026-10-26",
+          "slug": "gpt-6-1-terra-high",
+          "suffix": "High",
+          "terminalBench41": 0.429292929292929,
+          "terminalBenchScience": 0.333333333333333
+        },
+        {
+          "automationbenchPartialScore": 0.5681270625654283,
+          "critptAgenticHard": 0.565,
+          "frontiercode20": 0.345359343434343,
+          "frontierphysics": 0.061305783005865665,
+          "gdpPdfAllPass": 0.418,
+          "hleDiamond": 0.313,
+          "intelligenceIndex": 33.6983098706993,
+          "name": "GPT-6.1 Terra (Medium)",
+          "omniscienceAccuracy": 0.47433333333333333,
+          "release": "gpt-6-1-terra",
+          "releaseDate": "2026-10-26",
+          "slug": "gpt-6-1-terra-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.318181818181818,
+          "terminalBenchScience": 0.247619047619048
+        },
+        {
+          "automationbenchPartialScore": 0.5290420232389582,
+          "critptAgenticHard": 0.505,
+          "frontiercode20": 0.244852272727273,
+          "frontierphysics": 0.025449417009602196,
+          "gdpPdfAllPass": 0.37,
+          "hleDiamond": 0.249,
+          "intelligenceIndex": 25.0242179884643,
+          "name": "GPT-6.1 Terra (Low)",
+          "omniscienceAccuracy": 0.45566666666666666,
+          "release": "gpt-6-1-terra",
+          "releaseDate": "2026-10-26",
+          "slug": "gpt-6-1-terra-low",
+          "suffix": "Low",
+          "terminalBench41": 0.151515151515152,
+          "terminalBenchScience": 0.0761904761904762
+        },
+        {
+          "automationbenchPartialScore": 0.5097663518988303,
+          "critptAgenticHard": 0.335,
+          "frontiercode20": 0.333510606060606,
+          "frontierphysics": 0.03669218920741206,
+          "gdpPdfAllPass": 0.378,
+          "hleDiamond": 0.145,
+          "intelligenceIndex": 28.2594403273815,
+          "name": "GPT-6.1 Terra (Non-reasoning)",
+          "omniscienceAccuracy": 0.4073333333333333,
+          "release": "gpt-6-1-terra",
+          "releaseDate": "2026-10-26",
+          "slug": "gpt-6-1-terra-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0.267676767676768,
+          "terminalBenchScience": 0.242857142857143
+        }
+      ]
+    },
+    "gpt-6-2-astra": {
+      "aa": "gpt-6-2-astra-medium",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.80367613744735,
+          "critptAgenticHard": 0.715,
+          "frontiercode20": 0.453801767676768,
+          "frontierphysics": 0.2634317058253064,
+          "hleDiamond": 0.722,
+          "mlcrOverall": 0.394444444444444,
+          "name": "GPT-6.2 Astra (Max)",
+          "omniscienceAccuracy": 0.6856666666666666,
+          "release": "gpt-6-2-astra",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-astra",
+          "suffix": "Max",
+          "terminalBench41": 0.646464646464647,
+          "terminalBenchScience": 0.780952380952381
+        },
+        {
+          "automationbenchPartialScore": 0.7881857863132398,
+          "critptAgenticHard": 0.705,
+          "frontiercode20": 0.489513383838384,
+          "frontierphysics": 0.18694946990036423,
+          "hleDiamond": 0.673,
+          "mlcrOverall": 0.377777777777778,
+          "name": "GPT-6.2 Astra (Xhigh)",
+          "omniscienceAccuracy": 0.672,
+          "release": "gpt-6-2-astra",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-astra-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.661616161616162,
+          "terminalBenchScience": 0.785714285714286
+        },
+        {
+          "automationbenchPartialScore": 0.7686214352765008,
+          "critptAgenticHard": 0.715,
+          "frontiercode20": 0.471319444444444,
+          "frontierphysics": 0.17892299292872296,
+          "hleDiamond": 0.659,
+          "mlcrOverall": 0.355555555555556,
+          "name": "GPT-6.2 Astra (High)",
+          "omniscienceAccuracy": 0.6633333333333333,
+          "release": "gpt-6-2-astra",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-astra-high",
+          "suffix": "High",
+          "terminalBench41": 0.621212121212121,
+          "terminalBenchScience": 0.752380952380952
+        },
+        {
+          "automationbenchPartialScore": 0.6989605733277648,
+          "critptAgenticHard": 0.675,
+          "frontiercode20": 0.46559797979798,
+          "frontierphysics": 0.1695839971860853,
+          "hleDiamond": 0.56,
+          "mlcrOverall": 0.327777777777778,
+          "name": "GPT-6.2 Astra (Medium)",
+          "omniscienceAccuracy": 0.6416666666666667,
+          "release": "gpt-6-2-astra",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-astra-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.590909090909091,
+          "terminalBenchScience": 0.747619047619048
+        },
+        {
+          "automationbenchPartialScore": 0.6479240622525924,
+          "critptAgenticHard": 0.61,
+          "frontiercode20": 0.326629292929293,
+          "frontierphysics": 0.10023829839862151,
+          "hleDiamond": 0.477,
+          "mlcrOverall": 0.305555555555556,
+          "name": "GPT-6.2 Astra (Low)",
+          "omniscienceAccuracy": 0.6063333333333333,
+          "release": "gpt-6-2-astra",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-astra-low",
+          "suffix": "Low",
+          "terminalBench41": 0.51010101010101,
+          "terminalBenchScience": 0.509523809523809
+        }
+      ]
+    },
+    "gpt-6-2-sol": {
+      "aa": "gpt-6-2-sol-medium",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6886842484129693,
+          "critptAgenticHard": 0.625,
+          "frontiercode20": 0.443797727272727,
+          "frontierphysics": 0.21818146792692722,
+          "gdpPdfAllPass": 0.448,
+          "hleDiamond": 0.64,
+          "intelligenceIndex": 53.8089402758824,
+          "mlcrOverall": 0.372222222222222,
+          "name": "GPT-6.2 Sol (Max)",
+          "omniscienceAccuracy": 0.6163333333333333,
+          "release": "gpt-6-2-sol",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-sol",
+          "suffix": "Max",
+          "terminalBench41": 0.601010101010101,
+          "terminalBenchScience": 0.676190476190476
+        },
+        {
+          "automationbenchPartialScore": 0.6857839619599372,
+          "critptAgenticHard": 0.625,
+          "frontiercode20": 0.427523484848485,
+          "frontierphysics": 0.16687494144187384,
+          "gdpPdfAllPass": 0.452,
+          "hleDiamond": 0.618,
+          "intelligenceIndex": 51.7941421673906,
+          "mlcrOverall": 0.35,
+          "name": "GPT-6.2 Sol (Xhigh)",
+          "omniscienceAccuracy": 0.607,
+          "release": "gpt-6-2-sol",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-sol-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.55050505050505,
+          "terminalBenchScience": 0.666666666666667
+        },
+        {
+          "automationbenchPartialScore": 0.6740991296166249,
+          "critptAgenticHard": 0.615,
+          "frontiercode20": 0.40224898989899,
+          "frontierphysics": 0.1792286761523582,
+          "gdpPdfAllPass": 0.428,
+          "hleDiamond": 0.583,
+          "intelligenceIndex": 51.0594778465979,
+          "mlcrOverall": 0.338888888888889,
+          "name": "GPT-6.2 Sol (High)",
+          "omniscienceAccuracy": 0.6143333333333333,
+          "release": "gpt-6-2-sol",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-sol-high",
+          "suffix": "High",
+          "terminalBench41": 0.580808080808081,
+          "terminalBenchScience": 0.676190476190476
+        },
+        {
+          "automationbenchPartialScore": 0.6472630344970681,
+          "critptAgenticHard": 0.64,
+          "frontiercode20": 0.413984848484848,
+          "frontierphysics": 0.15467616077867644,
+          "gdpPdfAllPass": 0.412,
+          "hleDiamond": 0.507,
+          "intelligenceIndex": 47.8942122420326,
+          "mlcrOverall": 0.316666666666667,
+          "name": "GPT-6.2 Sol (Medium)",
+          "omniscienceAccuracy": 0.5916666666666667,
+          "release": "gpt-6-2-sol",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-sol-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.535353535353535,
+          "terminalBenchScience": 0.604761904761905
+        },
+        {
+          "automationbenchPartialScore": 0.528320146522193,
+          "critptAgenticHard": 0.58,
+          "frontiercode20": 0.313682323232323,
+          "frontierphysics": 0.11101604625330452,
+          "gdpPdfAllPass": 0.4,
+          "hleDiamond": 0.345,
+          "intelligenceIndex": 35.9125644548588,
+          "mlcrOverall": 0.322222222222222,
+          "name": "GPT-6.2 Sol (Low)",
+          "omniscienceAccuracy": 0.5463333333333333,
+          "release": "gpt-6-2-sol",
+          "releaseDate": "2026-11-17",
+          "slug": "gpt-6-2-sol-low",
+          "suffix": "Low",
+          "terminalBench41": 0.378787878787879,
+          "terminalBenchScience": 0.371428571428571
+        }
+      ]
+    },
+    "gpt-6-3-astra": {
+      "aa": "gpt-6-3-astra-medium",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.8447740954203182,
+          "critptAgenticHard": 0.715,
+          "frontiercode20": 0.480535858585859,
+          "frontierphysics": 0.34472988268847404,
+          "gdpPdfAllPass": 0.478,
+          "hleDiamond": 0.746,
+          "intelligenceIndex": 60.7478498983591,
+          "name": "GPT-6.3 Astra (Persistent)",
+          "omniscienceAccuracy": 0.6623333333333333,
+          "release": "gpt-6-3-astra",
+          "releaseDate": "2026-12-11",
+          "slug": "gpt-6-3-astra-persistent",
+          "suffix": "Persistent",
+          "terminalBench41": 0.636363636363636,
+          "terminalBenchScience": 0.804761904761905
+        },
+        {
+          "automationbenchPartialScore": 0.8237855095327627,
+          "critptAgenticHard": 0.72,
+          "frontiercode20": 0.483619949494949,
+          "frontierphysics": 0.35176079746068534,
+          "gdpPdfAllPass": 0.476,
+          "hleDiamond": 0.739,
+          "intelligenceIndex": 61.4582919833131,
+          "mlcrOverall": 0.411111111111111,
+          "name": "GPT-6.3 Astra (Max)",
+          "omniscienceAccuracy": 0.6536666666666666,
+          "release": "gpt-6-3-astra",
+          "releaseDate": "2026-12-11",
+          "slug": "gpt-6-3-astra",
+          "suffix": "Max",
+          "terminalBench41": 0.661616161616162,
+          "terminalBenchScience": 0.828571428571429
+        },
+        {
+          "automationbenchPartialScore": 0.8004788413856225,
+          "critptAgenticHard": 0.71,
+          "frontiercode20": 0.446460858585859,
+          "frontierphysics": 0.2906811028431818,
+          "gdpPdfAllPass": 0.47,
+          "hleDiamond": 0.691,
+          "intelligenceIndex": 58.9294033955331,
+          "name": "GPT-6.3 Astra (Xhigh)",
+          "omniscienceAccuracy": 0.6516666666666666,
+          "release": "gpt-6-3-astra",
+          "releaseDate": "2026-12-11",
+          "slug": "gpt-6-3-astra-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.666666666666667,
+          "terminalBenchScience": 0.79047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.7767742193516664,
+          "critptAgenticHard": 0.705,
+          "frontiercode20": 0.449530050505051,
+          "frontierphysics": 0.2767560622800614,
+          "gdpPdfAllPass": 0.458,
+          "hleDiamond": 0.66,
+          "intelligenceIndex": 57.6399601431962,
+          "name": "GPT-6.3 Astra (High)",
+          "omniscienceAccuracy": 0.628,
+          "release": "gpt-6-3-astra",
+          "releaseDate": "2026-12-11",
+          "slug": "gpt-6-3-astra-high",
+          "suffix": "High",
+          "terminalBench41": 0.641414141414141,
+          "terminalBenchScience": 0.780952380952381
+        },
+        {
+          "automationbenchPartialScore": 0.7126716234306852,
+          "critptAgenticHard": 0.665,
+          "frontiercode20": 0.447755555555556,
+          "frontierphysics": 0.24998224409659678,
+          "gdpPdfAllPass": 0.452,
+          "hleDiamond": 0.562,
+          "intelligenceIndex": 53.6787721354343,
+          "name": "GPT-6.3 Astra (Medium)",
+          "omniscienceAccuracy": 0.6043333333333333,
+          "release": "gpt-6-3-astra",
+          "releaseDate": "2026-12-11",
+          "slug": "gpt-6-3-astra-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.606060606060606,
+          "terminalBenchScience": 0.733333333333333
+        },
+        {
+          "automationbenchPartialScore": 0.6096409049312458,
+          "critptAgenticHard": 0.58,
+          "frontiercode20": 0.232504292929293,
+          "frontierphysics": 0.09346026426395417,
+          "gdpPdfAllPass": 0.422,
+          "hleDiamond": 0.459,
+          "intelligenceIndex": 38.6282534911332,
+          "name": "GPT-6.3 Astra (Low)",
+          "omniscienceAccuracy": 0.5866666666666667,
+          "release": "gpt-6-3-astra",
+          "releaseDate": "2026-12-11",
+          "slug": "gpt-6-3-astra-low",
+          "suffix": "Low",
+          "terminalBench41": 0.484848484848485,
+          "terminalBenchScience": 0.419047619047619
+        }
+      ]
+    },
+    "gpt-6-astra": {
+      "aa": "gpt-6-astra",
+      "rows": [
+        {
+          "critptAgenticHard": 0.705,
+          "frontiercode20": 0.42374797979798,
+          "hleDiamond": 0.638,
+          "mlcrOverall": 0.416666666666667,
+          "name": "GPT-6 Astra (Max)",
+          "omniscienceAccuracy": 0.6156666666666667,
+          "release": "gpt-6-astra",
+          "releaseDate": "2026-09-03",
+          "slug": "gpt-6-astra",
+          "suffix": "Max",
+          "terminalBench41": 0.590909090909091,
+          "terminalBenchScience": 0.633333333333333
+        },
+        {
+          "critptAgenticHard": 0.71,
+          "frontiercode20": 0.414029545454545,
+          "hleDiamond": 0.615,
+          "mlcrOverall": 0.361111111111111,
+          "name": "GPT-6 Astra (Xhigh)",
+          "omniscienceAccuracy": 0.6103333333333333,
+          "release": "gpt-6-astra",
+          "releaseDate": "2026-09-03",
+          "slug": "gpt-6-astra-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.601010101010101,
+          "terminalBenchScience": 0.547619047619048
+        },
+        {
+          "critptAgenticHard": 0.715,
+          "frontiercode20": 0.401351515151515,
+          "hleDiamond": 0.593,
+          "mlcrOverall": 0.327777777777778,
+          "name": "GPT-6 Astra (High)",
+          "omniscienceAccuracy": 0.611,
+          "release": "gpt-6-astra",
+          "releaseDate": "2026-09-03",
+          "slug": "gpt-6-astra-high",
+          "suffix": "High",
+          "terminalBench41": 0.545454545454545,
+          "terminalBenchScience": 0.595238095238095
+        },
+        {
+          "critptAgenticHard": 0.72,
+          "frontiercode20": 0.365771717171717,
+          "hleDiamond": 0.527,
+          "mlcrOverall": 0.383333333333333,
+          "name": "GPT-6 Astra (Medium)",
+          "omniscienceAccuracy": 0.5963333333333334,
+          "release": "gpt-6-astra",
+          "releaseDate": "2026-09-03",
+          "slug": "gpt-6-astra-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.51010101010101,
+          "terminalBenchScience": 0.533333333333333
+        },
+        {
+          "critptAgenticHard": 0.63,
+          "frontiercode20": 0.262162878787879,
+          "hleDiamond": 0.451,
+          "mlcrOverall": 0.338888888888889,
+          "name": "GPT-6 Astra (Low)",
+          "omniscienceAccuracy": 0.586,
+          "release": "gpt-6-astra",
+          "releaseDate": "2026-09-03",
+          "slug": "gpt-6-astra-low",
+          "suffix": "Low",
+          "terminalBench41": 0.434343434343434,
+          "terminalBenchScience": 0.371428571428571
+        }
+      ]
+    },
+    "gpt-6-luna": {
+      "aa": "gpt-6-luna",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.4589757747272172,
+          "critptAgenticHard": 0.425,
+          "frontiercode20": 0.251747727272727,
+          "frontierphysics": 0.031456951128584744,
+          "gdpPdfAllPass": 0.394,
+          "hleDiamond": 0.222,
+          "intelligenceIndex": 24.3862418614957,
+          "mlcrOverall": 0.261111111111111,
+          "name": "GPT-6 Luna (Max)",
+          "omniscienceAccuracy": 0.3963333333333333,
+          "release": "gpt-6-luna",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-luna",
+          "suffix": "Max",
+          "terminalBench41": 0.126262626262626,
+          "terminalBenchScience": 0.0857142857142857
+        },
+        {
+          "automationbenchPartialScore": 0.41581914717630925,
+          "critptAgenticHard": 0.37,
+          "frontiercode20": 0.184238888888889,
+          "frontierphysics": 0.030065621936666242,
+          "gdpPdfAllPass": 0.352,
+          "hleDiamond": 0.189,
+          "intelligenceIndex": 20.5705904258077,
+          "mlcrOverall": 0.205555555555556,
+          "name": "GPT-6 Luna (Xhigh)",
+          "omniscienceAccuracy": 0.386,
+          "release": "gpt-6-luna",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-luna-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0808080808080808,
+          "terminalBenchScience": 0.0523809523809524
+        },
+        {
+          "automationbenchPartialScore": 0.3864960769164946,
+          "critptAgenticHard": 0.31,
+          "frontiercode20": 0.186015151515152,
+          "frontierphysics": 0.027071558490041843,
+          "gdpPdfAllPass": 0.298,
+          "hleDiamond": 0.156,
+          "intelligenceIndex": 18.7714935364878,
+          "mlcrOverall": 0.194444444444444,
+          "name": "GPT-6 Luna (High)",
+          "omniscienceAccuracy": 0.39,
+          "release": "gpt-6-luna",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-luna-high",
+          "suffix": "High",
+          "terminalBench41": 0.0505050505050505,
+          "terminalBenchScience": 0.0285714285714286
+        },
+        {
+          "automationbenchPartialScore": 0.3541064166634123,
+          "critptAgenticHard": 0.275,
+          "frontiercode20": 0.127693181818182,
+          "frontierphysics": 0.0185220455453109,
+          "gdpPdfAllPass": 0.266,
+          "hleDiamond": 0.151,
+          "intelligenceIndex": 16.2768997184439,
+          "mlcrOverall": 0.183333333333333,
+          "name": "GPT-6 Luna (Medium)",
+          "omniscienceAccuracy": 0.387,
+          "release": "gpt-6-luna",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-luna-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.0252525252525253,
+          "terminalBenchScience": 0.0142857142857143
+        },
+        {
+          "automationbenchPartialScore": 0.14025529584340252,
+          "critptAgenticHard": 0.095,
+          "frontiercode20": 0.0219545454545455,
+          "frontierphysics": 0,
+          "gdpPdfAllPass": 0.112,
+          "hleDiamond": 0.102,
+          "intelligenceIndex": 8.92492523894711,
+          "mlcrOverall": 0.188888888888889,
+          "name": "GPT-6 Luna (Low)",
+          "omniscienceAccuracy": 0.361,
+          "release": "gpt-6-luna",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-luna-low",
+          "suffix": "Low",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0.00952380952380952
+        },
+        {
+          "automationbenchPartialScore": 0.08621214211985177,
+          "critptAgenticHard": 0.05,
+          "frontiercode20": 0.0158234848484848,
+          "frontierphysics": 0,
+          "gdpPdfAllPass": 0.074,
+          "hleDiamond": 0.063,
+          "intelligenceIndex": 8.99641589286335,
+          "mlcrOverall": 0.15,
+          "name": "GPT-6 Luna (Non-reasoning)",
+          "omniscienceAccuracy": 0.301,
+          "release": "gpt-6-luna",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-luna-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0.0151515151515152,
+          "terminalBenchScience": 0.00952380952380952
+        }
+      ]
+    },
+    "gpt-6-sol": {
+      "aa": "gpt-6-sol",
+      "rows": [
+        {
+          "critptAgenticHard": 0.665,
+          "frontiercode20": 0.355770707070707,
+          "hleDiamond": 0.452,
+          "mlcrOverall": 0.338888888888889,
+          "name": "GPT-6 Sol (Max)",
+          "omniscienceAccuracy": 0.5113333333333333,
+          "release": "gpt-6-sol",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-sol",
+          "suffix": "Max",
+          "terminalBench41": 0.434343434343434,
+          "terminalBenchScience": 0.3
+        },
+        {
+          "mlcrOverall": 0.322222222222222,
+          "name": "GPT-6 Sol (Xhigh)",
+          "release": "gpt-6-sol",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-sol-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.313131313131313,
+          "terminalBenchScience": 0.176190476190476
+        },
+        {
+          "mlcrOverall": 0.294444444444444,
+          "name": "GPT-6 Sol (High)",
+          "release": "gpt-6-sol",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-sol-high",
+          "suffix": "High",
+          "terminalBench41": 0.257575757575758,
+          "terminalBenchScience": 0.171428571428571
+        },
+        {
+          "mlcrOverall": 0.288888888888889,
+          "name": "GPT-6 Sol (Medium)",
+          "release": "gpt-6-sol",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-sol-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.186868686868687,
+          "terminalBenchScience": 0.0857142857142857
+        },
+        {
+          "mlcrOverall": 0.255555555555556,
+          "name": "GPT-6 Sol (Low)",
+          "release": "gpt-6-sol",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-sol-low",
+          "suffix": "Low",
+          "terminalBench41": 0.095959595959596,
+          "terminalBenchScience": 0.0333333333333333
+        },
+        {
+          "hleDiamond": 0.095,
+          "mlcrOverall": 0.227777777777778,
+          "name": "GPT-6 Sol (Non-reasoning)",
+          "release": "gpt-6-sol",
+          "releaseDate": "2026-09-22",
+          "slug": "gpt-6-sol-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0.131313131313131,
+          "terminalBenchScience": 0.0571428571428571
+        }
+      ]
+    },
+    "gpt-oss-120b": {
+      "aa": "gpt-oss-120b",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.00018018018018018018,
+          "critptAgenticHard": 0.04,
+          "frontiercode20": 0,
+          "hleDiamond": 0.038,
+          "mlcrOverall": 0.0166666666666667,
+          "name": "gpt-oss-120b (High)",
+          "omniscienceAccuracy": 0.21666666666666667,
+          "release": "gpt-oss-120b",
+          "releaseDate": "2025-08-05",
+          "slug": "gpt-oss-120b",
+          "suffix": "High",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        },
+        {
+          "name": "gpt-oss-120b (Low)",
+          "release": "gpt-oss-120b",
+          "releaseDate": "2025-08-05",
+          "slug": "gpt-oss-120b-low",
+          "suffix": "Low"
+        }
+      ]
+    },
+    "gpt-oss-20b": {
+      "aa": "gpt-oss-20b",
+      "rows": [
+        {
+          "hleDiamond": 0.048,
+          "mlcrOverall": 0.0111111111111111,
+          "name": "gpt-oss-20b (High)",
+          "release": "gpt-oss-20b",
+          "releaseDate": "2025-08-05",
+          "slug": "gpt-oss-20b",
+          "suffix": "High",
+          "terminalBench41": 0
+        },
+        {
+          "name": "gpt-oss-20b (Low)",
+          "release": "gpt-oss-20b",
+          "releaseDate": "2025-08-05",
+          "slug": "gpt-oss-20b-low",
+          "suffix": "Low"
+        }
+      ]
+    },
+    "grok-3": {
+      "aa": "grok-3",
+      "rows": [
+        {
+          "name": "Grok 3",
+          "release": "grok-3",
+          "releaseDate": "2025-02-19",
+          "slug": "grok-3",
+          "suffix": null
+        }
+      ]
+    },
+    "grok-4": {
+      "aa": "grok-4",
+      "rows": [
+        {
+          "name": "Grok 4",
+          "release": "grok-4",
+          "releaseDate": "2025-07-10",
+          "slug": "grok-4",
+          "suffix": null
+        }
+      ]
+    },
+    "grok-4-1-fast-non-reasoning": {
+      "aa": "grok-4-1-fast",
+      "rows": [
+        {
+          "name": "Grok 4.1 Fast (Reasoning)",
+          "release": "grok-4-1-fast",
+          "releaseDate": "2025-11-19",
+          "slug": "grok-4-1-fast-reasoning",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Grok 4.1 Fast (Non-reasoning)",
+          "release": "grok-4-1-fast",
+          "releaseDate": "2025-11-19",
+          "slug": "grok-4-1-fast",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "grok-4-1-fast-reasoning": {
+      "aa": "grok-4-1-fast-reasoning",
+      "rows": [
+        {
+          "name": "Grok 4.1 Fast (Reasoning)",
+          "release": "grok-4-1-fast",
+          "releaseDate": "2025-11-19",
+          "slug": "grok-4-1-fast-reasoning",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Grok 4.1 Fast (Non-reasoning)",
+          "release": "grok-4-1-fast",
+          "releaseDate": "2025-11-19",
+          "slug": "grok-4-1-fast",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "grok-4-20": {
+      "aa": "grok-4-20",
+      "rows": [
+        {
+          "name": "Grok 4.20 0309 v2 (Reasoning)",
+          "release": "grok-4-20",
+          "releaseDate": "2026-04-07",
+          "slug": "grok-4-20",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Grok 4.20 0309 v2 (Non-reasoning)",
+          "release": "grok-4-20",
+          "releaseDate": "2026-04-07",
+          "slug": "grok-4-20-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "grok-4-20-0309-non-reasoning": {
+      "aa": "grok-4-20-0309-non-reasoning",
+      "rows": [
+        {
+          "name": "Grok 4.20 0309 (Reasoning)",
+          "release": "grok-4-20-0309",
+          "releaseDate": "2026-03-10",
+          "slug": "grok-4-20-0309",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Grok 4.20 0309 (Non-reasoning)",
+          "release": "grok-4-20-0309",
+          "releaseDate": "2026-03-10",
+          "slug": "grok-4-20-0309-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "grok-4-20-0309-reasoning": {
+      "aa": "grok-4-20-0309",
+      "rows": [
+        {
+          "name": "Grok 4.20 0309 (Reasoning)",
+          "release": "grok-4-20-0309",
+          "releaseDate": "2026-03-10",
+          "slug": "grok-4-20-0309",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Grok 4.20 0309 (Non-reasoning)",
+          "release": "grok-4-20-0309",
+          "releaseDate": "2026-03-10",
+          "slug": "grok-4-20-0309-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "grok-4-3": {
+      "aa": "grok-4-3",
+      "rows": [
+        {
+          "mlcrOverall": 0.0833333333333333,
+          "name": "Grok 4.3 (High)",
+          "release": "grok-4-3",
+          "releaseDate": "2026-04-30",
+          "slug": "grok-4-3",
+          "suffix": "High",
+          "terminalBench41": 0
+        },
+        {
+          "name": "Grok 4.3 (Medium)",
+          "release": "grok-4-3",
+          "releaseDate": "2026-04-30",
+          "slug": "grok-4-3-medium",
+          "suffix": "Medium"
+        },
+        {
+          "name": "Grok 4.3 (Low)",
+          "release": "grok-4-3",
+          "releaseDate": "2026-04-30",
+          "slug": "grok-4-3-low",
+          "suffix": "Low"
+        },
+        {
+          "mlcrOverall": 0.0555555555555556,
+          "name": "Grok 4.3 (Non-reasoning)",
+          "release": "grok-4-3",
+          "releaseDate": "2026-04-30",
+          "slug": "grok-4-3-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "grok-4-5": {
+      "aa": "grok-4-5",
+      "rows": [
+        {
+          "mlcrOverall": 0.161111111111111,
+          "name": "Grok 4.5 (High)",
+          "release": "grok-4-5",
+          "releaseDate": "2026-07-08",
+          "slug": "grok-4-5",
+          "suffix": "High",
+          "terminalBench41": 0.106060606060606
+        }
+      ]
+    },
+    "grok-4-6": {
+      "aa": "grok-4-6-xhigh",
+      "rows": [
+        {
+          "critptAgenticHard": 0.4,
+          "frontiercode20": 0.197548737373737,
+          "hleDiamond": 0.215,
+          "mlcrOverall": 0.172222222222222,
+          "name": "Grok 4.6 (Xhigh)",
+          "omniscienceAccuracy": 0.4623333333333333,
+          "release": "grok-4-6",
+          "releaseDate": "2026-08-12",
+          "slug": "grok-4-6-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.171717171717172,
+          "terminalBenchScience": 0.0285714285714286
+        },
+        {
+          "mlcrOverall": 0.155555555555556,
+          "name": "Grok 4.6 (High)",
+          "release": "grok-4-6",
+          "releaseDate": "2026-08-12",
+          "slug": "grok-4-6",
+          "suffix": "High",
+          "terminalBench41": 0.212121212121212,
+          "terminalBenchScience": 0.0619047619047619
+        },
+        {
+          "mlcrOverall": 0.183333333333333,
+          "name": "Grok 4.6 (Medium)",
+          "release": "grok-4-6",
+          "releaseDate": "2026-08-12",
+          "slug": "grok-4-6-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.126262626262626
+        },
+        {
+          "mlcrOverall": 0.15,
+          "name": "Grok 4.6 (Low)",
+          "release": "grok-4-6",
+          "releaseDate": "2026-08-12",
+          "slug": "grok-4-6-low",
+          "suffix": "Low",
+          "terminalBench41": 0.0303030303030303
+        }
+      ]
+    },
+    "grok-4-7": {
+      "aa": "grok-4-7",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6867487500228324,
+          "critptAgenticHard": 0.335,
+          "frontiercode20": 0.288764141414141,
+          "frontierphysics": 0.05736781303701237,
+          "gdpPdfAllPass": 0.452,
+          "hleDiamond": 0.232,
+          "intelligenceIndex": 34.3925547933829,
+          "mlcrOverall": 0.2,
+          "name": "Grok 4.7 (Xhigh)",
+          "omniscienceAccuracy": 0.427,
+          "release": "grok-4-7",
+          "releaseDate": "2026-09-21",
+          "slug": "grok-4-7",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.252525252525253,
+          "terminalBenchScience": 0.133333333333333
+        },
+        {
+          "automationbenchPartialScore": 0.6512760177122242,
+          "critptAgenticHard": 0.37,
+          "frontiercode20": 0.275427777777778,
+          "frontierphysics": 0.06504872017497781,
+          "gdpPdfAllPass": 0.452,
+          "hleDiamond": 0.236,
+          "intelligenceIndex": 33.6937905364694,
+          "mlcrOverall": 0.188888888888889,
+          "name": "Grok 4.7 (High)",
+          "omniscienceAccuracy": 0.4176666666666667,
+          "release": "grok-4-7",
+          "releaseDate": "2026-09-21",
+          "slug": "grok-4-7-high",
+          "suffix": "High",
+          "terminalBench41": 0.257575757575758,
+          "terminalBenchScience": 0.114285714285714
+        },
+        {
+          "automationbenchPartialScore": 0.5020000242308621,
+          "critptAgenticHard": 0.435,
+          "frontiercode20": 0.218224494949495,
+          "frontierphysics": 0.031818923529718185,
+          "gdpPdfAllPass": 0.422,
+          "hleDiamond": 0.185,
+          "intelligenceIndex": 27.884776826714,
+          "mlcrOverall": 0.211111111111111,
+          "name": "Grok 4.7 (Low)",
+          "omniscienceAccuracy": 0.4573333333333333,
+          "release": "grok-4-7",
+          "releaseDate": "2026-09-21",
+          "slug": "grok-4-7-low",
+          "suffix": "Low",
+          "terminalBench41": 0.161616161616162,
+          "terminalBenchScience": 0.0523809523809524
+        }
+      ]
+    },
+    "grok-build-0-1": {
+      "aa": "grok-build-0-1-06-16",
+      "rows": [
+        {
+          "name": "Grok Build 0.1 0616",
+          "release": "grok-build-0-1-0616",
+          "releaseDate": "2026-06-16",
+          "slug": "grok-build-0-1-06-16",
+          "suffix": null
+        }
+      ]
+    },
+    "haiku-3": {
+      "aa": "claude-3-haiku",
+      "rows": [
+        {
+          "name": "Claude 3 Haiku",
+          "release": "claude-3-haiku",
+          "releaseDate": "2024-03-04",
+          "slug": "claude-3-haiku",
+          "suffix": null
+        }
+      ]
+    },
+    "haiku-4-5": {
+      "aa": "claude-4-5-haiku-reasoning",
+      "rows": [
+        {
+          "critptAgenticHard": 0.015,
+          "frontiercode20": 0.00440429292929293,
+          "hleDiamond": 0.045,
+          "mlcrOverall": 0.05,
+          "name": "Claude 4.5 Haiku (Reasoning)",
+          "omniscienceAccuracy": 0.17533333333333334,
+          "release": "claude-4-5-haiku",
+          "releaseDate": "2025-10-15",
+          "slug": "claude-4-5-haiku-reasoning",
+          "suffix": "Reasoning",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        },
+        {
+          "name": "Claude 4.5 Haiku (Non-reasoning)",
+          "release": "claude-4-5-haiku",
+          "releaseDate": "2025-10-15",
+          "slug": "claude-4-5-haiku",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "haiku-5-5": {
+      "aa": "claude-haiku-5-5",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.458709644643185,
+          "critptAgenticHard": 0.435,
+          "frontiercode20": 0.349325505050505,
+          "frontierphysics": 0.059337012925753954,
+          "gdpPdfAllPass": 0.358,
+          "hleDiamond": 0.296,
+          "intelligenceIndex": 34.1524263353636,
+          "mlcrOverall": 0.35,
+          "name": "Claude Haiku 5.5 (Max)",
+          "omniscienceAccuracy": 0.3466666666666667,
+          "release": "claude-haiku-5-5",
+          "releaseDate": "2026-10-07",
+          "slug": "claude-haiku-5-5",
+          "suffix": "Max",
+          "terminalBench41": 0.343434343434343,
+          "terminalBenchScience": 0.2
+        },
+        {
+          "automationbenchPartialScore": 0.42037966214359973,
+          "critptAgenticHard": 0.475,
+          "frontiercode20": 0.299334090909091,
+          "frontierphysics": 0.029398389402770553,
+          "gdpPdfAllPass": 0.336,
+          "hleDiamond": 0.288,
+          "intelligenceIndex": 31.206458614232,
+          "mlcrOverall": 0.15,
+          "name": "Claude Haiku 5.5 (Xhigh)",
+          "omniscienceAccuracy": 0.33766666666666667,
+          "release": "claude-haiku-5-5",
+          "releaseDate": "2026-10-07",
+          "slug": "claude-haiku-5-5-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.287878787878788,
+          "terminalBenchScience": 0.180952380952381
+        },
+        {
+          "automationbenchPartialScore": 0.33670015217469634,
+          "critptAgenticHard": 0.45,
+          "frontiercode20": 0.232000505050505,
+          "frontierphysics": 0.01709540998533655,
+          "gdpPdfAllPass": 0.296,
+          "hleDiamond": 0.237,
+          "intelligenceIndex": 26.2634377735964,
+          "mlcrOverall": 0.15,
+          "name": "Claude Haiku 5.5 (High)",
+          "omniscienceAccuracy": 0.31833333333333336,
+          "release": "claude-haiku-5-5",
+          "releaseDate": "2026-10-07",
+          "slug": "claude-haiku-5-5-high",
+          "suffix": "High",
+          "terminalBench41": 0.227272727272727,
+          "terminalBenchScience": 0.1
+        },
+        {
+          "automationbenchPartialScore": 0.28196517389665143,
+          "critptAgenticHard": 0.305,
+          "frontiercode20": 0.16091994949495,
+          "frontierphysics": 0.01932982435093878,
+          "gdpPdfAllPass": 0.228,
+          "hleDiamond": 0.168,
+          "intelligenceIndex": 22.1049688065803,
+          "mlcrOverall": 0.161111111111111,
+          "name": "Claude Haiku 5.5 (Medium)",
+          "omniscienceAccuracy": 0.31733333333333336,
+          "release": "claude-haiku-5-5",
+          "releaseDate": "2026-10-07",
+          "slug": "claude-haiku-5-5-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.151515151515152,
+          "terminalBenchScience": 0.0714285714285714
+        },
+        {
+          "automationbenchPartialScore": 0.2595945982187719,
+          "critptAgenticHard": 0.215,
+          "frontiercode20": 0.0803666666666667,
+          "frontierphysics": 0.020912376440939892,
+          "gdpPdfAllPass": 0.18,
+          "hleDiamond": 0.141,
+          "intelligenceIndex": 17.1695616775473,
+          "mlcrOverall": 0.122222222222222,
+          "name": "Claude Haiku 5.5 (Low)",
+          "omniscienceAccuracy": 0.30366666666666664,
+          "release": "claude-haiku-5-5",
+          "releaseDate": "2026-10-07",
+          "slug": "claude-haiku-5-5-low",
+          "suffix": "Low",
+          "terminalBench41": 0.126262626262626,
+          "terminalBenchScience": 0.019047619047619
+        }
+      ]
+    },
+    "inkling": {
+      "aa": "inkling",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.0347357079046005,
+          "critptAgenticHard": 0.18,
+          "frontiercode20": 0.0392487373737374,
+          "hleDiamond": 0.106,
+          "mlcrOverall": 0.0611111111111111,
+          "name": "Inkling (Xhigh)",
+          "omniscienceAccuracy": 0.393,
+          "release": "inkling",
+          "releaseDate": "2026-07-15",
+          "slug": "inkling",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0151515151515152,
+          "terminalBenchScience": 0
+        },
+        {
+          "automationbenchPartialScore": 0.04395092517022117,
+          "critptAgenticHard": 0.11,
+          "frontiercode20": 0.0283247474747475,
+          "hleDiamond": 0.098,
+          "name": "Inkling (High)",
+          "omniscienceAccuracy": 0.38233333333333336,
+          "release": "inkling",
+          "releaseDate": "2026-07-15",
+          "slug": "inkling-high",
+          "suffix": "High",
+          "terminalBench41": 0.00505050505050505,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "inkling-2-small": {
+      "aa": "inkling-2-small",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.42533128515694296,
+          "critptAgenticHard": 0.35,
+          "frontiercode20": 0.25352601010101,
+          "frontierphysics": 0.02460279652482188,
+          "gdpPdfAllPass": 0.35,
+          "hleDiamond": 0.287,
+          "intelligenceIndex": 27.8827352044188,
+          "mlcrOverall": 0.205555555555556,
+          "name": "Inkling 2 Small",
+          "omniscienceAccuracy": 0.33766666666666667,
+          "release": "inkling-2-small",
+          "releaseDate": "2026-11-05",
+          "slug": "inkling-2-small",
+          "suffix": null,
+          "terminalBench41": 0.141414141414141,
+          "terminalBenchScience": 0.0619047619047619
+        }
+      ]
+    },
+    "inkling-small": {
+      "aa": "inkling-small",
+      "rows": [
+        {
+          "critptAgenticHard": 0.095,
+          "frontiercode20": 0.0149664141414141,
+          "hleDiamond": 0.084,
+          "name": "Inkling Small (High)",
+          "omniscienceAccuracy": 0.30533333333333335,
+          "release": "inkling-small",
+          "releaseDate": "2026-07-30",
+          "slug": "inkling-small-high",
+          "suffix": "High",
+          "terminalBench41": 0.00505050505050505,
+          "terminalBenchScience": 0
+        },
+        {
+          "critptAgenticHard": 0.185,
+          "frontiercode20": 0.0477487373737374,
+          "hleDiamond": 0.121,
+          "mlcrOverall": 0.0777777777777778,
+          "name": "Inkling Small",
+          "omniscienceAccuracy": 0.318,
+          "release": "inkling-small",
+          "releaseDate": "2026-07-30",
+          "slug": "inkling-small",
+          "suffix": null,
+          "terminalBench41": 0.0101010101010101,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "kimi-coding": {
+      "aa": "kimi-k2-5",
+      "rows": [
+        {
+          "name": "Kimi K2.5 (Reasoning)",
+          "release": "kimi-k2-5",
+          "releaseDate": "2026-01-27",
+          "slug": "kimi-k2-5",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Kimi K2.5 (Non-reasoning)",
+          "release": "kimi-k2-5",
+          "releaseDate": "2026-01-27",
+          "slug": "kimi-k2-5-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "kimi-k2-0905": {
+      "aa": "kimi-k2-0905",
+      "rows": [
+        {
+          "name": "Kimi K2 0905",
+          "release": "kimi-k2-0905",
+          "releaseDate": "2025-09-05",
+          "slug": "kimi-k2-0905",
+          "suffix": null
+        }
+      ]
+    },
+    "kimi-k2-5": {
+      "aa": "kimi-k2-5",
+      "rows": [
+        {
+          "name": "Kimi K2.5 (Reasoning)",
+          "release": "kimi-k2-5",
+          "releaseDate": "2026-01-27",
+          "slug": "kimi-k2-5",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Kimi K2.5 (Non-reasoning)",
+          "release": "kimi-k2-5",
+          "releaseDate": "2026-01-27",
+          "slug": "kimi-k2-5-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "kimi-k2-6": {
+      "aa": "kimi-k2-6",
+      "rows": [
+        {
+          "mlcrOverall": 0.111111111111111,
+          "name": "Kimi K2.6 (Reasoning)",
+          "release": "kimi-k2-6",
+          "releaseDate": "2026-04-20",
+          "slug": "kimi-k2-6",
+          "suffix": "Reasoning",
+          "terminalBench41": 0.0101010101010101
+        },
+        {
+          "name": "Kimi K2.6 (Non-reasoning)",
+          "release": "kimi-k2-6",
+          "releaseDate": "2026-04-20",
+          "slug": "kimi-k2-6-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "kimi-k2-7-code": {
+      "aa": "kimi-k2-7-code",
+      "rows": [
+        {
+          "hleDiamond": 0.148,
+          "mlcrOverall": 0.122222222222222,
+          "name": "Kimi K2.7 Code",
+          "release": "kimi-k2-7-code",
+          "releaseDate": "2026-06-12",
+          "slug": "kimi-k2-7-code",
+          "suffix": null,
+          "terminalBench41": 0.0101010101010101
+        }
+      ]
+    },
+    "kimi-k2-thinking": {
+      "aa": "kimi-k2-thinking",
+      "rows": [
+        {
+          "name": "Kimi K2 Thinking",
+          "release": "kimi-k2-thinking",
+          "releaseDate": "2025-11-06",
+          "slug": "kimi-k2-thinking",
+          "suffix": null
+        }
+      ]
+    },
+    "kimi-k3": {
+      "aa": "kimi-k3",
+      "rows": [
+        {
+          "critptAgenticHard": 0.405,
+          "hleDiamond": 0.269,
+          "mlcrOverall": 0.216666666666667,
+          "name": "Kimi K3 (Max)",
+          "release": "kimi-k3",
+          "releaseDate": "2026-07-16",
+          "slug": "kimi-k3",
+          "suffix": "Max",
+          "terminalBench41": 0.126262626262626,
+          "terminalBenchScience": 0.080952380952381
+        },
+        {
+          "critptAgenticHard": 0.055,
+          "frontiercode20": 0.109,
+          "hleDiamond": 0.14,
+          "mlcrOverall": 0.105555555555556,
+          "name": "Kimi K3 (Low)",
+          "omniscienceAccuracy": 0.424,
+          "release": "kimi-k3",
+          "releaseDate": "2026-07-16",
+          "slug": "kimi-k3-low",
+          "suffix": "Low",
+          "terminalBench41": 0.126262626262626,
+          "terminalBenchScience": 0.00952380952380952
+        }
+      ]
+    },
+    "kimi-k3-1-pro": {
+      "aa": "kimi-k3-1-pro",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7316225056279212,
+          "critptAgenticHard": 0.39,
+          "frontiercode20": 0.254519444444444,
+          "frontierphysics": 0.049966543635305886,
+          "gdpPdfAllPass": 0.506,
+          "hleDiamond": 0.373,
+          "intelligenceIndex": 43.1575362954712,
+          "mlcrOverall": 0.383333333333333,
+          "name": "Kimi K3.1 Pro (Max)",
+          "omniscienceAccuracy": 0.48933333333333334,
+          "release": "kimi-k3-1-pro",
+          "releaseDate": "2026-10-23",
+          "slug": "kimi-k3-1-pro",
+          "suffix": "Max",
+          "terminalBench41": 0.691919191919192,
+          "terminalBenchScience": 0.342857142857143
+        },
+        {
+          "name": "Kimi K3.1 Pro (High)",
+          "release": "kimi-k3-1-pro",
+          "releaseDate": "2026-10-23",
+          "slug": "kimi-k3-1-pro-high",
+          "suffix": "High"
+        }
+      ]
+    },
+    "llama-3-1-70b-instruct": {
+      "aa": "llama-3-1-instruct-70b",
+      "rows": [
+        {
+          "name": "Llama 3.1 Instruct 70B",
+          "release": "llama-3-1-instruct-70b",
+          "releaseDate": "2024-07-23",
+          "slug": "llama-3-1-instruct-70b",
+          "suffix": null
+        }
+      ]
+    },
+    "llama-3-1-8b-instruct": {
+      "aa": "llama-3-1-instruct-8b",
+      "rows": [
+        {
+          "name": "Llama 3.1 Instruct 8B",
+          "release": "llama-3-1-instruct-8b",
+          "releaseDate": "2024-07-23",
+          "slug": "llama-3-1-instruct-8b",
+          "suffix": null
+        }
+      ]
+    },
+    "llama-3-2-11b-vision-instruct": {
+      "aa": "llama-3-2-instruct-11b-vision",
+      "rows": [
+        {
+          "name": "Llama 3.2 Instruct 11B (Vision)",
+          "release": "llama-3-2-instruct-11b-vision",
+          "releaseDate": "2024-09-25",
+          "slug": "llama-3-2-instruct-11b-vision",
+          "suffix": null
+        }
+      ]
+    },
+    "llama-3-2-1b-instruct": {
+      "aa": "llama-3-2-instruct-1b",
+      "rows": [
+        {
+          "name": "Llama 3.2 Instruct 1B",
+          "release": "llama-3-2-instruct-1b",
+          "releaseDate": "2024-09-25",
+          "slug": "llama-3-2-instruct-1b",
+          "suffix": null
+        }
+      ]
+    },
+    "llama-3-2-3b-instruct": {
+      "aa": "llama-3-2-instruct-3b",
+      "rows": [
+        {
+          "name": "Llama 3.2 Instruct 3B",
+          "release": "llama-3-2-instruct-3b",
+          "releaseDate": "2024-09-25",
+          "slug": "llama-3-2-instruct-3b",
+          "suffix": null
+        }
+      ]
+    },
+    "llama-3-3-70b-instruct": {
+      "aa": "llama-3-3-instruct-70b",
+      "rows": [
+        {
+          "name": "Llama 3.3 Instruct 70B",
+          "release": "llama-3-3-instruct-70b",
+          "releaseDate": "2024-12-06",
+          "slug": "llama-3-3-instruct-70b",
+          "suffix": null
+        }
+      ]
+    },
+    "llama-4-maverick": {
+      "aa": "llama-4-maverick",
+      "rows": [
+        {
+          "name": "Llama 4 Maverick",
+          "release": "llama-4-maverick",
+          "releaseDate": "2025-04-05",
+          "slug": "llama-4-maverick",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "llama-4-scout": {
+      "aa": "llama-4-scout",
+      "rows": [
+        {
+          "name": "Llama 4 Scout",
+          "release": "llama-4-scout",
+          "releaseDate": "2025-04-05",
+          "slug": "llama-4-scout",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mercury-2-5": {
+      "aa": "mercury-2-5",
+      "rows": [
+        {
+          "hleDiamond": 0.051,
+          "name": "Mercury 2.5",
+          "release": "mercury-2-5",
+          "releaseDate": "2026-09-08",
+          "slug": "mercury-2-5",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mimo-v2-5": {
+      "aa": "mimo-v2-5-0424",
+      "rows": [
+        {
+          "name": "MiMo-V2.5",
+          "release": "mimo-v2-5-0424",
+          "releaseDate": "2026-04-22",
+          "slug": "mimo-v2-5-0424",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mimo-v2-5-pro": {
+      "aa": "mimo-v2-5-pro",
+      "rows": [
+        {
+          "mlcrOverall": 0.0555555555555556,
+          "name": "MiMo-V2.5-Pro (Reasoning)",
+          "release": "mimo-v2-5-pro",
+          "releaseDate": "2026-04-22",
+          "slug": "mimo-v2-5-pro",
+          "suffix": "Reasoning",
+          "terminalBench41": 0
+        },
+        {
+          "name": "MiMo-V2.5-Pro (Non-reasoning)",
+          "release": "mimo-v2-5-pro",
+          "releaseDate": "2026-04-22",
+          "slug": "mimo-v2-5-pro-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "mimo-v2-6-flash": {
+      "aa": "mimo-v2-6-flash",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.5242308857699147,
+          "critptAgenticHard": 0.295,
+          "frontiercode20": 0.216152272727273,
+          "hleDiamond": 0.137,
+          "mlcrOverall": 0.116666666666667,
+          "name": "MiMo-V2.6-Flash",
+          "omniscienceAccuracy": 0.272,
+          "release": "mimo-v2-6-flash",
+          "releaseDate": "2026-09-21",
+          "slug": "mimo-v2-6-flash",
+          "suffix": null,
+          "terminalBench41": 0.237373737373737,
+          "terminalBenchScience": 0.0428571428571429
+        }
+      ]
+    },
+    "mimo-v2-6-pro": {
+      "aa": "mimo-v2-6-pro",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.5620150913824496,
+          "critptAgenticHard": 0.34,
+          "frontiercode20": 0.239701262626263,
+          "frontierphysics": 0.018715694114926417,
+          "gdpPdfAllPass": 0.356,
+          "hleDiamond": 0.152,
+          "intelligenceIndex": 27.4768553366941,
+          "mlcrOverall": 0.127777777777778,
+          "name": "MiMo-V2.6-Pro",
+          "omniscienceAccuracy": 0.348,
+          "release": "mimo-v2-6-pro",
+          "releaseDate": "2026-09-21",
+          "slug": "mimo-v2-6-pro",
+          "suffix": null,
+          "terminalBench41": 0.358585858585859,
+          "terminalBenchScience": 0.0571428571428571
+        }
+      ]
+    },
+    "minimax-m2": {
+      "aa": "minimax-m2",
+      "rows": [
+        {
+          "name": "MiniMax-M2",
+          "release": "minimax-m2",
+          "releaseDate": "2025-10-26",
+          "slug": "minimax-m2",
+          "suffix": null
+        }
+      ]
+    },
+    "minimax-m2-7": {
+      "aa": "minimax-m2-7",
+      "rows": [
+        {
+          "mlcrOverall": 0.0555555555555556,
+          "name": "MiniMax-M2.7",
+          "release": "minimax-m2-7",
+          "releaseDate": "2026-03-18",
+          "slug": "minimax-m2-7",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "minimax-m3": {
+      "aa": "minimax-m3",
+      "rows": [
+        {
+          "critptAgenticHard": 0.28,
+          "frontiercode20": 0.230328282828283,
+          "hleDiamond": 0.16,
+          "mlcrOverall": 0.0444444444444444,
+          "name": "MiniMax-M3",
+          "omniscienceAccuracy": 0.44866666666666666,
+          "release": "minimax-m3",
+          "releaseDate": "2026-06-01",
+          "slug": "minimax-m3",
+          "suffix": null,
+          "terminalBench41": 0.0202020202020202,
+          "terminalBenchScience": 0.00476190476190476
+        }
+      ]
+    },
+    "minimax-m3-1-flash": {
+      "aa": "minimax-m3-1-flash",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6733401659052657,
+          "critptAgenticHard": 0.325,
+          "frontiercode20": 0.208218181818182,
+          "hleDiamond": 0.281,
+          "mlcrOverall": 0.166666666666667,
+          "name": "MiniMax-M3.1-Flash",
+          "omniscienceAccuracy": 0.45066666666666666,
+          "release": "minimax-m3-1-flash",
+          "releaseDate": "2026-10-19",
+          "slug": "minimax-m3-1-flash",
+          "suffix": null,
+          "terminalBench41": 0.257575757575758,
+          "terminalBenchScience": 0.0333333333333333
+        }
+      ]
+    },
+    "minimax-m4": {
+      "aa": "minimax-m4",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7142615058879674,
+          "critptAgenticHard": 0.49,
+          "frontiercode20": 0.329196212121212,
+          "frontierphysics": 0.04625894763123236,
+          "gdpPdfAllPass": 0.356,
+          "hleDiamond": 0.437,
+          "intelligenceIndex": 43.3937687997794,
+          "mlcrOverall": 0.338888888888889,
+          "name": "MiniMax-M4 (Max)",
+          "omniscienceAccuracy": 0.4096666666666667,
+          "release": "minimax-m4",
+          "releaseDate": "2026-12-03",
+          "slug": "minimax-m4",
+          "suffix": "Max",
+          "terminalBench41": 0.585858585858586,
+          "terminalBenchScience": 0.461904761904762
+        },
+        {
+          "automationbenchPartialScore": 0.7444939810497554,
+          "critptAgenticHard": 0.425,
+          "frontiercode20": 0.300777777777778,
+          "hleDiamond": 0.325,
+          "name": "MiniMax-M4 (Xhigh)",
+          "omniscienceAccuracy": 0.40166666666666667,
+          "release": "minimax-m4",
+          "releaseDate": "2026-12-03",
+          "slug": "minimax-m4-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.44949494949495,
+          "terminalBenchScience": 0.40952380952381
+        },
+        {
+          "automationbenchPartialScore": 0.7518897474801706,
+          "critptAgenticHard": 0.385,
+          "frontiercode20": 0.280786111111111,
+          "hleDiamond": 0.294,
+          "name": "MiniMax-M4 (High)",
+          "omniscienceAccuracy": 0.39566666666666667,
+          "release": "minimax-m4",
+          "releaseDate": "2026-12-03",
+          "slug": "minimax-m4-high",
+          "suffix": "High",
+          "terminalBench41": 0.419191919191919,
+          "terminalBenchScience": 0.40952380952381
+        },
+        {
+          "automationbenchPartialScore": 0.7493728075430456,
+          "critptAgenticHard": 0.425,
+          "frontiercode20": 0.28115303030303,
+          "hleDiamond": 0.312,
+          "name": "MiniMax-M4 (Medium)",
+          "omniscienceAccuracy": 0.401,
+          "release": "minimax-m4",
+          "releaseDate": "2026-12-03",
+          "slug": "minimax-m4-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.484848484848485,
+          "terminalBenchScience": 0.414285714285714
+        },
+        {
+          "automationbenchPartialScore": 0.7215228221625847,
+          "critptAgenticHard": 0.415,
+          "frontiercode20": 0.22372803030303,
+          "frontierphysics": 0.025789864084666006,
+          "gdpPdfAllPass": 0.334,
+          "hleDiamond": 0.292,
+          "intelligenceIndex": 37.8277340231236,
+          "name": "MiniMax-M4 (Low)",
+          "omniscienceAccuracy": 0.3953333333333333,
+          "release": "minimax-m4",
+          "releaseDate": "2026-12-03",
+          "slug": "minimax-m4-low",
+          "suffix": "Low",
+          "terminalBench41": 0.525252525252525,
+          "terminalBenchScience": 0.509523809523809
+        }
+      ]
+    },
+    "ministral-14b-2512": {
+      "aa": "ministral-3-14b",
+      "rows": [
+        {
+          "hleDiamond": 0.044,
+          "mlcrOverall": 0.0222222222222222,
+          "name": "Ministral 3 14B",
+          "release": "ministral-3-14b",
+          "releaseDate": "2025-12-02",
+          "slug": "ministral-3-14b",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "ministral-3b-2512": {
+      "aa": "ministral-3-3b",
+      "rows": [
+        {
+          "hleDiamond": 0.051,
+          "mlcrOverall": 0,
+          "name": "Ministral 3 3B",
+          "release": "ministral-3-3b",
+          "releaseDate": "2025-12-02",
+          "slug": "ministral-3-3b",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "ministral-8b-2512": {
+      "aa": "ministral-3-8b",
+      "rows": [
+        {
+          "hleDiamond": 0.044,
+          "mlcrOverall": 0,
+          "name": "Ministral 3 8B",
+          "release": "ministral-3-8b",
+          "releaseDate": "2025-12-02",
+          "slug": "ministral-3-8b",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mistral-5-flash": {
+      "aa": "mistral-5-0-flash",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7927131550198567,
+          "critptAgenticHard": 0.535,
+          "frontiercode20": 0.24884696969697,
+          "frontierphysics": 0.02064314519629803,
+          "gdpPdfAllPass": 0.478,
+          "hleDiamond": 0.327,
+          "intelligenceIndex": 36.7367742815907,
+          "mlcrOverall": 0.305555555555556,
+          "name": "Mistral 5 Flash (Max)",
+          "omniscienceAccuracy": 0.36733333333333335,
+          "release": "mistral-5-0-flash",
+          "releaseDate": "2026-12-17",
+          "slug": "mistral-5-0-flash",
+          "suffix": "Max",
+          "terminalBench41": 0.444444444444444,
+          "terminalBenchScience": 0.233333333333333
+        }
+      ]
+    },
+    "mistral-7b-instruct-v0-2": {
+      "aa": "mistral-7b-instruct",
+      "rows": [
+        {
+          "name": "Mistral 7B Instruct",
+          "release": "mistral-7b-instruct",
+          "releaseDate": "2023-09-27",
+          "slug": "mistral-7b-instruct",
+          "suffix": null
+        }
+      ]
+    },
+    "mistral-large-2512": {
+      "aa": "mistral-large-3",
+      "rows": [
+        {
+          "hleDiamond": 0.045,
+          "mlcrOverall": 0.0111111111111111,
+          "name": "Mistral Large 3",
+          "release": "mistral-large-3",
+          "releaseDate": "2025-12-02",
+          "slug": "mistral-large-3",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mistral-large-4-0": {
+      "aa": "mistral-large-4",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.587952286420946,
+          "critptAgenticHard": 0.27,
+          "frontiercode20": 0.149581313131313,
+          "frontierphysics": 0.02006674762549704,
+          "gdpPdfAllPass": 0.322,
+          "hleDiamond": 0.173,
+          "intelligenceIndex": 24.4039183130241,
+          "mlcrOverall": 0.177777777777778,
+          "name": "Mistral Large 4 (High)",
+          "omniscienceAccuracy": 0.26,
+          "release": "mistral-large-4",
+          "releaseDate": "2026-10-29",
+          "slug": "mistral-large-4",
+          "suffix": "High",
+          "terminalBench41": 0.247474747474747,
+          "terminalBenchScience": 0.0428571428571429
+        },
+        {
+          "automationbenchPartialScore": 0.43497392442904803,
+          "critptAgenticHard": 0.225,
+          "frontiercode20": 0.133204545454545,
+          "gdpPdfAllPass": 0.23,
+          "hleDiamond": 0.139,
+          "name": "Mistral Large 4 (Medium)",
+          "omniscienceAccuracy": 0.225,
+          "release": "mistral-large-4",
+          "releaseDate": "2026-10-29",
+          "slug": "mistral-large-4-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.227272727272727,
+          "terminalBenchScience": 0.0333333333333333
+        }
+      ]
+    },
+    "mistral-medium-3": {
+      "aa": "mistral-medium-3",
+      "rows": [
+        {
+          "name": "Mistral Medium 3",
+          "release": "mistral-medium-3",
+          "releaseDate": "2025-05-07",
+          "slug": "mistral-medium-3",
+          "suffix": null
+        }
+      ]
+    },
+    "mistral-medium-3-1": {
+      "aa": "mistral-medium-3-1",
+      "rows": [
+        {
+          "mlcrOverall": 0.0277777777777778,
+          "name": "Mistral Medium 3.1",
+          "release": "mistral-medium-3-1",
+          "releaseDate": "2025-08-12",
+          "slug": "mistral-medium-3-1",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mistral-medium-3-5": {
+      "aa": "mistral-medium-3-5",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.08842853930805271,
+          "critptAgenticHard": 0.005,
+          "frontiercode20": 0.0176893939393939,
+          "hleDiamond": 0.047,
+          "mlcrOverall": 0.1,
+          "name": "Mistral Medium 3.5",
+          "omniscienceAccuracy": 0.23033333333333333,
+          "release": "mistral-medium-3-5",
+          "releaseDate": "2026-04-29",
+          "slug": "mistral-medium-3-5",
+          "suffix": null,
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "mistral-nemo": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "mistral-saba": {
+      "aa": "mistral-saba",
+      "rows": [
+        {
+          "name": "Mistral Saba",
+          "release": "mistral-saba",
+          "releaseDate": "2025-02-17",
+          "slug": "mistral-saba",
+          "suffix": null
+        }
+      ]
+    },
+    "mistral-small-24b-instruct-2501": {
+      "aa": "mistral-small-3",
+      "rows": [
+        {
+          "name": "Mistral Small 3",
+          "release": "mistral-small-3",
+          "releaseDate": "2025-01-30",
+          "slug": "mistral-small-3",
+          "suffix": null
+        }
+      ]
+    },
+    "mistral-small-2603": {
+      "aa": "mistral-small-4",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.005854181442416736,
+          "critptAgenticHard": 0,
+          "frontiercode20": 0,
+          "hleDiamond": 0.044,
+          "mlcrOverall": 0.0166666666666667,
+          "name": "Mistral Small 4 (Reasoning)",
+          "omniscienceAccuracy": 0.21366666666666667,
+          "release": "mistral-small-4",
+          "releaseDate": "2026-03-16",
+          "slug": "mistral-small-4",
+          "suffix": "Reasoning",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        },
+        {
+          "name": "Mistral Small 4 (Non-reasoning)",
+          "release": "mistral-small-4",
+          "releaseDate": "2026-03-16",
+          "slug": "mistral-small-4-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "mistral-small-3-1-24b-instruct": {
+      "aa": "mistral-small-3-1",
+      "rows": [
+        {
+          "mlcrOverall": 0.0222222222222222,
+          "name": "Mistral Small 3.1",
+          "release": "mistral-small-3-1",
+          "releaseDate": "2025-03-17",
+          "slug": "mistral-small-3-1",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mistral-small-3-2-24b-instruct": {
+      "aa": "mistral-small-3-2",
+      "rows": [
+        {
+          "name": "Mistral Small 3.2",
+          "release": "mistral-small-3-2",
+          "releaseDate": "2025-06-20",
+          "slug": "mistral-small-3-2",
+          "suffix": null,
+          "terminalBench41": 0
+        }
+      ]
+    },
+    "mixtral-8x22b-instruct": {
+      "aa": "mistral-8x22b-instruct",
+      "rows": [
+        {
+          "name": "Mixtral 8x22B Instruct",
+          "release": "mistral-8x22b-instruct",
+          "releaseDate": "2024-04-17",
+          "slug": "mistral-8x22b-instruct",
+          "suffix": null
+        }
+      ]
+    },
+    "muse-ember": {
+      "aa": "muse-ember",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6096252988174709,
+          "critptAgenticHard": 0.39,
+          "frontiercode20": 0.26967601010101,
+          "frontierphysics": 0.03495887715907464,
+          "hleDiamond": 0.251,
+          "mlcrOverall": 0.183333333333333,
+          "name": "Muse Ember (Max)",
+          "omniscienceAccuracy": 0.21066666666666667,
+          "release": "muse-ember",
+          "releaseDate": "2026-11-09",
+          "slug": "muse-ember",
+          "suffix": "Max",
+          "terminalBench41": 0.419191919191919,
+          "terminalBenchScience": 0.2
+        },
+        {
+          "automationbenchPartialScore": 0.5789562517076297,
+          "critptAgenticHard": 0.385,
+          "frontiercode20": 0.21974898989899,
+          "frontierphysics": 0.020639507388173425,
+          "hleDiamond": 0.236,
+          "name": "Muse Ember (Xhigh)",
+          "omniscienceAccuracy": 0.21366666666666667,
+          "release": "muse-ember",
+          "releaseDate": "2026-11-09",
+          "slug": "muse-ember-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.358585858585859,
+          "terminalBenchScience": 0.176190476190476
+        }
+      ]
+    },
+    "muse-ember-1-1": {
+      "aa": "muse-ember-1-1",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6144358037539388,
+          "critptAgenticHard": 0.465,
+          "frontiercode20": 0.297312878787879,
+          "frontierphysics": 0.0703667393529324,
+          "gdpPdfAllPass": 0.43,
+          "hleDiamond": 0.29,
+          "intelligenceIndex": 37.3731626783421,
+          "mlcrOverall": 0.227777777777778,
+          "name": "Muse Ember 1.1 (Max)",
+          "omniscienceAccuracy": 0.24966666666666668,
+          "release": "muse-ember-1-1",
+          "releaseDate": "2026-12-08",
+          "slug": "muse-ember-1-1",
+          "suffix": "Max",
+          "terminalBench41": 0.54040404040404,
+          "terminalBenchScience": 0.29047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.5867540179088533,
+          "frontiercode20": 0.269986616161616,
+          "frontierphysics": 0.07503605016529287,
+          "gdpPdfAllPass": 0.448,
+          "hleDiamond": 0.3,
+          "intelligenceIndex": 35.7025840551655,
+          "name": "Muse Ember 1.1 (Xhigh)",
+          "omniscienceAccuracy": 0.24533333333333332,
+          "release": "muse-ember-1-1",
+          "releaseDate": "2026-12-08",
+          "slug": "muse-ember-1-1-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.454545454545455,
+          "terminalBenchScience": 0.3
+        },
+        {
+          "automationbenchPartialScore": 0.5763872267314237,
+          "frontiercode20": 0.259322474747475,
+          "frontierphysics": 0.06466982546517132,
+          "gdpPdfAllPass": 0.438,
+          "hleDiamond": 0.276,
+          "intelligenceIndex": 33.7883294287895,
+          "name": "Muse Ember 1.1 (High)",
+          "omniscienceAccuracy": 0.24666666666666667,
+          "release": "muse-ember-1-1",
+          "releaseDate": "2026-12-08",
+          "slug": "muse-ember-1-1-high",
+          "suffix": "High",
+          "terminalBench41": 0.419191919191919,
+          "terminalBenchScience": 0.257142857142857
+        }
+      ]
+    },
+    "muse-glimmer-30b": {
+      "aa": "muse-glimmer",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.07065335319950185,
+          "critptAgenticHard": 0.07,
+          "frontiercode20": 0.0126724747474747,
+          "frontierphysics": 0,
+          "gdpPdfAllPass": 0.188,
+          "hleDiamond": 0.091,
+          "intelligenceIndex": 6.06190459558912,
+          "name": "Muse Glimmer (High)",
+          "omniscienceAccuracy": 0.2796666666666667,
+          "release": "muse-glimmer",
+          "releaseDate": "2026-08-10",
+          "slug": "muse-glimmer",
+          "suffix": "High",
+          "terminalBench41": 0.00505050505050505,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "muse-spark-1-1": {
+      "aa": "muse-spark-1-1",
+      "rows": [
+        {
+          "mlcrOverall": 0.0722222222222222,
+          "name": "Muse Spark 1.1 (Xhigh)",
+          "release": "muse-spark-1-1",
+          "releaseDate": "2026-07-09",
+          "slug": "muse-spark-1-1",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0555555555555556
+        }
+      ]
+    },
+    "muse-spark-1-2": {
+      "aa": "muse-spark-1-2",
+      "rows": [
+        {
+          "mlcrOverall": 0.0722222222222222,
+          "name": "Muse Spark 1.2 (Xhigh)",
+          "release": "muse-spark-1-2",
+          "releaseDate": "2026-08-05",
+          "slug": "muse-spark-1-2",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0606060606060606
+        }
+      ]
+    },
+    "muse-spark-1-3": {
+      "aa": "muse-spark-1-3",
+      "rows": [
+        {
+          "critptAgenticHard": 0.48,
+          "frontiercode20": 0.231107070707071,
+          "hleDiamond": 0.337,
+          "mlcrOverall": 0.138888888888889,
+          "name": "Muse Spark 1.3 (Max)",
+          "omniscienceAccuracy": 0.38,
+          "release": "muse-spark-1-3",
+          "releaseDate": "2026-09-02",
+          "slug": "muse-spark-1-3",
+          "suffix": "Max",
+          "terminalBench41": 0.333333333333333,
+          "terminalBenchScience": 0.10952380952381
+        },
+        {
+          "hleDiamond": 0.303,
+          "mlcrOverall": 0.155555555555556,
+          "name": "Muse Spark 1.3 (Xhigh)",
+          "omniscienceAccuracy": 0.378,
+          "release": "muse-spark-1-3",
+          "releaseDate": "2026-09-02",
+          "slug": "muse-spark-1-3-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.156565656565657,
+          "terminalBenchScience": 0.0380952380952381
+        }
+      ]
+    },
+    "muse-spark-open": {
+      "aa": "muse-spark-open",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.41264118802525773,
+          "critptAgenticHard": 0.295,
+          "frontiercode20": 0.0760421717171717,
+          "gdpPdfAllPass": 0.292,
+          "hleDiamond": 0.263,
+          "mlcrOverall": 0.0777777777777778,
+          "name": "Muse Spark Open (Xhigh)",
+          "omniscienceAccuracy": 0.42033333333333334,
+          "release": "muse-spark-open",
+          "releaseDate": "2026-10-15",
+          "slug": "muse-spark-open",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0808080808080808,
+          "terminalBenchScience": 0.019047619047619
+        }
+      ]
+    },
+    "muse-wonder": {
+      "aa": "muse-wonder",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.5602653036440717,
+          "critptAgenticHard": 0.505,
+          "frontiercode20": 0.27875303030303,
+          "frontierphysics": 0.1028759531778386,
+          "gdpPdfAllPass": 0.462,
+          "hleDiamond": 0.39,
+          "intelligenceIndex": 40.3102676643246,
+          "mlcrOverall": 0.222222222222222,
+          "name": "Muse Wonder (Max)",
+          "omniscienceAccuracy": 0.38033333333333336,
+          "release": "muse-wonder",
+          "releaseDate": "2026-10-12",
+          "slug": "muse-wonder",
+          "suffix": "Max",
+          "terminalBench41": 0.535353535353535,
+          "terminalBenchScience": 0.285714285714286
+        },
+        {
+          "automationbenchPartialScore": 0.5531348583113417,
+          "critptAgenticHard": 0.51,
+          "frontiercode20": 0.266252272727273,
+          "frontierphysics": 0.055506623152806495,
+          "gdpPdfAllPass": 0.442,
+          "hleDiamond": 0.345,
+          "intelligenceIndex": 36.7372685996199,
+          "name": "Muse Wonder (High)",
+          "omniscienceAccuracy": 0.382,
+          "release": "muse-wonder",
+          "releaseDate": "2026-10-12",
+          "slug": "muse-wonder-high",
+          "suffix": "High",
+          "terminalBench41": 0.393939393939394,
+          "terminalBenchScience": 0.252380952380952
+        }
+      ]
+    },
+    "o1": {
+      "aa": "o1",
+      "rows": [
+        {
+          "name": "o1",
+          "release": "o1",
+          "releaseDate": "2024-12-05",
+          "slug": "o1",
+          "suffix": null
+        }
+      ]
+    },
+    "o3": {
+      "aa": "o3",
+      "rows": [
+        {
+          "name": "o3",
+          "release": "o3",
+          "releaseDate": "2025-04-16",
+          "slug": "o3",
+          "suffix": null
+        }
+      ]
+    },
+    "o3-mini": {
+      "aa": "o3-mini-high",
+      "rows": [
+        {
+          "mlcrOverall": 0.0722222222222222,
+          "name": "o3-mini (High)",
+          "release": "o3-mini",
+          "releaseDate": "2025-01-31",
+          "slug": "o3-mini-high",
+          "suffix": "High",
+          "terminalBench41": 0
+        },
+        {
+          "name": "o3-mini",
+          "release": "o3-mini",
+          "releaseDate": "2025-01-31",
+          "slug": "o3-mini",
+          "suffix": null
+        }
+      ]
+    },
+    "o4-mini": {
+      "aa": "o4-mini",
+      "rows": [
+        {
+          "name": "o4-mini (High)",
+          "release": "o4-mini",
+          "releaseDate": "2025-04-16",
+          "slug": "o4-mini",
+          "suffix": "High"
+        }
+      ]
+    },
+    "opus-3": {
+      "aa": "claude-3-opus",
+      "rows": [
+        {
+          "name": "Claude 3 Opus",
+          "release": "claude-3-opus",
+          "releaseDate": "2024-03-04",
+          "slug": "claude-3-opus",
+          "suffix": null
+        }
+      ]
+    },
+    "opus-4-0": {
+      "aa": "claude-4-opus-thinking",
+      "rows": [
+        {
+          "name": "Claude 4 Opus (Reasoning)",
+          "release": "claude-4-opus",
+          "releaseDate": "2025-05-22",
+          "slug": "claude-4-opus-thinking",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Claude 4 Opus (Non-reasoning)",
+          "release": "claude-4-opus",
+          "releaseDate": "2025-05-22",
+          "slug": "claude-4-opus",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "opus-4-1": {
+      "aa": "claude-4-1-opus-thinking",
+      "rows": [
+        {
+          "name": "Claude 4.1 Opus (Reasoning)",
+          "release": "claude-4-1-opus",
+          "releaseDate": "2025-08-05",
+          "slug": "claude-4-1-opus-thinking",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Claude 4.1 Opus (Non-reasoning)",
+          "release": "claude-4-1-opus",
+          "releaseDate": "2025-08-05",
+          "slug": "claude-4-1-opus",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "opus-4-5": {
+      "aa": "claude-opus-4-5-thinking",
+      "rows": [
+        {
+          "name": "Claude Opus 4.5 (Reasoning)",
+          "release": "claude-opus-4-5",
+          "releaseDate": "2025-11-24",
+          "slug": "claude-opus-4-5-thinking",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Claude Opus 4.5 (Non-reasoning)",
+          "release": "claude-opus-4-5",
+          "releaseDate": "2025-11-24",
+          "slug": "claude-opus-4-5",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "opus-4-6": {
+      "aa": "claude-opus-4-6-adaptive",
+      "rows": [
+        {
+          "name": "Claude Opus 4.6 (Max)",
+          "release": "claude-opus-4-6",
+          "releaseDate": "2026-02-05",
+          "slug": "claude-opus-4-6-adaptive",
+          "suffix": "Max"
+        },
+        {
+          "name": "Claude Opus 4.6 (Non-reasoning, High)",
+          "release": "claude-opus-4-6",
+          "releaseDate": "2026-02-05",
+          "slug": "claude-opus-4-6",
+          "suffix": "Non-reasoning, High"
+        }
+      ]
+    },
+    "opus-4-7": {
+      "aa": "claude-opus-4-7",
+      "rows": [
+        {
+          "name": "Claude Opus 4.7 (Max)",
+          "release": "claude-opus-4-7",
+          "releaseDate": "2026-04-16",
+          "slug": "claude-opus-4-7",
+          "suffix": "Max"
+        },
+        {
+          "name": "Claude Opus 4.7 (Non-reasoning, High)",
+          "release": "claude-opus-4-7",
+          "releaseDate": "2026-04-16",
+          "slug": "claude-opus-4-7-non-reasoning",
+          "suffix": "Non-reasoning, High"
+        }
+      ]
+    },
+    "opus-4-8": {
+      "aa": "claude-opus-4-8",
+      "rows": [
+        {
+          "mlcrOverall": 0.194444444444444,
+          "name": "Claude Opus 4.8 (Max)",
+          "release": "claude-opus-4-8",
+          "releaseDate": "2026-05-28",
+          "slug": "claude-opus-4-8",
+          "suffix": "Max",
+          "terminalBench41": 0.217171717171717
+        }
+      ]
+    },
+    "opus-5": {
+      "aa": "claude-opus-5",
+      "rows": [
+        {
+          "critptAgenticHard": 0.5,
+          "frontiercode20": 0.311538888888889,
+          "hleDiamond": 0.448,
+          "mlcrOverall": 0.111111111111111,
+          "name": "Claude Opus 5 (Max)",
+          "omniscienceAccuracy": 0.6086666666666667,
+          "release": "claude-opus-5",
+          "releaseDate": "2026-07-24",
+          "slug": "claude-opus-5",
+          "suffix": "Max",
+          "terminalBench41": 0.48989898989899,
+          "terminalBenchScience": 0.285714285714286
+        },
+        {
+          "mlcrOverall": 0.1,
+          "name": "Claude Opus 5 (Xhigh)",
+          "release": "claude-opus-5",
+          "releaseDate": "2026-07-24",
+          "slug": "claude-opus-5-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.45959595959596
+        },
+        {
+          "mlcrOverall": 0.116666666666667,
+          "name": "Claude Opus 5 (High)",
+          "release": "claude-opus-5",
+          "releaseDate": "2026-07-24",
+          "slug": "claude-opus-5-high",
+          "suffix": "High",
+          "terminalBench41": 0.454545454545455
+        },
+        {
+          "mlcrOverall": 0.138888888888889,
+          "name": "Claude Opus 5 (Medium)",
+          "release": "claude-opus-5",
+          "releaseDate": "2026-07-24",
+          "slug": "claude-opus-5-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.343434343434343
+        },
+        {
+          "mlcrOverall": 0.138888888888889,
+          "name": "Claude Opus 5 (Low)",
+          "release": "claude-opus-5",
+          "releaseDate": "2026-07-24",
+          "slug": "claude-opus-5-low",
+          "suffix": "Low",
+          "terminalBench41": 0.262626262626263
+        }
+      ]
+    },
+    "opus-5-5": {
+      "aa": "claude-opus-5-5",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6466664287468903,
+          "critptAgenticHard": 0.68,
+          "frontiercode20": 0.468989141414141,
+          "frontierphysics": 0.2391232871782849,
+          "gdpPdfAllPass": 0.394,
+          "hleDiamond": 0.679,
+          "intelligenceIndex": 55.1326026904028,
+          "mlcrOverall": 0.277777777777778,
+          "name": "Claude Opus 5.5 (Max, Default Fallback)",
+          "omniscienceAccuracy": 0.655,
+          "release": "claude-opus-5-5",
+          "releaseDate": "2026-09-22",
+          "slug": "claude-opus-5-5",
+          "suffix": "Max, Default Fallback",
+          "terminalBench41": 0.590909090909091,
+          "terminalBenchScience": 0.59047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.6043041962424672,
+          "critptAgenticHard": 0.675,
+          "frontiercode20": 0.442261111111111,
+          "frontierphysics": 0.22736140027016796,
+          "gdpPdfAllPass": 0.418,
+          "hleDiamond": 0.64,
+          "intelligenceIndex": 53.5729037882185,
+          "mlcrOverall": 0.25,
+          "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+          "omniscienceAccuracy": 0.6553333333333333,
+          "release": "claude-opus-5-5",
+          "releaseDate": "2026-09-22",
+          "slug": "claude-opus-5-5-xhigh",
+          "suffix": "Xhigh, Default Fallback",
+          "terminalBench41": 0.595959595959596,
+          "terminalBenchScience": 0.619047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.5471688858579308,
+          "critptAgenticHard": 0.595,
+          "frontiercode20": 0.359278535353535,
+          "frontierphysics": 0.1771000851666475,
+          "gdpPdfAllPass": 0.38,
+          "hleDiamond": 0.556,
+          "intelligenceIndex": 47.6419973115874,
+          "mlcrOverall": 0.15,
+          "name": "Claude Opus 5.5 (High, Default Fallback)",
+          "omniscienceAccuracy": 0.6483333333333333,
+          "release": "claude-opus-5-5",
+          "releaseDate": "2026-09-22",
+          "slug": "claude-opus-5-5-high",
+          "suffix": "High, Default Fallback",
+          "terminalBench41": 0.560606060606061,
+          "terminalBenchScience": 0.49047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.5291588828650452,
+          "critptAgenticHard": 0.54,
+          "frontiercode20": 0.330793181818182,
+          "frontierphysics": 0.15540488409982184,
+          "gdpPdfAllPass": 0.398,
+          "hleDiamond": 0.514,
+          "intelligenceIndex": 44.7075793419515,
+          "mlcrOverall": 0.222222222222222,
+          "name": "Claude Opus 5.5 (Medium, Default Fallback)",
+          "omniscienceAccuracy": 0.639,
+          "release": "claude-opus-5-5",
+          "releaseDate": "2026-09-22",
+          "slug": "claude-opus-5-5-medium",
+          "suffix": "Medium, Default Fallback",
+          "terminalBench41": 0.53030303030303,
+          "terminalBenchScience": 0.433333333333333
+        },
+        {
+          "automationbenchPartialScore": 0.46885177777910475,
+          "critptAgenticHard": 0.36,
+          "frontiercode20": 0.158378282828283,
+          "frontierphysics": 0.05557392817457718,
+          "gdpPdfAllPass": 0.328,
+          "hleDiamond": 0.417,
+          "intelligenceIndex": 31.7665146569328,
+          "mlcrOverall": 0.194444444444444,
+          "name": "Claude Opus 5.5 (Low, Default Fallback)",
+          "omniscienceAccuracy": 0.6333333333333333,
+          "release": "claude-opus-5-5",
+          "releaseDate": "2026-09-22",
+          "slug": "claude-opus-5-5-low",
+          "suffix": "Low, Default Fallback",
+          "terminalBench41": 0.313131313131313,
+          "terminalBenchScience": 0.242857142857143
+        }
+      ]
+    },
+    "qwen3-5-flash-02-23": {
+      "aa": "qwen3-5-35b-a3b",
+      "rows": [
+        {
+          "name": "Qwen3.5 35B A3B (Reasoning)",
+          "release": "qwen3-5-35b-a3b",
+          "releaseDate": "2026-02-24",
+          "slug": "qwen3-5-35b-a3b",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Qwen3.5 35B A3B (Non-reasoning)",
+          "release": "qwen3-5-35b-a3b",
+          "releaseDate": "2026-02-24",
+          "slug": "qwen3-5-35b-a3b-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "qwen3-6-flash": {
+      "aa": "qwen3-6-35b-a3b",
+      "rows": [
+        {
+          "hleDiamond": 0.069,
+          "mlcrOverall": 0.05,
+          "name": "Qwen3.6 35B A3B (Reasoning)",
+          "release": "qwen3-6-35b-a3b",
+          "releaseDate": "2026-04-16",
+          "slug": "qwen3-6-35b-a3b",
+          "suffix": "Reasoning",
+          "terminalBench41": 0
+        },
+        {
+          "name": "Qwen3.6 35B A3B (Non-reasoning)",
+          "release": "qwen3-6-35b-a3b",
+          "releaseDate": "2026-04-16",
+          "slug": "qwen3-6-35b-a3b-non-reasoning",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "qwen3-6-max-preview": {
+      "aa": "qwen3-6-max",
+      "rows": [
+        {
+          "name": "Qwen3.6 Max Preview",
+          "release": "qwen3-6-max",
+          "releaseDate": "2026-04-20",
+          "slug": "qwen3-6-max",
+          "suffix": null
+        }
+      ]
+    },
+    "qwen3-6-plus": {
+      "aa": "qwen3-6-plus",
+      "rows": [
+        {
+          "name": "Qwen3.6 Plus",
+          "release": "qwen3-6-plus",
+          "releaseDate": "2026-04-02",
+          "slug": "qwen3-6-plus",
+          "suffix": null
+        }
+      ]
+    },
+    "qwen3-7-max": {
+      "aa": "qwen3-7-max",
+      "rows": [
+        {
+          "mlcrOverall": 0.144444444444444,
+          "name": "Qwen3.7 Max",
+          "release": "qwen3-7-max",
+          "releaseDate": "2026-05-19",
+          "slug": "qwen3-7-max",
+          "suffix": null,
+          "terminalBench41": 0.0101010101010101
+        }
+      ]
+    },
+    "qwen3-8-2-4t-a95b": {
+      "aa": "qwen3-8-2-4t-a95b",
+      "rows": [
+        {
+          "hleDiamond": 0.201,
+          "mlcrOverall": 0.305555555555556,
+          "name": "Qwen3.8 2.4T A95B",
+          "omniscienceAccuracy": 0.314,
+          "release": "qwen3-8-2-4t-a95b",
+          "releaseDate": "2026-08-12",
+          "slug": "qwen3-8-2-4t-a95b",
+          "suffix": null,
+          "terminalBench41": 0.111111111111111
+        }
+      ]
+    },
+    "qwen3-8-27b": {
+      "aa": "qwen3-8-27b",
+      "rows": [
+        {
+          "critptAgenticHard": 0.04,
+          "frontiercode20": 0.149142929292929,
+          "hleDiamond": 0.153,
+          "mlcrOverall": 0.227777777777778,
+          "name": "Qwen3.8 27B (Xhigh)",
+          "omniscienceAccuracy": 0.173,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0555555555555556,
+          "terminalBenchScience": 0.00476190476190476
+        },
+        {
+          "critptAgenticHard": 0.165,
+          "frontiercode20": 0.112949494949495,
+          "hleDiamond": 0.067,
+          "mlcrOverall": 0.0388888888888889,
+          "name": "Qwen3.8 27B (Medium)",
+          "omniscienceAccuracy": 0.17866666666666667,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.0555555555555556,
+          "terminalBenchScience": 0.00952380952380952
+        },
+        {
+          "critptAgenticHard": 0.055,
+          "frontiercode20": 0.123696212121212,
+          "hleDiamond": 0.068,
+          "mlcrOverall": 0.0777777777777778,
+          "name": "Qwen3.8 27B (Low)",
+          "omniscienceAccuracy": 0.183,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b-low",
+          "suffix": "Low",
+          "terminalBench41": 0.0252525252525253,
+          "terminalBenchScience": 0.00476190476190476
+        },
+        {
+          "critptAgenticHard": 0.02,
+          "frontiercode20": 0.0371893939393939,
+          "hleDiamond": 0.042,
+          "mlcrOverall": 0.1,
+          "name": "Qwen3.8 27B (Non-reasoning)",
+          "omniscienceAccuracy": 0.091,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "qwen3-8-27b-medium": {
+      "aa": "qwen3-8-27b",
+      "rows": [
+        {
+          "critptAgenticHard": 0.04,
+          "frontiercode20": 0.149142929292929,
+          "hleDiamond": 0.153,
+          "mlcrOverall": 0.227777777777778,
+          "name": "Qwen3.8 27B (Xhigh)",
+          "omniscienceAccuracy": 0.173,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0555555555555556,
+          "terminalBenchScience": 0.00476190476190476
+        },
+        {
+          "critptAgenticHard": 0.165,
+          "frontiercode20": 0.112949494949495,
+          "hleDiamond": 0.067,
+          "mlcrOverall": 0.0388888888888889,
+          "name": "Qwen3.8 27B (Medium)",
+          "omniscienceAccuracy": 0.17866666666666667,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.0555555555555556,
+          "terminalBenchScience": 0.00952380952380952
+        },
+        {
+          "critptAgenticHard": 0.055,
+          "frontiercode20": 0.123696212121212,
+          "hleDiamond": 0.068,
+          "mlcrOverall": 0.0777777777777778,
+          "name": "Qwen3.8 27B (Low)",
+          "omniscienceAccuracy": 0.183,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b-low",
+          "suffix": "Low",
+          "terminalBench41": 0.0252525252525253,
+          "terminalBenchScience": 0.00476190476190476
+        },
+        {
+          "critptAgenticHard": 0.02,
+          "frontiercode20": 0.0371893939393939,
+          "hleDiamond": 0.042,
+          "mlcrOverall": 0.1,
+          "name": "Qwen3.8 27B (Non-reasoning)",
+          "omniscienceAccuracy": 0.091,
+          "release": "qwen3-8-27b",
+          "releaseDate": "2026-08-14",
+          "slug": "qwen3-8-27b-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "qwen3-8-max": {
+      "aa": "qwen3-8-max",
+      "rows": [
+        {
+          "critptAgenticHard": 0.295,
+          "frontiercode20": 0.236340909090909,
+          "hleDiamond": 0.24,
+          "mlcrOverall": 0.2,
+          "name": "Qwen3.8 Max (0902)",
+          "omniscienceAccuracy": 0.29533333333333334,
+          "release": "qwen3-8-max",
+          "releaseDate": "2026-09-02",
+          "slug": "qwen3-8-max",
+          "suffix": null,
+          "terminalBench41": 0.388888888888889,
+          "terminalBenchScience": 0.119047619047619
+        }
+      ]
+    },
+    "qwen3-coder-flash": {
+      "aa": "qwen3-coder-30b-a3b-instruct",
+      "rows": [
+        {
+          "name": "Qwen3 Coder 30B A3B Instruct",
+          "release": "qwen3-coder-30b-a3b-instruct",
+          "releaseDate": "2025-07-31",
+          "slug": "qwen3-coder-30b-a3b-instruct",
+          "suffix": null
+        }
+      ]
+    },
+    "qwen3-coder-plus": {
+      "aa": "qwen3-coder-480b-a35b-instruct",
+      "rows": [
+        {
+          "name": "Qwen3 Coder 480B A35B Instruct",
+          "release": "qwen3-coder-480b-a35b-instruct",
+          "releaseDate": "2025-07-22",
+          "slug": "qwen3-coder-480b-a35b-instruct",
+          "suffix": null
+        }
+      ]
+    },
+    "qwen3-max": {
+      "aa": "qwen3-max",
+      "rows": [
+        {
+          "name": "Qwen3 Max",
+          "release": "qwen3-max",
+          "releaseDate": "2025-09-23",
+          "slug": "qwen3-max",
+          "suffix": null
+        }
+      ]
+    },
+    "qwen3-max-thinking": {
+      "aa": "qwen3-max-thinking",
+      "rows": [
+        {
+          "name": "Qwen3 Max Thinking",
+          "release": "qwen3-max-thinking",
+          "releaseDate": "2026-01-26",
+          "slug": "qwen3-max-thinking",
+          "suffix": null
+        }
+      ]
+    },
+    "qwen4-35b-a3b": {
+      "aa": "qwen4-35b-a3b",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.4911067489370465,
+          "critptAgenticHard": 0.135,
+          "frontiercode20": 0.16055404040404,
+          "frontierphysics": 0.02020959221058846,
+          "gdpPdfAllPass": 0.314,
+          "hleDiamond": 0.111,
+          "intelligenceIndex": 23.9683373004586,
+          "mlcrOverall": 0.0555555555555556,
+          "name": "Qwen4 35B A3B (Xhigh)",
+          "omniscienceAccuracy": 0.18933333333333333,
+          "release": "qwen4-35b-a3b",
+          "releaseDate": "2026-12-04",
+          "slug": "qwen4-35b-a3b",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.217171717171717,
+          "terminalBenchScience": 0.0523809523809524
+        },
+        {
+          "critptAgenticHard": 0.125,
+          "frontiercode20": 0.159112626262626,
+          "hleDiamond": 0.099,
+          "name": "Qwen4 35B A3B (High)",
+          "omniscienceAccuracy": 0.19266666666666668,
+          "release": "qwen4-35b-a3b",
+          "releaseDate": "2026-12-04",
+          "slug": "qwen4-35b-a3b-high",
+          "suffix": "High",
+          "terminalBench41": 0.111111111111111,
+          "terminalBenchScience": 0.0238095238095238
+        },
+        {
+          "critptAgenticHard": 0.135,
+          "frontiercode20": 0.169436868686869,
+          "hleDiamond": 0.102,
+          "name": "Qwen4 35B A3B (Low)",
+          "omniscienceAccuracy": 0.185,
+          "release": "qwen4-35b-a3b",
+          "releaseDate": "2026-12-04",
+          "slug": "qwen4-35b-a3b-low",
+          "suffix": "Low",
+          "terminalBench41": 0.116161616161616,
+          "terminalBenchScience": 0.019047619047619
+        },
+        {
+          "automationbenchPartialScore": 0.20899465362954125,
+          "critptAgenticHard": 0.045,
+          "frontiercode20": 0.0739840909090909,
+          "frontierphysics": 0,
+          "gdpPdfAllPass": 0.132,
+          "hleDiamond": 0.059,
+          "intelligenceIndex": 14.0167244654815,
+          "name": "Qwen4 35B A3B (Non-reasoning)",
+          "omniscienceAccuracy": 0.17233333333333334,
+          "release": "qwen4-35b-a3b",
+          "releaseDate": "2026-12-04",
+          "slug": "qwen4-35b-a3b-non-reasoning",
+          "suffix": "Non-reasoning",
+          "terminalBench41": 0.00505050505050505,
+          "terminalBenchScience": 0
+        }
+      ]
+    },
+    "qwen4-max": {
+      "aa": "qwen4-max",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.7362923143942613,
+          "critptAgenticHard": 0.43,
+          "frontiercode20": 0.264534595959596,
+          "frontierphysics": 0.025366512345679014,
+          "gdpPdfAllPass": 0.35,
+          "hleDiamond": 0.449,
+          "intelligenceIndex": 39.4395314368925,
+          "mlcrOverall": 0.194444444444444,
+          "name": "Qwen4 Max",
+          "omniscienceAccuracy": 0.437,
+          "release": "qwen4-max",
+          "releaseDate": "2026-11-16",
+          "slug": "qwen4-max",
+          "suffix": null,
+          "terminalBench41": 0.494949494949495,
+          "terminalBenchScience": 0.233333333333333
+        }
+      ]
+    },
+    "sonnet-4-0": {
+      "aa": "claude-4-sonnet-thinking",
+      "rows": [
+        {
+          "name": "Claude 4 Sonnet (Reasoning)",
+          "release": "claude-4-sonnet",
+          "releaseDate": "2025-05-22",
+          "slug": "claude-4-sonnet-thinking",
+          "suffix": "Reasoning"
+        },
+        {
+          "name": "Claude 4 Sonnet (Non-reasoning)",
+          "release": "claude-4-sonnet",
+          "releaseDate": "2025-05-22",
+          "slug": "claude-4-sonnet",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "sonnet-4-5": {
+      "aa": "claude-4-5-sonnet-thinking",
+      "rows": [
+        {
+          "mlcrOverall": 0.105555555555556,
+          "name": "Claude 4.5 Sonnet (Reasoning)",
+          "release": "claude-4-5-sonnet",
+          "releaseDate": "2025-09-29",
+          "slug": "claude-4-5-sonnet-thinking",
+          "suffix": "Reasoning",
+          "terminalBench41": 0
+        },
+        {
+          "name": "Claude 4.5 Sonnet (Non-reasoning)",
+          "release": "claude-4-5-sonnet",
+          "releaseDate": "2025-09-29",
+          "slug": "claude-4-5-sonnet",
+          "suffix": "Non-reasoning"
+        }
+      ]
+    },
+    "sonnet-4-6": {
+      "aa": "claude-sonnet-4-6-adaptive",
+      "rows": [
+        {
+          "mlcrOverall": 0.0777777777777778,
+          "name": "Claude Sonnet 4.6 (Max)",
+          "release": "claude-sonnet-4-6",
+          "releaseDate": "2026-02-17",
+          "slug": "claude-sonnet-4-6-adaptive",
+          "suffix": "Max",
+          "terminalBench41": 0.0252525252525253
+        },
+        {
+          "name": "Claude Sonnet 4.6 (Non-reasoning, Low)",
+          "release": "claude-sonnet-4-6",
+          "releaseDate": "2026-02-17",
+          "slug": "claude-sonnet-4-6-non-reasoning-low-effort",
+          "suffix": "Non-reasoning, Low"
+        },
+        {
+          "name": "Claude Sonnet 4.6 (Non-reasoning, High)",
+          "release": "claude-sonnet-4-6",
+          "releaseDate": "2026-02-17",
+          "slug": "claude-sonnet-4-6",
+          "suffix": "Non-reasoning, High"
+        }
+      ]
+    },
+    "sonnet-5": {
+      "aa": "claude-sonnet-5",
+      "rows": [
+        {
+          "frontiercode20": 0.176216161616162,
+          "mlcrOverall": 0.05,
+          "name": "Claude Sonnet 5 (Max)",
+          "release": "claude-sonnet-5",
+          "releaseDate": "2026-06-30",
+          "slug": "claude-sonnet-5",
+          "suffix": "Max",
+          "terminalBench41": 0.146464646464646
+        },
+        {
+          "mlcrOverall": 0.0555555555555556,
+          "name": "Claude Sonnet 5 (Xhigh)",
+          "release": "claude-sonnet-5",
+          "releaseDate": "2026-06-30",
+          "slug": "claude-sonnet-5-xhigh",
+          "suffix": "Xhigh",
+          "terminalBench41": 0.0707070707070707
+        },
+        {
+          "mlcrOverall": 0.0444444444444444,
+          "name": "Claude Sonnet 5 (High)",
+          "release": "claude-sonnet-5",
+          "releaseDate": "2026-06-30",
+          "slug": "claude-sonnet-5-high",
+          "suffix": "High",
+          "terminalBench41": 0.0505050505050505
+        },
+        {
+          "mlcrOverall": 0.05,
+          "name": "Claude Sonnet 5 (Medium)",
+          "release": "claude-sonnet-5",
+          "releaseDate": "2026-06-30",
+          "slug": "claude-sonnet-5-medium",
+          "suffix": "Medium",
+          "terminalBench41": 0.0202020202020202
+        },
+        {
+          "mlcrOverall": 0.0611111111111111,
+          "name": "Claude Sonnet 5 (Low)",
+          "release": "claude-sonnet-5",
+          "releaseDate": "2026-06-30",
+          "slug": "claude-sonnet-5-low",
+          "suffix": "Low",
+          "terminalBench41": 0.0252525252525253
+        },
+        {
+          "name": "Claude Sonnet 5 (Non-reasoning, High)",
+          "release": "claude-sonnet-5",
+          "releaseDate": "2026-06-30",
+          "slug": "claude-sonnet-5-non-reasoning",
+          "suffix": "Non-reasoning, High"
+        }
+      ]
+    },
+    "sonnet-5-5": {
+      "aa": "claude-sonnet-5-5",
+      "rows": [
+        {
+          "automationbenchPartialScore": 0.6929299951133909,
+          "critptAgenticHard": 0.59,
+          "frontiercode20": 0.419350252525253,
+          "frontierphysics": 0.2343570058839708,
+          "gdpPdfAllPass": 0.44,
+          "hleDiamond": 0.533,
+          "intelligenceIndex": 52.2018477095094,
+          "mlcrOverall": 0.416666666666667,
+          "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
+          "omniscienceAccuracy": 0.5146666666666667,
+          "release": "claude-sonnet-5-5",
+          "releaseDate": "2026-09-28",
+          "slug": "claude-sonnet-5-5",
+          "suffix": "Max, Default Fallback",
+          "terminalBench41": 0.661616161616162,
+          "terminalBenchScience": 0.542857142857143
+        },
+        {
+          "automationbenchPartialScore": 0.5716330782377644,
+          "critptAgenticHard": 0.575,
+          "frontiercode20": 0.356494696969697,
+          "frontierphysics": 0.18395376638418987,
+          "gdpPdfAllPass": 0.416,
+          "hleDiamond": 0.441,
+          "intelligenceIndex": 46.3952173084171,
+          "mlcrOverall": 0.205555555555556,
+          "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
+          "omniscienceAccuracy": 0.509,
+          "release": "claude-sonnet-5-5",
+          "releaseDate": "2026-09-28",
+          "slug": "claude-sonnet-5-5-xhigh",
+          "suffix": "Xhigh, Default Fallback",
+          "terminalBench41": 0.565656565656566,
+          "terminalBenchScience": 0.523809523809524
+        },
+        {
+          "automationbenchPartialScore": 0.49602652061434477,
+          "critptAgenticHard": 0.515,
+          "frontiercode20": 0.255275757575758,
+          "frontierphysics": 0.13446723860381624,
+          "gdpPdfAllPass": 0.348,
+          "hleDiamond": 0.338,
+          "intelligenceIndex": 37.6668881691849,
+          "mlcrOverall": 0.188888888888889,
+          "name": "Claude Sonnet 5.5 (High, Default Fallback)",
+          "omniscienceAccuracy": 0.5033333333333333,
+          "release": "claude-sonnet-5-5",
+          "releaseDate": "2026-09-28",
+          "slug": "claude-sonnet-5-5-high",
+          "suffix": "High, Default Fallback",
+          "terminalBench41": 0.439393939393939,
+          "terminalBenchScience": 0.342857142857143
+        },
+        {
+          "automationbenchPartialScore": 0.4504378926280636,
+          "critptAgenticHard": 0.335,
+          "frontiercode20": 0.109708080808081,
+          "frontierphysics": 0.04733594376629217,
+          "gdpPdfAllPass": 0.276,
+          "hleDiamond": 0.238,
+          "intelligenceIndex": 27.8701246680907,
+          "mlcrOverall": 0.177777777777778,
+          "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+          "omniscienceAccuracy": 0.45766666666666667,
+          "release": "claude-sonnet-5-5",
+          "releaseDate": "2026-09-28",
+          "slug": "claude-sonnet-5-5-medium",
+          "suffix": "Medium, Default Fallback",
+          "terminalBench41": 0.303030303030303,
+          "terminalBenchScience": 0.161904761904762
+        },
+        {
+          "automationbenchPartialScore": 0.3955429955945537,
+          "critptAgenticHard": 0.26,
+          "frontiercode20": 0.0712575757575758,
+          "frontierphysics": 0.012567729950742654,
+          "gdpPdfAllPass": 0.252,
+          "hleDiamond": 0.206,
+          "intelligenceIndex": 23.0915454560917,
+          "mlcrOverall": 0.194444444444444,
+          "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
+          "omniscienceAccuracy": 0.46,
+          "release": "claude-sonnet-5-5",
+          "releaseDate": "2026-09-28",
+          "slug": "claude-sonnet-5-5-low",
+          "suffix": "Low, Default Fallback",
+          "terminalBench41": 0.202020202020202,
+          "terminalBenchScience": 0.104761904761905
+        }
+      ]
+    }
+  },
+  "fetched": "2026-12-27",
+  "sha256": {
+    "amazon-ergo": "0d7bb10c19b475f3654f5bb8fac7cb4d5739cf999bc1a6e7c68f92f4cca825be",
+    "claude-3-haiku": "3a099832eebcf9edc01b8f5bb8ba01c4e7c87bf77c26c5ae77e232ca30b9c691",
+    "claude-3-opus": "e0fbd1d2a2be7f0df02e820b8c934f9965ae33287e238c05f642a433ceadc4d7",
+    "claude-4-1-opus-thinking": "e9190845a23901fa4dfca47d404bf38617e25e024d5469dccdae33dc55615adc",
+    "claude-4-5-haiku-reasoning": "2f84b1a50cdf8c64fc4d3a94a67501af714a281fea34026a148841f395c103e6",
+    "claude-4-5-sonnet-thinking": "2048d71cb31a0a5681b70d00ba55fdae1abbc67fd8ab14ca7923419ae5687a8e",
+    "claude-4-opus-thinking": "ba78ca6685dca2c554508409e6e66c86b67cf9808c5b82605f3857aff10a1d7d",
+    "claude-4-sonnet-thinking": "5cf267709cd9164983feb7f57286a992ab70b045368afcee1dc1c45b693f0eba",
+    "claude-fable-5": "df96e1a0df197e9fd4c95c2d34d628fb1f538cdeaac03f63862031f28b6c7dbb",
+    "claude-fable-5-1": "d9bbcb97466a7d402da2dcf4c105b165a47b8ec2a73d6b2ae648534cd57c6609",
+    "claude-fable-5-2": "585fc838f14d75b24317da018d458eacc066409154f26b8481d878eeb8686a5f",
+    "claude-haiku-5-5": "2b5d4783a8487b534e0d8661fe5f30a3f5763f76bfd9d55da601692f167bd4ca",
+    "claude-opus-4-5-thinking": "a7836d12121f3f8351b8a3951fba5156b19e69d39428e8da6e1f8926f3929c66",
+    "claude-opus-4-6-adaptive": "bc29b14c96971eab47f1b40bbdeb4fe67908b1d6b1431faf4fe5c9b2bcc8e8aa",
+    "claude-opus-4-7": "5c4cb12779aaa9eea4d4a65971469169d91c4dc2da75e67d23ff91d19a5b4969",
+    "claude-opus-4-8": "ead122106de84811dcac26f104cd1cc5f86db1fe135cce927e79d93f6ec3cdd9",
+    "claude-opus-5": "81332908dd62290d51fc7149425998c04afdf8e54ca93ec6aaf3355ef9b567d6",
+    "claude-opus-5-5": "799c9403100dc3b1ed536d24058606de865deaf6eff05f5851f6e3bfcccc4afd",
+    "claude-opus-5-6": "a4571521b6a8d9ee959d4bd7b807da9f98edc5f1373b28a9faf88a221106cb7e",
+    "claude-sonnet-4-6-adaptive": "e37c36a4cfb197fe7fd61ccbbda675fcbb5abd109beecbb39d64ca2fcca32093",
+    "claude-sonnet-5": "1a10b809f92827567f61123532644d7178bf0c32ca92b6725ff043d3bfe88ea2",
+    "claude-sonnet-5-5": "a4f83946001bb5f567b9331fac94ea02190dab412bbe4a1cd32bdc1e7692faa2",
+    "claude-sonnet-5-6": "4b7fc7c824965a401b3757185fab66e5265bb21ed8b2f0e6b58e264a123e7bb6",
+    "deepseek-v3": "be8d0a1f9486c6235a1d53faf79bb3b441629cacd71352f8b90c24bdb8423e9b",
+    "deepseek-v3-2-reasoning": "486c070eecda02b2b0ce61b1281e6a0a4ac1b794b6bd87569f17ca300fb82363",
+    "deepseek-v4-1-flash": "d686a57bb4e30e7b4408eaac036ac6c0295f2176aff43a122452e47aefb087c7",
+    "deepseek-v4-1-flash-1017": "d7e94d64503290150ce8b64489dcce657491577159a55f31e14a96828732d619",
+    "deepseek-v4-flash": "6aa0eef631f54282622b6060e68c3dfcbb9bc76495fe0c40a3f9bb516ab9bdf0",
+    "deepseek-v4-pro": "7100dd8c8fc7009dbd196115211fa43f5e67622d1a9f1e82e905ab54d07cc433",
+    "deepseek-v4-pro-0424": "8237841bfb927b195ac248d41a18c7f3af394b1e35ce0181bcf8ce21230dc962",
+    "devstral-2": "8f3f9a74de4c65f953bcfe321326fb1a85357ade9580897abd353000b6e467d7",
+    "gemini-2-0-flash": "2a8a593f499e67c98993c5d466ada4db4a7de06ae670914c0ef652a63c30ec50",
+    "gemini-2-0-flash-lite-001": "6016127b08c125fbc71731620bf5ebcb529b8ae55bcdb2a9d5c0d717b109015d",
+    "gemini-2-5-flash-lite-reasoning": "edf7fbe9636bc7349451d81b75736ef99997e38d9aefdeb494b985708c90b354",
+    "gemini-2-5-flash-reasoning": "274b7058ac3749679f29d433f2ca1bd49004cc7c292f584ccc13ad54fb7d9d74",
+    "gemini-2-5-pro-03-25": "30b6b4aadf0e6d07b592dfd88d9db6a33d8a436c412e1af883782a440d63a168",
+    "gemini-3-1-flash-lite-preview": "7892f69b42b5ad9d22811b5c6555a892d5192e0660b765818cac0bfd22e94e69",
+    "gemini-3-1-pro-preview": "617ae95e1c688b6b05c892ad8f13ee9b752c7ae3b860dfcafff30090edff8ecc",
+    "gemini-3-5-flash": "a88c55cb69847a1576b1098a5440b644131141613c54fd7a19ff6d5e4e10d713",
+    "gemini-3-5-flash-lite": "f4050687b641b5319560cae267c278ffa73d8f57691732abffc7db73de918ad5",
+    "gemini-3-6-flash": "289b6a7c889d087d8c3d06f6cbc0bd1b3e46b1b7a9b0ea89071be54149be5373",
+    "gemini-3-7-flash": "7ad591f255b57f948b147dbc3757660a83b8c75382f27f755cb4c5b8d9cbc437",
+    "gemini-3-8-flash": "b720814312a8c631ddfa7def5070a8917a01832b3c441910b6214ce98e589b00",
+    "gemini-3-flash-reasoning": "27aa402ba97a66a6b118b1adee256eed65ab06bc8fe26ace8e19c1cae71790ad",
+    "gemini-4-argon": "498451273ca1d3d0a3011c0900f41f6d5a57500abc8b3d206ef334af41e21864",
+    "gemini-4-carbon": "142e1b61c28d7ef73bee63f6a98beab3f135af12261dcb639395d7f2edda039e",
+    "gemini-4-hydrogen-high": "8c01df623dbb063a4231504e79221cd8e52b15d1e5d39546d9a7a8e83941a167",
+    "gemini-4-neon-high": "0d6ef4b0b3ccb6c9152bf39d3b635b368562702393363f6b762de47bb6454c1d",
+    "gemini-helium": "ba56209b33d7f969dcf4bee9cc8f3d4320c70df8f1e7f7f87e5949ec8016a305",
+    "gemma-4-26b-a4b": "ce5dc67b33f06c4b7c5cb0375746557155daa5ca33265a887bd3d94828fd0705",
+    "gemma-4-31b": "c0204f00031cfdd9d317e8f833d6d34d566913babdfac5fa8d4b299e6d2cee3e",
+    "glm-4-6-reasoning": "4f3ff893795f60d893d749e1a3a4f39f0f05bc6d790dde4908fa2ab02037bdf9",
+    "glm-4-7": "e14650adcabc128418e67c3c397ca1cb361efc1254fa907e3419afa5bd7bed20",
+    "glm-4.5": "e553eea6150d46a237834b51da1b65cc2df37237557a43a7b6d54c1baf0977fa",
+    "glm-5-1": "c92af77eadcd367e13bc91c4c306bd90498fb5b86e74e575f98857ebf387516f",
+    "glm-5-2": "e7cf3713ed651c1f59dd9a6efa60a57a89a7f28d921c7e639c487bf98e026bc7",
+    "glm-5-3": "90c647629871e6b37db31831c72df77769389049976ff80b440cd7bd7ff8438e",
+    "glm-5-3-flash": "82e857f98c493a8ea77a4f14413c2c179c059d2373fd42fda7169c8eb5df5b7f",
+    "glm-5-4": "04ddf761b2fe99224452096a68f678009118d5e84878b3499323a3ad0e034840",
+    "gpt-35-turbo": "c9aa86ac67cdc45c07367c3afc4541c4eaeab324d134c94ee8b252e8013f2fbf",
+    "gpt-4": "259be76e5ad7820608e9a90a63011fc7af0a2726897c5527e719cb2d5d044642",
+    "gpt-4-1": "8d37b71a154e679973c23a6e396a66b98cecbd5a1c7802f6269b8db87126bdf2",
+    "gpt-4-1-mini": "b3164830fb2f22fe88adf9ba8043dcc5817bcd6b640695e5dde2deab15ec1513",
+    "gpt-4-1-nano": "09c82c8cf29c6f3fb18e3c85c6b2211ad53e71fad42903e3f5a612cae003e4f1",
+    "gpt-4-turbo": "383bd40795e78b1f9105ac460f1115943ef41fb83f3c277ed606f73e3096740d",
+    "gpt-4o-2024-05-13": "3d2a21e78046140025dab437226e94461d2191ee6f595ade88506d78b06d8cc3",
+    "gpt-4o-mini": "8876eb718d52added2a79e843b5da332d24cd83d85abce3fc050c893165f025a",
+    "gpt-5": "955786017dd0da105875b5170873309602625e8d2ba08e969a390fd46e67a8c4",
+    "gpt-5-1": "04d165d7ff197ecf392918200515ad42ba4f3bbce0f29a6f57401b5e0eb1a431",
+    "gpt-5-1-codex": "3a262cdb82a82b598886da6b072aaca97d1834e8b51f89db3dffd62b9c6c3967",
+    "gpt-5-1-codex-mini": "664025813e02651399c9b34d9bc6f5778f5f87eda7fc6538c51f43d9389ec0d4",
+    "gpt-5-2": "31a8c1ba575cb3583ffeda2dce7b27753f11c2b87a77e047a39ba6b0c59530b8",
+    "gpt-5-2-codex": "119f4c32ad0d91305a282481041a6231e235cb45fcdf353c16dc6155174aa1e4",
+    "gpt-5-3-codex": "4ba223ce6e4cb286dc7779b893925a59c5516d63386f2a202842808d00fbe06a",
+    "gpt-5-4": "d5eba036ba4c868d2f8e6fdfa39351ad7dfb0f53e8a113847db30e62e0013715",
+    "gpt-5-4-mini": "98f32ecb31e364dfa83d92d21412c49c9f939ba7ec3f4481f546e2cf45c58a0d",
+    "gpt-5-4-nano": "9287c0456cc2f18e2eceb2410468476a3433fc938740643921fbb51656034e78",
+    "gpt-5-5": "899b144fa1184fb503317f0e05d0497fd3d80831ae385aa733aeb247d8b641dd",
+    "gpt-5-6-luna": "ba78b14266a81d3fe6af554b01c7cf588e0cdb31738fd4d7217ae2ee2a2f223f",
+    "gpt-5-6-sol": "c524fc382e599092c83faaf335fe7e49b1cb0cfe339b6f764c5f67c2c68291f1",
+    "gpt-5-6-terra": "3ea9eed05070b9db5f863839ca144581f2a711b54d6ed48cfa2c9813bfc99f5d",
+    "gpt-5-codex": "d0a6b5638ff90864413dcf1a6c5a909f0e4de0443fa77eca48445bb3d55c74c0",
+    "gpt-5-mini": "263f049d506fc98256396e7cd37a9888784da68f55c97ecbb5dbc4b3f1fb8eeb",
+    "gpt-5-nano": "45fb29c512ff7badfa13f6a52f75dbd619a828837e39bf744bf909d2370f4f4d",
+    "gpt-6-1-sol": "f5625f2d2bf37711962fdbd8c796e2b7ada5775df324ff079287edab76d1cbda",
+    "gpt-6-1-terra": "bd27d6190f86a0f149339382e595761a3808d667360d9e4320fe4632809563f5",
+    "gpt-6-2-astra-medium": "3c4e4bd966ffa8ff2a0412c9cd265da0d6c45ce20ce99f26aba05070ddcc3eb5",
+    "gpt-6-2-sol-medium": "a96d5f74c20ea5562b70f6504cfc814d31e6e0dffd933bac6245e335e26208b6",
+    "gpt-6-3-astra-medium": "2f3c9ddd3e67bba84e112a7f9910741a3a44a8243f11fd9c3a4f1669d3d87646",
+    "gpt-6-astra": "32c3da3e9ca6c355107a41f3a1961567ca8b7de7de777bb195e6ea7ee11b3e6a",
+    "gpt-6-luna": "90be56e90c6ce10e92841b596eb557e650bdcb5d1d04725ed661be17328beb56",
+    "gpt-6-sol": "96e9623c4644d28fa14add29b8a15d36850ed7c687d5c228bc1503a0c0c2a617",
+    "gpt-oss-120b": "d7007f1e0fcdcaf937a19a64e6d01686321c60cd4656664870287593f08829db",
+    "gpt-oss-20b": "e25f790fc6ecfba9274d4b13d068144fb4e8d1e07d8766a7682925f3168ef2ea",
+    "grok-3": "befe0e782a1c84627e84b10ebbc23a09d0fd7a37b2786db19f6975a293798338",
+    "grok-4": "794b12ffa574a5665a0fb38a2b34923c4f8cc09bad48703bbcc75d5b5bc0f90e",
+    "grok-4-1-fast": "68849d6b71204a29bd7b3f8d764d9cf6993ab5f2c8495ef2a7cbada36abd8463",
+    "grok-4-1-fast-reasoning": "68849d6b71204a29bd7b3f8d764d9cf6993ab5f2c8495ef2a7cbada36abd8463",
+    "grok-4-20": "98f638d3131c7973e30bd161ec3bc188c9dd4d742c363cd9396056d3dcb55627",
+    "grok-4-20-0309": "ec7a27a1799f37220c9e0bf5e02d96a52b3c622cd7b25e7e5e420526c1e30b35",
+    "grok-4-20-0309-non-reasoning": "ec7a27a1799f37220c9e0bf5e02d96a52b3c622cd7b25e7e5e420526c1e30b35",
+    "grok-4-3": "1d2fac83e80f7e7eef7b483bd9eb51723ff265b660f15f1e42f53ec7f096eca7",
+    "grok-4-5": "7c4da64bd37b6d152f4bef366c85fd0093d5ed21181a9f1be7503a8224d7d0d7",
+    "grok-4-6-xhigh": "5e4d00fc64415c669a6f36fe6a20332d2cafbd980f0fb8cb68518f19d1823cc9",
+    "grok-4-7": "3b463c94db427e74789be2f7087910f48604f4e791c514a090d14a86b920d3da",
+    "grok-build-0-1-06-16": "de4afbcf2f839929d4de85f8f9406f3d858fcbd8bafb18747b658c25c6ec9f07",
+    "inkling": "d2f2d43388c8ec2d3c64365ff3517b529d89004d71c93b7c9e89a7ff250417c9",
+    "inkling-2-small": "e3d48f61efc12de90302cd4e706f86af548d6306c7122a27316c67666acf060c",
+    "inkling-small": "7fb17e8ed258681e56251ce8645349998bb9c24b6a5d84a933d22ceb84ab7915",
+    "kimi-k2-0905": "02ad95c3a2076e27919b851f991f12602f0df8ae004a10860013dc417e211890",
+    "kimi-k2-5": "98fa316b29137898bd0a87b40980ac84dd6284d50080ff4749ae401a2897c2f9",
+    "kimi-k2-6": "93352e242cca63fb2afece8a0cde94a05aa17cf15a759125fc7515824fdda54e",
+    "kimi-k2-7-code": "e020b026eea1653e068011d2bb8bb0d04474cd177c0779a6e5e57421ce1889e2",
+    "kimi-k2-thinking": "d25531e81974e6a587a4547a8f0a38b7d8f92a94739902001831554b0edb5661",
+    "kimi-k3": "b91f2a8258aa1135e12b80d7f14ce584e5eb8eefb42d014fd6374b822069641e",
+    "kimi-k3-1-pro": "07d57ab2f954a38772cf1958bb535d01a63270bb1d75bd0ab458d4bfdd53d1c5",
+    "kimi-k3-2-flash": "e3b889d4f2091e24af207c7f5ab57ccea583aaa8a5eb4e7fa97feed34e19b192",
+    "llama-3-1-instruct-70b": "1eb67f096fbe8861639d88d90586ed4b372c81447825c15e40d280995dbeba5f",
+    "llama-3-1-instruct-8b": "e037b50f551349f6dc2375aa96a030cbbba7735b39aa66c1c9283f6f49dfbb0c",
+    "llama-3-2-instruct-11b-vision": "f61aa7bc2bdb9d70dd24f2a80251a2b1af4280fd0232e0c3501209e285978014",
+    "llama-3-2-instruct-1b": "236e037908dd9146de7e746abaf26d28bf6a4fcac01bb9adf04eb48a3077cdab",
+    "llama-3-2-instruct-3b": "554d36afd25288f8af60e094114f73950ffe4f5da6115a50054f7c22c61cc719",
+    "llama-3-3-instruct-70b": "dcc8acd8c3befa477083392d16d664e47b2d05409a17e046a92e3cd7b69b40a8",
+    "llama-4-maverick": "6e6056ec94fcacfdfdf85c5eeeb2f25c04ed25bc6151e1f6602835413f59e45e",
+    "llama-4-scout": "df302c56813c1e1801aa8d29005074c863559ae4e68067f397a820b2f34d0da0",
+    "mercury-2-5": "7446d2a995aee233c8040e8dfba74be086a5a192ad173f3f59270845169fb037",
+    "mimo-v2-5-0424": "5a1419084c2bccf556d9aabb4ef3010321a25b5ed5c43b5354600430a2698d50",
+    "mimo-v2-5-pro": "745d1880b7da9be6d728b1ddc787e1ba67c8faa7062d9bcc7ab1ee0a4d128e93",
+    "mimo-v2-6-flash": "a7fcae2f70bbb902ed1e0b8a798d9b521ac3a6a7c366d71abc9fb6bcc34288db",
+    "mimo-v2-6-pro": "3fb823ae9d922212d090c46df2613048833d23074a528760fb0e1f0f176b3324",
+    "minimax-m2": "5120c7883fd465252d2b17c355a04509e382e3599498aa097248a5d686b0f8b5",
+    "minimax-m2-7": "b88e79f5c76873af76bd49f11732ee218dfa0e7b93f980ee9e77a52dcec9f08e",
+    "minimax-m3": "113427dd930c653e86cd73bd61641b16719673887469907bba0d07917807dc34",
+    "minimax-m3-1-flash": "fb56e0d03e1bb971beb24b8ff157e6940766165edab4e4466a46c87ebad0516f",
+    "minimax-m4": "3a26f370b22af0df19e1e33bc7f10c388336e642996779344c6d70a33342da99",
+    "ministral-3-14b": "f8d885b6753d5a7cec45519fe83def6bbbe56a20df492c5a6e22c5c96aa53fb2",
+    "ministral-3-3b": "35ba8d4a49d8b45efe080b9ea4bcdece21403be6a3e5bcabf63b822f8fc2dc55",
+    "ministral-3-8b": "6c3cc8b044dfac0be3996be12498f69d63c86f08fba709371104db6e55b0af9c",
+    "mistral-5-0-flash": "8e75b9317dfee6fb413b6ed5aba95c464dbbd4fe8e5aab39a91c4c469c69d0ba",
+    "mistral-5-0-nano": "6f0e66ffd04ee608b05bd391b6e9a9b1191e087fafbdb40084e6152e43737bf9",
+    "mistral-7b-instruct": "36ae64e3e6086f24f8711c5bf3e15c2c4c204ebccfd2d9356716fbec1ddd98a1",
+    "mistral-8x22b-instruct": "e9a1ba2614ce51066b6505b028abefd56847b01f7f63711b081bd0cf93a91574",
+    "mistral-large-3": "961e7ef2060933d9a43249c4407831568fcf00c0a526994313863ecef4fb8dd1",
+    "mistral-large-4": "475863d9ec37d29124eddb4096c751fe7d84008022e4120532bde614644a6214",
+    "mistral-medium-3": "ee584349e5019b82fbb04bf642f0a6a5a5a5b2a1de991108bbee8e2ec6bf0eeb",
+    "mistral-medium-3-1": "fcd195b4255145889d1173d02f723eb18a86e6e6f8eb6287eae79fec69a9e871",
+    "mistral-medium-3-5": "be53b6cd15642d4844051df54e6fd814f30d91b7dc4b0840186bd87e740a9c5f",
+    "mistral-saba": "135811e07ec6cb770cea14ab39a414d61044e0159e47faaf2f3d53dd73bf6ce9",
+    "mistral-small-3": "a04a9820b7863b6f2c1c5a86c042d76e7aab66cfaf868d39e8a3a6b513c93ad4",
+    "mistral-small-3-1": "63e0a38d9113bb5e101ac28b3236f3dce213f7e028f8796b3631617692957d0c",
+    "mistral-small-3-2": "58cd6c407e58fee6bd2031fd2cc8c4f57226a89ebd1c6ac22d42db2ee66f60f5",
+    "mistral-small-4": "944d52d55079549dd26d135a2f8095d1d9f2feb09ed432fcf47bccb5c2471c70",
+    "muse-ember": "b54c8f4bf4e2d9eea557f7f3bb3023e5bd5a52127afd1275d4a26c4a1f498f57",
+    "muse-ember-1-1": "3d25a41d227b4d2361d6d067ba64127d2d615c4208f22088f36e56ded7208aa3",
+    "muse-glimmer": "7d1620ebd0796f7c22a66f3932e248cf8a5d04394107b28cbf2db8008e56c688",
+    "muse-glimmer-1-5": "6a3155ed58031beb5b4dd19c9ce56794acf5a34e4737102cd587c3a9f9cc9417",
+    "muse-spark-1-1": "8acafde17cd3ac31d0c94020f5e4028799587ee31618f2d6510e473d2c76c459",
+    "muse-spark-1-2": "d929a59bf5d78cee003c7a5236645ff8e413cf7d69415e6622a758acfaf54681",
+    "muse-spark-1-3": "3126a7c32f5b9805c60af4a1d2d5982c319a56e1341ca1a0fb9df96cbf82eae8",
+    "muse-spark-open": "7cebbb3225820fcd189d1cc97384f1aab62069e57eedd82cbbc5f41d7436925a",
+    "muse-wonder": "487a5515d75873e8bf51d2efb2c0320d7b6aed72ec52ed407e2be55c85e55faf",
+    "o1": "aa8d856dd5f1a284101ca847f314b93761ee0325b263e716c37b90114e145eb6",
+    "o3": "48a03260ad37719c7cf97125fd11aa869ecc9d073bbd52251ca50d6308fcea43",
+    "o3-mini-high": "32e722dab478167a5372303e2d62202a87fd07ce6b6d970270fd637feed567b6",
+    "o4-mini": "a1edffadc172a8834b066ba40185d7ce7e6ea0c08b96726498bd7c27cd3e8cd7",
+    "qwen3-5-35b-a3b": "1aeac30c10f48952d1f08c8aa21bf078f2062d6d0a3a515369045dbe4c669a65",
+    "qwen3-6-35b-a3b": "031ab97a26156e6dd59faa0a94e90c31e55bb21c48db2436a32a642cf7922c0f",
+    "qwen3-6-max": "8b11031ac5b0844cfde4a0d4a8f4bd2ce9337ec2c8e03ae542fe36ab6c600b73",
+    "qwen3-6-plus": "9ebcee2190ac14624c60c3a6ceb8ff4568f6ad76763cdc1bda6a9447b0f5127a",
+    "qwen3-7-max": "8e61c4ec2d3da08c4011376242b5d661ef3f0b198c251ea37d8a6d4c9990a7a3",
+    "qwen3-8-2-4t-a95b": "90097878d13f0e6b26a60c5995972155316d1db543f278e10a1b5eae80d88e44",
+    "qwen3-8-27b": "4e6fff20a4a1a17e679b0c27255ea29b4254d249b695786f3ceeeafd2195a09f",
+    "qwen3-8-max": "426ba9d377a26b4a0fd2aed9e96c12e918b9a3c1af5293021e147a26d7ef88aa",
+    "qwen3-coder-30b-a3b-instruct": "3c42f2ad13a065f53364684873c559da71a4b5101b4ace05df958806a0dd0207",
+    "qwen3-coder-480b-a35b-instruct": "7a3d6f9374edef2fbf21520ed6be52ec970330d596ef2a269d5351a75c91043f",
+    "qwen3-max": "193faea3924cb29e120ad5b574befa9bf4cde5027df6aaa480d07a7afc176cd0",
+    "qwen3-max-thinking": "24a9c9eb732ddd2e2d3f3529a9524ebd561e21be54fa6370bbcc594138a97d0c",
+    "qwen4-35b-a3b": "a1a530c5f5b304da12df8827510862e9f268d460b6b14b4730c5dfa76874bf27",
+    "qwen4-max": "7c91682da673f11d90f8a560d852e25aa7e89adbf1362d18dbf3bd88fbc10ec5"
+  },
+  "targets": {
+    "deepseek-v4-1-flash-1214": [
+      {
+        "automationbenchPartialScore": 0.7577336123026779,
+        "critptAgenticHard": 0.42,
+        "frontiercode20": 0.284044444444444,
+        "frontierphysics": 0.030965391925190332,
+        "gdpPdfAllPass": 0.388,
+        "hleDiamond": 0.331,
+        "intelligenceIndex": 39.5650351114304,
+        "mlcrOverall": 0.322222222222222,
+        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "omniscienceAccuracy": 0.38766666666666666,
+        "release": "deepseek-v4-1-flash",
+        "releaseDate": "2026-12-14",
+        "slug": "deepseek-v4-1-flash",
+        "suffix": "Max",
+        "terminalBench41": 0.555555555555556,
+        "terminalBenchScience": 0.414285714285714
+      },
+      {
+        "automationbenchPartialScore": 0.7436219815043682,
+        "critptAgenticHard": 0.425,
+        "frontiercode20": 0.268941666666667,
+        "frontierphysics": 0.026222674417406912,
+        "gdpPdfAllPass": 0.35,
+        "hleDiamond": 0.286,
+        "intelligenceIndex": 37.4344274081691,
+        "name": "DeepSeek V4.1 Flash 1214 (High)",
+        "omniscienceAccuracy": 0.37833333333333335,
+        "release": "deepseek-v4-1-flash",
+        "releaseDate": "2026-12-14",
+        "slug": "deepseek-v4-1-flash-1214-high",
+        "suffix": "High",
+        "terminalBench41": 0.545454545454545,
+        "terminalBenchScience": 0.342857142857143
+      }
+    ],
+    "gemini-helium": [
+      {
+        "automationbenchPartialScore": 0.8518639290309593,
+        "critptAgenticHard": 0.63,
+        "frontiercode20": 0.401617424242424,
+        "frontierphysics": 0.2014606246751637,
+        "gdpPdfAllPass": 0.374,
+        "hleDiamond": 0.647,
+        "intelligenceIndex": 55.3116012239496,
+        "mlcrOverall": 0.355555555555556,
+        "name": "Gemini Helium (Xhigh)",
+        "omniscienceAccuracy": 0.5593333333333333,
+        "release": "gemini-helium",
+        "releaseDate": "2026-12-18",
+        "slug": "gemini-helium",
+        "suffix": "Xhigh",
+        "terminalBench41": 0.621212121212121,
+        "terminalBenchScience": 0.623809523809524
+      },
+      {
+        "automationbenchPartialScore": 0.8052405749923913,
+        "critptAgenticHard": 0.635,
+        "frontiercode20": 0.370557575757576,
+        "frontierphysics": 0.11340625068232715,
+        "gdpPdfAllPass": 0.364,
+        "hleDiamond": 0.571,
+        "intelligenceIndex": 50.0758202059422,
+        "name": "Gemini Helium (High)",
+        "omniscienceAccuracy": 0.5383333333333333,
+        "release": "gemini-helium",
+        "releaseDate": "2026-12-18",
+        "slug": "gemini-helium-high",
+        "suffix": "High",
+        "terminalBench41": 0.585858585858586,
+        "terminalBenchScience": 0.514285714285714
+      },
+      {
+        "automationbenchPartialScore": 0.698339552215914,
+        "critptAgenticHard": 0.625,
+        "frontiercode20": 0.237686616161616,
+        "frontierphysics": 0.06745019382382655,
+        "gdpPdfAllPass": 0.42,
+        "hleDiamond": 0.45,
+        "intelligenceIndex": 39.9245351842949,
+        "name": "Gemini Helium (Medium)",
+        "omniscienceAccuracy": 0.5286666666666666,
+        "release": "gemini-helium",
+        "releaseDate": "2026-12-18",
+        "slug": "gemini-helium-medium",
+        "suffix": "Medium",
+        "terminalBench41": 0.393939393939394,
+        "terminalBenchScience": 0.314285714285714
+      },
+      {
+        "automationbenchPartialScore": 0.6068779442097871,
+        "critptAgenticHard": 0.56,
+        "frontiercode20": 0.0956030303030303,
+        "frontierphysics": 0.01806978138356717,
+        "gdpPdfAllPass": 0.38,
+        "hleDiamond": 0.337,
+        "intelligenceIndex": 25.1091515509855,
+        "name": "Gemini Helium (Low)",
+        "omniscienceAccuracy": 0.5123333333333333,
+        "release": "gemini-helium",
+        "releaseDate": "2026-12-18",
+        "slug": "gemini-helium-low",
+        "suffix": "Low",
+        "terminalBench41": 0.095959595959596,
+        "terminalBenchScience": 0.0238095238095238
+      },
+      {
+        "automationbenchPartialScore": 0.5755477441456115,
+        "critptAgenticHard": 0.475,
+        "frontiercode20": 0.0605651515151515,
+        "frontierphysics": 0.00975767994052101,
+        "gdpPdfAllPass": 0.326,
+        "hleDiamond": 0.271,
+        "intelligenceIndex": 20.878648602724,
+        "name": "Gemini Helium (Minimal)",
+        "omniscienceAccuracy": 0.48733333333333334,
+        "release": "gemini-helium",
+        "releaseDate": "2026-12-18",
+        "slug": "gemini-helium-minimal",
+        "suffix": "Minimal",
+        "terminalBench41": 0.0707070707070707,
+        "terminalBenchScience": 0.019047619047619
+      }
+    ],
+    "kimi-k3-2-flash": [
+      {
+        "automationbenchPartialScore": 0.7574198131669131,
+        "critptAgenticHard": 0.355,
+        "frontiercode20": 0.303329545454545,
+        "frontierphysics": 0.10399276071471313,
+        "gdpPdfAllPass": 0.49,
+        "hleDiamond": 0.393,
+        "intelligenceIndex": 43.6525028354744,
+        "mlcrOverall": 0.255555555555556,
+        "name": "Kimi K3.2 Flash (Max)",
+        "omniscienceAccuracy": 0.358,
+        "release": "kimi-k3-2-flash",
+        "releaseDate": "2026-12-21",
+        "slug": "kimi-k3-2-flash",
+        "suffix": "Max",
+        "terminalBench41": 0.585858585858586,
+        "terminalBenchScience": 0.376190476190476
+      }
+    ],
+    "mistral-5-nano": [
+      {
+        "automationbenchPartialScore": 0.7520115452348459,
+        "critptAgenticHard": 0.4,
+        "frontiercode20": 0.281636363636364,
+        "frontierphysics": 0.028500968279008776,
+        "gdpPdfAllPass": 0.456,
+        "hleDiamond": 0.246,
+        "intelligenceIndex": 33.5236430325685,
+        "name": "Mistral 5 Nano (Max)",
+        "omniscienceAccuracy": 0.19666666666666666,
+        "release": "mistral-5-0-nano",
+        "releaseDate": "2026-12-17",
+        "slug": "mistral-5-0-nano",
+        "suffix": "Max",
+        "terminalBench41": 0.338383838383838,
+        "terminalBenchScience": 0.19047619047619
+      }
+    ],
+    "muse-glimmer-1-5": [
+      {
+        "automationbenchPartialScore": 0.5465714757927946,
+        "critptAgenticHard": 0.385,
+        "frontiercode20": 0.262213888888889,
+        "frontierphysics": 0.015271401998576165,
+        "gdpPdfAllPass": 0.444,
+        "hleDiamond": 0.247,
+        "intelligenceIndex": 30.9563487396769,
+        "mlcrOverall": 0.233333333333333,
+        "name": "Muse Glimmer 1.5 (Xhigh)",
+        "omniscienceAccuracy": 0.209,
+        "release": "muse-glimmer-1-5",
+        "releaseDate": "2026-12-18",
+        "slug": "muse-glimmer-1-5",
+        "suffix": "Xhigh",
+        "terminalBench41": 0.348484848484849,
+        "terminalBenchScience": 0.180952380952381
+      }
+    ],
+    "opus-5-6": [
+      {
+        "automationbenchPartialScore": 0.9176161779137653,
+        "critptAgenticHard": 0.705,
+        "frontiercode20": 0.508742171717172,
+        "frontierphysics": 0.343767402484084,
+        "gdpPdfAllPass": 0.42,
+        "hleDiamond": 0.759,
+        "intelligenceIndex": 65.2297308162856,
+        "mlcrOverall": 0.588888888888889,
+        "name": "Claude Opus 5.6 (Max, Default Fallback)",
+        "omniscienceAccuracy": 0.762,
+        "release": "claude-opus-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-opus-5-6",
+        "suffix": "Max, Default Fallback",
+        "terminalBench41": 0.737373737373737,
+        "terminalBenchScience": 0.8
+      },
+      {
+        "automationbenchPartialScore": 0.8573466276524396,
+        "critptAgenticHard": 0.735,
+        "frontiercode20": 0.532383333333333,
+        "frontierphysics": 0.252902922131739,
+        "gdpPdfAllPass": 0.418,
+        "hleDiamond": 0.748,
+        "intelligenceIndex": 62.0567375476528,
+        "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+        "omniscienceAccuracy": 0.761,
+        "release": "claude-opus-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-opus-5-6-xhigh",
+        "suffix": "Xhigh, Default Fallback",
+        "terminalBench41": 0.686868686868687,
+        "terminalBenchScience": 0.733333333333333
+      },
+      {
+        "automationbenchPartialScore": 0.8366325912177225,
+        "critptAgenticHard": 0.705,
+        "frontiercode20": 0.532237626262626,
+        "frontierphysics": 0.24361604491744546,
+        "gdpPdfAllPass": 0.422,
+        "hleDiamond": 0.734,
+        "intelligenceIndex": 61.2017898455013,
+        "name": "Claude Opus 5.6 (High, Default Fallback)",
+        "omniscienceAccuracy": 0.7493333333333333,
+        "release": "claude-opus-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-opus-5-6-high",
+        "suffix": "High, Default Fallback",
+        "terminalBench41": 0.676767676767677,
+        "terminalBenchScience": 0.719047619047619
+      },
+      {
+        "automationbenchPartialScore": 0.8209763975901043,
+        "critptAgenticHard": 0.72,
+        "frontiercode20": 0.529256060606061,
+        "frontierphysics": 0.24999407180037622,
+        "gdpPdfAllPass": 0.41,
+        "hleDiamond": 0.709,
+        "intelligenceIndex": 58.9123694324357,
+        "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+        "omniscienceAccuracy": 0.7416666666666667,
+        "release": "claude-opus-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-opus-5-6-medium",
+        "suffix": "Medium, Default Fallback",
+        "terminalBench41": 0.661616161616162,
+        "terminalBenchScience": 0.623809523809524
+      },
+      {
+        "automationbenchPartialScore": 0.7940570761832678,
+        "critptAgenticHard": 0.725,
+        "frontiercode20": 0.543471212121212,
+        "frontierphysics": 0.23322991153447242,
+        "gdpPdfAllPass": 0.42,
+        "hleDiamond": 0.686,
+        "intelligenceIndex": 58.7071304407288,
+        "name": "Claude Opus 5.6 (Low, Default Fallback)",
+        "omniscienceAccuracy": 0.7416666666666667,
+        "release": "claude-opus-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-opus-5-6-low",
+        "suffix": "Low, Default Fallback",
+        "terminalBench41": 0.646464646464647,
+        "terminalBenchScience": 0.657142857142857
+      }
+    ],
+    "sonnet-5-6": [
+      {
+        "automationbenchPartialScore": 0.8342981896907444,
+        "critptAgenticHard": 0.66,
+        "frontiercode20": 0.488541161616162,
+        "frontierphysics": 0.2698810672471533,
+        "gdpPdfAllPass": 0.392,
+        "hleDiamond": 0.657,
+        "intelligenceIndex": 59.3083817933741,
+        "mlcrOverall": 0.477777777777778,
+        "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+        "omniscienceAccuracy": 0.716,
+        "release": "claude-sonnet-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-sonnet-5-6",
+        "suffix": "Max, Default Fallback",
+        "terminalBench41": 0.626262626262626,
+        "terminalBenchScience": 0.70952380952381
+      },
+      {
+        "automationbenchPartialScore": 0.8003471358078862,
+        "critptAgenticHard": 0.635,
+        "frontiercode20": 0.511347727272727,
+        "frontierphysics": 0.24645089828866223,
+        "gdpPdfAllPass": 0.402,
+        "hleDiamond": 0.639,
+        "intelligenceIndex": 57.3980468690018,
+        "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+        "omniscienceAccuracy": 0.7113333333333334,
+        "release": "claude-sonnet-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-sonnet-5-6-xhigh",
+        "suffix": "Xhigh, Default Fallback",
+        "terminalBench41": 0.616161616161616,
+        "terminalBenchScience": 0.652380952380952
+      },
+      {
+        "automationbenchPartialScore": 0.7900102614804345,
+        "critptAgenticHard": 0.625,
+        "frontiercode20": 0.523900252525253,
+        "frontierphysics": 0.20729472527688447,
+        "gdpPdfAllPass": 0.388,
+        "hleDiamond": 0.605,
+        "intelligenceIndex": 54.2498241094267,
+        "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+        "omniscienceAccuracy": 0.7056666666666667,
+        "release": "claude-sonnet-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-sonnet-5-6-high",
+        "suffix": "High, Default Fallback",
+        "terminalBench41": 0.570707070707071,
+        "terminalBenchScience": 0.552380952380952
+      },
+      {
+        "automationbenchPartialScore": 0.7410124804961412,
+        "critptAgenticHard": 0.6,
+        "frontiercode20": 0.482468434343434,
+        "frontierphysics": 0.1722766840379317,
+        "gdpPdfAllPass": 0.402,
+        "hleDiamond": 0.538,
+        "intelligenceIndex": 49.0657375386896,
+        "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+        "omniscienceAccuracy": 0.697,
+        "release": "claude-sonnet-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-sonnet-5-6-medium",
+        "suffix": "Medium, Default Fallback",
+        "terminalBench41": 0.52020202020202,
+        "terminalBenchScience": 0.433333333333333
+      },
+      {
+        "automationbenchPartialScore": 0.7358751655558424,
+        "critptAgenticHard": 0.575,
+        "frontiercode20": 0.445882323232323,
+        "frontierphysics": 0.13861937527253781,
+        "gdpPdfAllPass": 0.396,
+        "hleDiamond": 0.51,
+        "intelligenceIndex": 45.9235210984581,
+        "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+        "omniscienceAccuracy": 0.691,
+        "release": "claude-sonnet-5-6",
+        "releaseDate": "2026-12-21",
+        "slug": "claude-sonnet-5-6-low",
+        "suffix": "Low, Default Fallback",
+        "terminalBench41": 0.45959595959596,
+        "terminalBenchScience": 0.380952380952381
+      }
+    ]
+  }
+}

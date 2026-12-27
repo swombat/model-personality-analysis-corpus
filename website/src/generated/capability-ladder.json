@@ -12966,6 +12966,1343 @@
       "source": "Artificial Analysis per-benchmark results (public model pages), provisionally fitted against the 2026-09-29 ladder's rung parameters (full refit pending); permission requested 2026-09-05",
       "status": "scored"
     },
+    "mistral-5-nano": {
+      "effort_basis": "max, the only effort AA lists (the capture ran at Mistral's default; equivalence unverified)",
+      "ladder": 152.7,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Mistral 5 Nano",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row mistral-5-0-nano, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.56,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.9,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.49,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "\u03c4\u00b2-Telecom",
+          "points": 9.54,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.58,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.31,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.73,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 5.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 5.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 4.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.45,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 3.04,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "\u03c4\u00b3-Banking",
+          "points": 3.9,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 1.97,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.79,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.17,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "kimi-k3-2-flash": {
+      "effort_basis": "max, the only effort AA lists and the endpoint's default (the capture ran at Moonshot's default)",
+      "ladder": 158.1,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Kimi K3.2 Flash",
+      "measured_rungs": 2,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row kimi-k3-2-flash, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 2 of 22 rungs are measured (mlcr, omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.82,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.94,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.57,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.44,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "\u03c4\u00b2-Telecom",
+          "points": 9.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.42,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 6.2,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 5.08,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.68,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 2.56,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "\u03c4\u00b3-Banking",
+          "points": 4.36,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 3.58,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.51,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "deepseek-v4-1-flash-1214": {
+      "effort_basis": "max, as for DeepSeek V4.1 Flash 1017; AA now lists this release under its bare slug (the capture ran at DeepSeek's default)",
+      "ladder": 159.1,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "DeepSeek V4.1 Flash 1214",
+      "measured_rungs": 2,
+      "n_rungs": 22,
+      "point_variant": "max",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row deepseek-v4-1-flash, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 2 of 22 rungs are measured (mlcr, omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 158.6 (deepseek-v4-1-flash-1214-high).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.82,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.94,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.57,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.44,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "\u03c4\u00b2-Telecom",
+          "points": 9.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.8,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 6.42,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 6.2,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 5.08,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.68,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 3.22,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "\u03c4\u00b3-Banking",
+          "points": 4.36,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 3.88,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 2.51,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "muse-glimmer-1-5": {
+      "effort_basis": "xhigh, the only effort AA lists (the capture ran at the provider's default; equivalence unverified)",
+      "ladder": 149.5,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Muse Glimmer 1.5",
+      "measured_rungs": 2,
+      "n_rungs": 22,
+      "point_variant": "xhigh",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row muse-glimmer-1-5, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 2 of 22 rungs are measured (mlcr, omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones.",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.78,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.92,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.53,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 9.99,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.88,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.43,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.26,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.24,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "\u03c4\u00b2-Telecom",
+          "points": 9.47,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 8.44,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 8.1,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 5.61,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 5.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 5.04,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 4.13,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 4.32,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 2.33,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "\u03c4\u00b3-Banking",
+          "points": 3.64,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 2.09,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 3.66,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 1.99,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "gemini-helium": {
+      "effort_basis": "High, the row used for Gemini 4 Neon and Hydrogen, where High is Google's default; AA's default page row is Xhigh (the capture ran at Google's default, not verified to be High for Helium)",
+      "ladder": 168.9,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Gemini Helium",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "high",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row gemini-helium-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 168.6 (gemini-helium), 161.9 (gemini-helium-medium), 151.9 (gemini-helium-low), 148.6 (gemini-helium-minimal).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.97,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.86,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.69,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.68,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.58,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.72,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "\u03c4\u00b2-Telecom",
+          "points": 9.75,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 9.08,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 9.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 6.22,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 7.07,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 7.21,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 6.01,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 5.04,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 5.16,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "\u03c4\u00b3-Banking",
+          "points": 5.09,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 5.38,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.36,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 3.1,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "sonnet-5-6": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at Anthropic's default)",
+      "ladder": 173.1,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Claude Sonnet 5.6",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "high",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row claude-sonnet-5-6-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 174.1 (claude-sonnet-5-6), 175.4 (claude-sonnet-5-6-xhigh), 169.6 (claude-sonnet-5-6-medium), 167.3 (claude-sonnet-5-6-low).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.87,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.96,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.71,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.62,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.79,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "\u03c4\u00b2-Telecom",
+          "points": 9.78,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 9.16,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 9.12,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 6.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 7.27,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 7.52,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 6.32,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 5.17,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 5.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "\u03c4\u00b3-Banking",
+          "points": 5.34,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 7.06,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.48,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 3.32,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
+    "opus-5-6": {
+      "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at Anthropic's default)",
+      "ladder": 178.9,
+      "ladder_max": 220,
+      "match_confidence": "exact",
+      "matched_model": "Claude Opus 5.6",
+      "measured_rungs": 1,
+      "n_rungs": 22,
+      "point_variant": "high",
+      "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row claude-opus-5-6-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 179.7 (claude-opus-5-6), 179.8 (claude-opus-5-6-xhigh), 177.6 (claude-opus-5-6-medium), 177.4 (claude-opus-5-6-low).",
+      "rungs": [
+        {
+          "how": "fitted",
+          "key": "humaneval",
+          "max": 10,
+          "name": "HumanEval",
+          "points": 9.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu",
+          "max": 10,
+          "name": "MMLU",
+          "points": 9.89,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "math_500",
+          "max": 10,
+          "name": "MATH-500",
+          "points": 9.97,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mmlu_pro",
+          "max": 10,
+          "name": "MMLU-Pro",
+          "points": 9.75,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime24",
+          "max": 10,
+          "name": "AIME 2024",
+          "points": 10.0,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aime25",
+          "max": 10,
+          "name": "AIME 2025",
+          "points": 9.97,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "livecodebench",
+          "max": 10,
+          "name": "LiveCodeBench",
+          "points": 9.77,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gpqa_diamond",
+          "max": 10,
+          "name": "GPQA Diamond",
+          "points": 9.69,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "ifbench",
+          "max": 10,
+          "name": "IFBench",
+          "points": 7.95,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau2_telecom",
+          "max": 10,
+          "name": "\u03c4\u00b2-Telecom",
+          "points": 9.83,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "aa_lcr",
+          "max": 10,
+          "name": "AA-LCR",
+          "points": 9.32,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_v21",
+          "max": 10,
+          "name": "Terminal-Bench 2.1",
+          "points": 9.33,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "scicode",
+          "max": 10,
+          "name": "SciCode",
+          "points": 6.55,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "terminalbench_hard",
+          "max": 10,
+          "name": "Terminal-Bench Hard",
+          "points": 7.7,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "automationbench",
+          "max": 10,
+          "name": "AutomationBench",
+          "points": 8.13,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "briefcase_rubric",
+          "max": 10,
+          "name": "AA-Briefcase (rubric pass)",
+          "points": 6.98,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "hle",
+          "max": 10,
+          "name": "HLE",
+          "points": 5.45,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "mlcr",
+          "max": 10,
+          "name": "MLCR",
+          "points": 6.63,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "tau3_banking",
+          "max": 10,
+          "name": "\u03c4\u00b3-Banking",
+          "points": 5.9,
+          "source_date": null
+        },
+        {
+          "how": "measured",
+          "key": "omniscience_accuracy",
+          "max": 10,
+          "name": "Omniscience acc.",
+          "points": 7.49,
+          "source_date": "2026-12-27"
+        },
+        {
+          "how": "fitted",
+          "key": "critpt",
+          "max": 10,
+          "name": "CritPt",
+          "points": 4.76,
+          "source_date": null
+        },
+        {
+          "how": "fitted",
+          "key": "gdp_pdf",
+          "max": 10,
+          "name": "GDP.pdf",
+          "points": 3.85,
+          "source_date": null
+        }
+      ],
+      "source": "Artificial Analysis per-benchmark results (public model pages), Intelligence Index v5.1 row, placed on the 2026-09-29 ladder through linked benchmarks (full refit pending); permission requested 2026-09-05",
+      "status": "scored"
+    },
     "minimax-m4": {
       "effort_basis": "max, the only effort AA lists (the capture ran at MiniMax's default; equivalence unverified)",
       "ladder": 161.2,
