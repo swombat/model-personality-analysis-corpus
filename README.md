@@ -5,7 +5,14 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-26:** v1.4.81 adds Moonshot Kimi K3.2 Flash (released
+> **Status — 2026-12-27:** v1.4.82 gives seven recent models a provisional
+> capability score (Claude Opus 5.6 and Sonnet 5.6, Gemini Helium, DeepSeek
+> V4.1 Flash 1214, Kimi K3.2 Flash, Mistral 5 Nano, Muse Glimmer 1.5). They are
+> linked estimates through newer benchmarks, marked ≈, looser than ordinary
+> scores, and do not reliably order models within several points of each other.
+> See [`RELEASE_NOTES_v1.4.82.md`](RELEASE_NOTES_v1.4.82.md).
+>
+> v1.4.81 adds Moonshot Kimi K3.2 Flash (released
 > 2026-12-22) on Moonshot's pinned OpenRouter route, with 125 freeflow samples
 > and 120 values probes, strapline and banner, no interventions, a caveat about
 > a system message the model reports and we did not send, and a map position

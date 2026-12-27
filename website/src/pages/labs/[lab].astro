@@ -1,5 +1,5 @@
 ---
-import { effortBasis } from '../../lib/effortBasis.js';
+import { effortBasis, provisionalLabel } from '../../lib/effortBasis.js';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import models from '../../generated/models.json';
 import { familyLabel } from '../../lib/modelMetadata.js';
@@ -52,6 +52,7 @@ function capabilityTitle(display) {
       `Capability ladder: ${cap.ladder} / ${cap.ladder_max} ` +
       `(measured ${cap.measured_rungs} of ${cap.n_rungs} rungs, ${effortBasis(cap)}; ` +
       `${cap.match_confidence} match to ${cap.matched_model}). ` +
+      (provisionalLabel(cap) ? `${provisionalLabel(cap)[0].toUpperCase()}${provisionalLabel(cap).slice(1)}; see the breakdown. ` : '') +
       (cap.borrowed_from
         ? `Borrowed: this is ${cap.borrowed_from_display}'s score (same weights, faster serving; not measured separately). `
         : '') +
@@ -86,7 +87,7 @@ function capabilityTitle(display) {
             title={capabilityTitleValue}
             aria-label={capabilityTitleValue}
           >
-            {capabilityDisplayValue.cap.ladder}<span class="capability-score-max">/{capabilityDisplayValue.cap.ladder_max}</span>
+            {capabilityDisplayValue.cap.linked_estimate ? '≈' : ''}{capabilityDisplayValue.cap.ladder}<span class="capability-score-max">/{capabilityDisplayValue.cap.ladder_max}</span>
           </a>
         )}
         {capabilityDisplayValue.kind === 'aaii' && (

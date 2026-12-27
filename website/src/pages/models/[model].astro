@@ -1,5 +1,5 @@
 ---
-import { effortBasis } from '../../lib/effortBasis.js';
+import { effortBasis, provisionalLabel } from '../../lib/effortBasis.js';
 import { marked } from 'marked';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import models from '../../generated/models.json';
@@ -251,12 +251,18 @@ const borrowedFromName = borrowedFromModel?.display_name || model.capability?.bo
                 <div>
                   <b>Ladder score</b><br />
                   <a href={`${base}models/${model.model}/capability/`}>
-                    {capabilityDisplayValue.cap.ladder} / {capabilityDisplayValue.cap.ladder_max}
+                    {capabilityDisplayValue.cap.linked_estimate ? '≈ ' : ''}{capabilityDisplayValue.cap.ladder} / {capabilityDisplayValue.cap.ladder_max}
                   </a>
                   <br />
                   {borrowedFromSlug && (
                     <span class="capability-caption">
                       score of <a href={`${base}models/${borrowedFromSlug}/`}>{borrowedFromName}</a>, same weights on a faster stack; not measured separately
+                      <br />
+                    </span>
+                  )}
+                  {provisionalLabel(capabilityDisplayValue.cap) && (
+                    <span class="capability-caption">
+                      {provisionalLabel(capabilityDisplayValue.cap)} (<a href={`${base}models/${model.model}/capability/`}>what that means for this score</a>)
                       <br />
                     </span>
                   )}

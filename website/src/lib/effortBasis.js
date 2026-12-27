@@ -10,3 +10,14 @@ export function effortBasis(cap, medianWording = 'median thinking budget') {
   if (cap?.provisional_note) return `AA's ${cap.point_variant || 'default'} row (see the provisional note)`;
   return medianWording;
 }
+
+// A short status for a score that is not an ordinary ladder fit, shown
+// wherever the number itself is shown (cards, tooltips, the model page), so
+// a reader does not have to open the breakdown to learn it (Reed, 27 Dec 2026).
+// Linked estimates (`linked_estimate`) are placed through newer benchmarks
+// that are not rungs; other provisional scores are fixed-rung fits.
+export function provisionalLabel(cap) {
+  if (cap?.linked_estimate) return 'provisional estimate, linked through newer benchmarks, not measured on the ladder\'s rungs';
+  if (cap?.provisional_note) return 'provisional';
+  return '';
+}

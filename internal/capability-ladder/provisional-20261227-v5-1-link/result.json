@@ -76,6 +76,24 @@
       "row": "claude-fable-5-2-high",
       "theta": 166.7
     },
+    "gemini-3-5-flash-lite": {
+      "cells": {
+        "automationbenchPartialScore": 0.3412671959963374,
+        "critptAgenticHard": 0.035,
+        "frontiercode20": 0.0602982323232323,
+        "hleDiamond": 0.099,
+        "terminalBench41": 0.0101010101010101,
+        "terminalBenchScience": 0
+      },
+      "ladder": 123.4,
+      "old": {
+        "mlcr": 0.105555555555556,
+        "omniscience_accuracy": 0.265
+      },
+      "provisional": false,
+      "row": "gemini-3-5-flash-lite",
+      "theta": 152.1
+    },
     "gemini-4-argon": {
       "cells": {
         "automationbenchPartialScore": 0.7656457656272982,
@@ -519,6 +537,24 @@
       "row": "mistral-5-0-flash",
       "theta": 163.3
     },
+    "mistral-medium-3-5": {
+      "cells": {
+        "automationbenchPartialScore": 0.08842853930805271,
+        "critptAgenticHard": 0.005,
+        "frontiercode20": 0.0176893939393939,
+        "hleDiamond": 0.047,
+        "terminalBench41": 0,
+        "terminalBenchScience": 0
+      },
+      "ladder": 114.8,
+      "old": {
+        "mlcr": 0.1,
+        "omniscience_accuracy": 0.23033333333333333
+      },
+      "provisional": false,
+      "row": "mistral-medium-3-5",
+      "theta": 148.6
+    },
     "mistral-small-2603": {
       "cells": {
         "automationbenchPartialScore": 0.005854181442416736,
@@ -674,6 +710,26 @@
       "row": "qwen4-35b-a3b",
       "theta": 158.25
     },
+    "qwen4-max": {
+      "cells": {
+        "automationbenchPartialScore": 0.7362923143942613,
+        "critptAgenticHard": 0.43,
+        "frontiercode20": 0.264534595959596,
+        "frontierphysics": 0.025366512345679014,
+        "gdpPdfAllPass": 0.35,
+        "hleDiamond": 0.449,
+        "terminalBench41": 0.494949494949495,
+        "terminalBenchScience": 0.233333333333333
+      },
+      "ladder": 157.8,
+      "old": {
+        "mlcr": 0.194444444444444,
+        "omniscience_accuracy": 0.437
+      },
+      "provisional": true,
+      "row": "qwen4-max",
+      "theta": 162.4
+    },
     "sonnet-5-5": {
       "cells": {
         "automationbenchPartialScore": 0.49602652061434477,
@@ -695,18 +751,36 @@
       "theta": 163.1
     }
   },
+  "full_fit_anchors": [
+    "deepseek-v4-pro-0813",
+    "gemini-3-5-flash-lite",
+    "gemma-4-26b-a4b",
+    "gemma-4-31b",
+    "glm-5-3-flash",
+    "gpt-6-luna",
+    "grok-4-7",
+    "inkling",
+    "mimo-v2-6-flash",
+    "mimo-v2-6-pro",
+    "mistral-medium-3-5",
+    "mistral-small-2603",
+    "muse-glimmer-30b",
+    "opus-5-5",
+    "sonnet-5-5"
+  ],
+  "highest_anchor_theta": 167.4,
   "leave_one_out": {
     "all": {
-      "max_abs": 12.3,
-      "mean_abs": 4.26,
-      "median": -1.85,
-      "n": 36
+      "max_abs": 13.2,
+      "mean_abs": 4.45,
+      "median": -1.9,
+      "n": 39
     },
     "published_150_plus": {
-      "max_abs": 9.2,
-      "mean_abs": 4.04,
-      "median": -1.5,
-      "n": 25
+      "max_abs": 9.4,
+      "mean_abs": 3.95,
+      "median": -1.4,
+      "n": 26
     },
     "rows": [
       {
@@ -726,24 +800,32 @@
         "site": "deepseek-v4-1-flash-1017"
       },
       {
-        "diff": 4.5,
-        "linked": 145.6,
+        "diff": 4.8,
+        "linked": 145.9,
         "provisional": false,
         "published": 141.1,
         "row": "deepseek-v4-pro",
         "site": "deepseek-v4-pro-0813"
       },
       {
-        "diff": 7.9,
-        "linked": 178.3,
+        "diff": 7.7,
+        "linked": 178.1,
         "provisional": true,
         "published": 170.4,
         "row": "claude-fable-5-2-high",
         "site": "fable-5-2"
       },
       {
-        "diff": -5.0,
-        "linked": 160.8,
+        "diff": 7.4,
+        "linked": 130.8,
+        "provisional": false,
+        "published": 123.4,
+        "row": "gemini-3-5-flash-lite",
+        "site": "gemini-3-5-flash-lite"
+      },
+      {
+        "diff": -5.1,
+        "linked": 160.7,
         "provisional": true,
         "published": 165.8,
         "row": "gemini-4-argon",
@@ -766,32 +848,32 @@
         "site": "gemini-4-hydrogen"
       },
       {
-        "diff": 3.6,
-        "linked": 169.2,
+        "diff": 3.4,
+        "linked": 169.0,
         "provisional": true,
         "published": 165.6,
         "row": "gemini-4-neon-high",
         "site": "gemini-4-neon"
       },
       {
-        "diff": -12.3,
-        "linked": 90.1,
+        "diff": -13.2,
+        "linked": 89.2,
         "provisional": false,
         "published": 102.4,
         "row": "gemma-4-26b-a4b",
         "site": "gemma-4-26b-a4b"
       },
       {
-        "diff": -7.4,
-        "linked": 105.4,
+        "diff": -8.3,
+        "linked": 104.5,
         "provisional": false,
         "published": 112.8,
         "row": "gemma-4-31b",
         "site": "gemma-4-31b"
       },
       {
-        "diff": -7.9,
-        "linked": 144.2,
+        "diff": -8.3,
+        "linked": 143.8,
         "provisional": false,
         "published": 152.1,
         "row": "glm-5-3-flash",
@@ -806,24 +888,24 @@
         "site": "glm-5-4"
       },
       {
-        "diff": 9.2,
-        "linked": 161.6,
+        "diff": 9.4,
+        "linked": 161.8,
         "provisional": true,
         "published": 152.4,
         "row": "gpt-6-1-terra-high",
         "site": "gpt-6-1-terra"
       },
       {
-        "diff": 4.9,
-        "linked": 169.8,
+        "diff": 5.0,
+        "linked": 169.9,
         "provisional": true,
         "published": 164.9,
         "row": "gpt-6-2-astra-medium",
         "site": "gpt-6-2-astra"
       },
       {
-        "diff": 2.9,
-        "linked": 166.3,
+        "diff": 2.5,
+        "linked": 165.9,
         "provisional": true,
         "published": 163.4,
         "row": "gpt-6-2-sol-medium",
@@ -838,72 +920,72 @@
         "site": "gpt-6-3-astra"
       },
       {
-        "diff": 0.0,
-        "linked": 142.2,
+        "diff": -0.2,
+        "linked": 142.0,
         "provisional": false,
         "published": 142.2,
         "row": "gpt-6-luna-high",
         "site": "gpt-6-luna"
       },
       {
-        "diff": -5.1,
-        "linked": 151.0,
+        "diff": -5.3,
+        "linked": 150.8,
         "provisional": false,
         "published": 156.1,
         "row": "grok-4-7-high",
         "site": "grok-4-7"
       },
       {
-        "diff": 4.4,
-        "linked": 145.4,
+        "diff": 4.0,
+        "linked": 145.0,
         "provisional": true,
         "published": 141.0,
         "row": "claude-haiku-5-5-high",
         "site": "haiku-5-5"
       },
       {
-        "diff": 0.1,
-        "linked": 123.6,
+        "diff": -1.9,
+        "linked": 121.6,
         "provisional": false,
         "published": 123.5,
         "row": "inkling",
         "site": "inkling"
       },
       {
-        "diff": -5.1,
-        "linked": 146.0,
+        "diff": -5.3,
+        "linked": 145.8,
         "provisional": true,
         "published": 151.1,
         "row": "inkling-2-small",
         "site": "inkling-2-small"
       },
       {
-        "diff": -1.1,
-        "linked": 162.1,
+        "diff": -1.0,
+        "linked": 162.2,
         "provisional": true,
         "published": 163.2,
         "row": "kimi-k3-1-pro",
         "site": "kimi-k3-1-pro"
       },
       {
-        "diff": -5.8,
-        "linked": 143.2,
+        "diff": -6.1,
+        "linked": 142.9,
         "provisional": false,
         "published": 149.0,
         "row": "mimo-v2-6-flash",
         "site": "mimo-v2-6-flash"
       },
       {
-        "diff": -8.2,
-        "linked": 147.2,
+        "diff": -8.6,
+        "linked": 146.8,
         "provisional": false,
         "published": 155.4,
         "row": "mimo-v2-6-pro",
         "site": "mimo-v2-6-pro"
       },
       {
-        "diff": -4.8,
-        "linked": 149.8,
+        "diff": -4.7,
+        "linked": 149.9,
         "provisional": true,
         "published": 154.6,
         "row": "minimax-m3-1-flash",
@@ -926,16 +1008,24 @@
         "site": "mistral-5-flash"
       },
       {
-        "diff": 0.0,
-        "linked": 91.5,
+        "diff": -4.3,
+        "linked": 110.5,
+        "provisional": false,
+        "published": 114.8,
+        "row": "mistral-medium-3-5",
+        "site": "mistral-medium-3-5"
+      },
+      {
+        "diff": -1.2,
+        "linked": 90.3,
         "provisional": false,
         "published": 91.5,
         "row": "mistral-small-4",
         "site": "mistral-small-2603"
       },
       {
-        "diff": -4.2,
-        "linked": 150.1,
+        "diff": -4.4,
+        "linked": 149.9,
         "provisional": true,
         "published": 154.3,
         "row": "muse-ember",
@@ -950,16 +1040,16 @@
         "site": "muse-ember-1-1"
       },
       {
-        "diff": -6.1,
-        "linked": 116.3,
+        "diff": -7.5,
+        "linked": 114.9,
         "provisional": false,
         "published": 122.4,
         "row": "muse-glimmer",
         "site": "muse-glimmer-30b"
       },
       {
-        "diff": -5.7,
-        "linked": 141.0,
+        "diff": -6.1,
+        "linked": 140.6,
         "provisional": true,
         "published": 146.7,
         "row": "muse-spark-open",
@@ -982,12 +1072,20 @@
         "site": "opus-5-5"
       },
       {
-        "diff": -5.9,
-        "linked": 137.9,
+        "diff": -5.7,
+        "linked": 138.1,
         "provisional": true,
         "published": 143.8,
         "row": "qwen4-35b-a3b",
         "site": "qwen4-35b-a3b"
+      },
+      {
+        "diff": -1.0,
+        "linked": 156.8,
+        "provisional": true,
+        "published": 157.8,
+        "row": "qwen4-max",
+        "site": "qwen4-max"
       },
       {
         "diff": -1.2,
@@ -1001,55 +1099,56 @@
   },
   "links": {
     "AutomationBench-AA v1.5": {
-      "a": 0.1925,
-      "b": 160.0,
-      "n": 36,
-      "rms": 0.087
+      "a": 0.1775,
+      "b": 159.5,
+      "n": 39,
+      "rms": 0.0895
     },
     "CritPt Agentic Hard": {
-      "a": 0.185,
+      "a": 0.195,
       "b": 163.5,
-      "n": 36,
-      "rms": 0.103
+      "n": 39,
+      "rms": 0.1
     },
     "FrontierCode 2.0": {
-      "a": 0.1575,
+      "a": 0.16,
       "b": 168.5,
-      "n": 36,
-      "rms": 0.064
+      "n": 39,
+      "rms": 0.0616
     },
     "FrontierPhysics": {
       "a": 0.2,
       "b": 174.5,
-      "n": 27,
-      "rms": 0.0507
+      "n": 28,
+      "rms": 0.0509
     },
     "GDP.pdf v1.1": {
-      "a": 0.075,
+      "a": 0.0775,
       "b": 169.0,
-      "n": 26,
-      "rms": 0.0493
+      "n": 27,
+      "rms": 0.0487
     },
     "HLE Diamond": {
       "a": 0.2,
       "b": 165.5,
-      "n": 36,
-      "rms": 0.1065
+      "n": 39,
+      "rms": 0.1037
     },
     "Terminal-Bench 4.1": {
       "a": 0.2,
       "b": 164.0,
-      "n": 36,
-      "rms": 0.0975
+      "n": 39,
+      "rms": 0.0954
     },
     "Terminal-Bench Science": {
       "a": 0.2,
-      "b": 166.5,
-      "n": 36,
-      "rms": 0.1571
+      "b": 167.0,
+      "n": 39,
+      "rms": 0.1514
     }
   },
   "method": "v5.1 link, 2026-12-27",
+  "misses_over_4": 22,
   "skipped_anchors": {
     "deepseek-v4-1-flash": "AA's deepseek-v4-1-flash row is now the 2026-12-14 release (1214); the site score is the September release",
     "mistral-large-4-0": "AA's mistral-large-4 row is now the 2026-10-29 release; the site score was read from the Preview"
@@ -1062,6 +1161,7 @@
         "omniscience_accuracy": 0.38766666666666666
       },
       "effort": "max",
+      "extrapolated": false,
       "intelligence_index": 39.5650351114304,
       "ladder": 159.1,
       "link_cells": {
@@ -1077,6 +1177,10 @@
       "other_rows": {
         "deepseek-v4-1-flash-1214-high": 158.6
       },
+      "sensitivity": {
+        "full_fit_anchors_only": 162.5,
+        "slope_cap_0_50": 159.8
+      },
       "theta": 163.35
     },
     "gemini-helium": {
@@ -1085,8 +1189,9 @@
         "omniscience_accuracy": 0.5383333333333333
       },
       "effort": "high",
+      "extrapolated": false,
       "intelligence_index": 50.0758202059422,
-      "ladder": 168.9,
+      "ladder": 169.0,
       "link_cells": {
         "automationbenchPartialScore": 0.8052405749923913,
         "critptAgenticHard": 0.635,
@@ -1098,12 +1203,16 @@
         "terminalBenchScience": 0.514285714285714
       },
       "other_rows": {
-        "gemini-helium": 168.6,
-        "gemini-helium-low": 151.9,
-        "gemini-helium-medium": 161.9,
+        "gemini-helium": 168.7,
+        "gemini-helium-low": 152.0,
+        "gemini-helium-medium": 162.2,
         "gemini-helium-minimal": 148.6
       },
-      "theta": 166.25
+      "sensitivity": {
+        "full_fit_anchors_only": 173.9,
+        "slope_cap_0_50": 166.7
+      },
+      "theta": 166.3
     },
     "kimi-k3-2-flash": {
       "aa_slug": "kimi-k3-2-flash",
@@ -1112,8 +1221,9 @@
         "omniscience_accuracy": 0.358
       },
       "effort": "max",
+      "extrapolated": false,
       "intelligence_index": 43.6525028354744,
-      "ladder": 158.1,
+      "ladder": 158.2,
       "link_cells": {
         "automationbenchPartialScore": 0.7574198131669131,
         "critptAgenticHard": 0.355,
@@ -1125,7 +1235,11 @@
         "terminalBenchScience": 0.376190476190476
       },
       "other_rows": {},
-      "theta": 163.35
+      "sensitivity": {
+        "full_fit_anchors_only": 161.6,
+        "slope_cap_0_50": 158.8
+      },
+      "theta": 163.4
     },
     "mistral-5-nano": {
       "aa_slug": "mistral-5-0-nano",
@@ -1133,6 +1247,7 @@
         "omniscience_accuracy": 0.19666666666666666
       },
       "effort": "max",
+      "extrapolated": false,
       "intelligence_index": 33.5236430325685,
       "ladder": 152.7,
       "link_cells": {
@@ -1146,6 +1261,10 @@
         "terminalBenchScience": 0.19047619047619
       },
       "other_rows": {},
+      "sensitivity": {
+        "full_fit_anchors_only": 157.5,
+        "slope_cap_0_50": 153.8
+      },
       "theta": 161.5
     },
     "muse-glimmer-1-5": {
@@ -1155,8 +1274,9 @@
         "omniscience_accuracy": 0.209
       },
       "effort": "xhigh",
+      "extrapolated": false,
       "intelligence_index": 30.9563487396769,
-      "ladder": 149.5,
+      "ladder": 149.6,
       "link_cells": {
         "automationbenchPartialScore": 0.5465714757927946,
         "critptAgenticHard": 0.385,
@@ -1168,7 +1288,11 @@
         "terminalBenchScience": 0.180952380952381
       },
       "other_rows": {},
-      "theta": 160.4
+      "sensitivity": {
+        "full_fit_anchors_only": 152.9,
+        "slope_cap_0_50": 151.3
+      },
+      "theta": 160.45
     },
     "opus-5-6": {
       "aa_slug": "claude-opus-5-6-high",
@@ -1176,8 +1300,9 @@
         "omniscience_accuracy": 0.7493333333333333
       },
       "effort": "high",
+      "extrapolated": true,
       "intelligence_index": 61.2017898455013,
-      "ladder": 178.9,
+      "ladder": 179.1,
       "link_cells": {
         "automationbenchPartialScore": 0.8366325912177225,
         "critptAgenticHard": 0.705,
@@ -1189,12 +1314,16 @@
         "terminalBenchScience": 0.719047619047619
       },
       "other_rows": {
-        "claude-opus-5-6": 179.7,
-        "claude-opus-5-6-low": 177.4,
-        "claude-opus-5-6-medium": 177.6,
-        "claude-opus-5-6-xhigh": 179.8
+        "claude-opus-5-6": 179.8,
+        "claude-opus-5-6-low": 177.6,
+        "claude-opus-5-6-medium": 177.7,
+        "claude-opus-5-6-xhigh": 179.9
       },
-      "theta": 169.5
+      "sensitivity": {
+        "full_fit_anchors_only": 183.4,
+        "slope_cap_0_50": 174.0
+      },
+      "theta": 169.6
     },
     "sonnet-5-6": {
       "aa_slug": "claude-sonnet-5-6-high",
@@ -1202,8 +1331,9 @@
         "omniscience_accuracy": 0.7056666666666667
       },
       "effort": "high",
+      "extrapolated": false,
       "intelligence_index": 54.2498241094267,
-      "ladder": 173.1,
+      "ladder": 173.3,
       "link_cells": {
         "automationbenchPartialScore": 0.7900102614804345,
         "critptAgenticHard": 0.625,
@@ -1215,12 +1345,16 @@
         "terminalBenchScience": 0.552380952380952
       },
       "other_rows": {
-        "claude-sonnet-5-6": 174.1,
-        "claude-sonnet-5-6-low": 167.3,
-        "claude-sonnet-5-6-medium": 169.6,
-        "claude-sonnet-5-6-xhigh": 175.4
+        "claude-sonnet-5-6": 174.2,
+        "claude-sonnet-5-6-low": 167.6,
+        "claude-sonnet-5-6-medium": 169.8,
+        "claude-sonnet-5-6-xhigh": 175.5
       },
-      "theta": 167.25
+      "sensitivity": {
+        "full_fit_anchors_only": 178.2,
+        "slope_cap_0_50": 169.9
+      },
+      "theta": 167.35
     }
   }
 }

@@ -32,7 +32,7 @@ const methodologyHref = `${base}methodology/capability-ladder/`;
     <p class="release-date"><a href={`${base}models/${model.model}/`}>← {displayName}</a></p>
     <h1>{displayName}: capability breakdown</h1>
     <p class="capability-breakdown-score">
-      <strong>{cap.ladder}</strong> / {cap.ladder_max}
+      <strong>{cap.linked_estimate ? '≈ ' : ''}{cap.ladder}</strong> / {cap.ladder_max}
     </p>
     <p class="capability-caption">
       measured {measuredCount} of {cap.n_rungs} rungs · effort row: {effortBasis(cap, `${cap.point_variant || 'default'} (the median of its published effort settings)`)}

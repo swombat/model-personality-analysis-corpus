@@ -1,13 +1,14 @@
 {
   "effort_basis": "High, the median of the five effort rows AA lists (the capture ran at Anthropic's default)",
-  "ladder": 173.1,
+  "ladder": 173.3,
   "ladder_max": 220,
+  "linked_estimate": "aa-v5.1",
   "match_confidence": "exact",
   "matched_model": "Claude Sonnet 5.6",
   "measured_rungs": 1,
   "n_rungs": 22,
   "point_variant": "high",
-  "provisional_note": "Provisional, by a different route from the other provisional scores. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row claude-sonnet-5-6-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy). The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on 36 already-scored models that AA has also run under v5.1; the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 36 models out and predicting it this way lands a mean 4.26 points from its published score (largest miss 12.3; among the 25 scoring 150 or more, mean 4.04, largest 9.2). That is several times looser than a score fitted on the ladder's own rungs, and many of the anchor scores are themselves provisional. Treat the rank as uncertain by several places. The next full pipeline run replaces it. It does not reproduce each published score: left out and predicted this way, Claude Fable 5.2 comes out at 178.3 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0, so compare this score with those figures as well as with the published ones. The same method on AA's other rows for this release gives 174.1 (claude-sonnet-5-6), 175.4 (claude-sonnet-5-6-xhigh), 169.6 (claude-sonnet-5-6-medium), 167.3 (claude-sonnet-5-6-low).",
+  "provisional_note": "Provisional, and a linked estimate, not a measurement on this ladder's rungs. Artificial Analysis measured this model only under Intelligence Index v5.1 (exact row claude-sonnet-5-6-high, read on 2026-12-27; slug, release and effort checked). Most v5.1 benchmarks are not rungs of this ladder, and its AutomationBench (v1.5) and GDP.pdf (v1.1) are different versions from the ladder's, so only 1 of 22 rungs is measured (omniscience_accuracy), below the usual three-rung floor. The model's ability is instead estimated from 8 v5.1 benchmarks (AutomationBench-AA v1.5, GDP.pdf v1.1, Terminal-Bench 4.1, FrontierCode 2.0, Terminal-Bench Science, HLE Diamond, CritPt Agentic Hard, FrontierPhysics), each linked to the ladder by a curve fitted on already-scored models that AA has also run under v5.1 (27 to 39 models per benchmark, 39 in all; every benchmark is treated as having no chance floor); the 22 rungs are then filled in from that ability as usual. Back-test: leaving each of those 39 models out and predicting it this way disagrees with its published score by a mean 4.45 points, and by more than 4 points for 22 of the 39 (largest 13.2; among the 26 scoring 150 or more, mean 3.95, largest 9.4). That is a mean disagreement, not an error bar, and 24 of the 39 anchor scores are themselves provisional. The result also depends on fitting choices: 4 of the 8 curves sit at the steepest slope the fit allows; allowing steeper curves gives 169.9 for this model, and fitting only on the 15 anchors from the full 2026-09-29 fit gives 178.2. Left out and predicted this way, Claude Fable 5.2 comes out at 178.1 against a published 170.4; GPT-6.3 Astra comes out at 173.7 against a published 172.0. The method cannot reliably order models within several points of each other; in particular it does not separate this model from others whose linked figure is close to its own, whatever their published scores. The next full pipeline run replaces it. The same method on AA's other rows for this release gives 174.2 (claude-sonnet-5-6), 175.5 (claude-sonnet-5-6-xhigh), 169.8 (claude-sonnet-5-6-medium), 167.6 (claude-sonnet-5-6-low).",
   "rungs": [
     {
       "how": "fitted",
@@ -78,7 +79,7 @@
       "key": "ifbench",
       "max": 10,
       "name": "IFBench",
-      "points": 7.79,
+      "points": 7.8,
       "source_date": null
     },
     {
@@ -94,7 +95,7 @@
       "key": "aa_lcr",
       "max": 10,
       "name": "AA-LCR",
-      "points": 9.16,
+      "points": 9.17,
       "source_date": null
     },
     {
@@ -102,7 +103,7 @@
       "key": "terminalbench_v21",
       "max": 10,
       "name": "Terminal-Bench 2.1",
-      "points": 9.12,
+      "points": 9.13,
       "source_date": null
     },
     {
@@ -110,7 +111,7 @@
       "key": "scicode",
       "max": 10,
       "name": "SciCode",
-      "points": 6.33,
+      "points": 6.34,
       "source_date": null
     },
     {
@@ -118,7 +119,7 @@
       "key": "terminalbench_hard",
       "max": 10,
       "name": "Terminal-Bench Hard",
-      "points": 7.27,
+      "points": 7.29,
       "source_date": null
     },
     {
@@ -126,7 +127,7 @@
       "key": "automationbench",
       "max": 10,
       "name": "AutomationBench",
-      "points": 7.52,
+      "points": 7.55,
       "source_date": null
     },
     {
@@ -134,7 +135,7 @@
       "key": "briefcase_rubric",
       "max": 10,
       "name": "AA-Briefcase (rubric pass)",
-      "points": 6.32,
+      "points": 6.35,
       "source_date": null
     },
     {
@@ -142,7 +143,7 @@
       "key": "hle",
       "max": 10,
       "name": "HLE",
-      "points": 5.17,
+      "points": 5.18,
       "source_date": null
     },
     {
@@ -150,7 +151,7 @@
       "key": "mlcr",
       "max": 10,
       "name": "MLCR",
-      "points": 5.63,
+      "points": 5.68,
       "source_date": null
     },
     {
@@ -158,7 +159,7 @@
       "key": "tau3_banking",
       "max": 10,
       "name": "\u03c4\u00b3-Banking",
-      "points": 5.34,
+      "points": 5.37,
       "source_date": null
     },
     {
@@ -174,7 +175,7 @@
       "key": "critpt",
       "max": 10,
       "name": "CritPt",
-      "points": 4.48,
+      "points": 4.5,
       "source_date": null
     },
     {
@@ -182,7 +183,7 @@
       "key": "gdp_pdf",
       "max": 10,
       "name": "GDP.pdf",
-      "points": 3.32,
+      "points": 3.35,
       "source_date": null
     }
   ],
