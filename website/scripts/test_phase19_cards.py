@@ -53,7 +53,7 @@ def main() -> None:
             assert openrouter["matched"] is True
             assert openrouter["id"] == expected["openrouter_id"]
             # OpenRouter reprices models, so check that a price was matched, not
-            # which one. A pinned figure kept this test red from August on.
+            # which one. A pinned figure had this test failing by v1.4.23 (Oct 2026).
             assert openrouter["prompt_per_million"] > 0
             assert openrouter["completion_per_million"] > 0
 
