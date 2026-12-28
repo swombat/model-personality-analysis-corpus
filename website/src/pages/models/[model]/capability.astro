@@ -19,7 +19,6 @@ const displayName = model.display_name || model.model;
 const cap = model.capability;
 const borrowedFromModel = cap.borrowed_from ? models.find((m) => m.model === cap.borrowed_from) : null;
 const borrowedFromName = borrowedFromModel?.display_name || cap.borrowed_from_display || cap.borrowed_from;
-const rungTotal = cap.rungs.reduce((sum, rung) => sum + rung.points, 0);
 const measuredCount = cap.rungs.filter((rung) => rung.how === 'measured').length;
 const methodologyHref = `${base}methodology/capability-ladder/`;
 ---
@@ -79,8 +78,8 @@ const methodologyHref = `${base}methodology/capability-ladder/`;
       <tfoot>
         <tr>
           <td>Total</td>
-          <td class="num">{rungTotal.toFixed(2)}</td>
-          <td colspan="2">= {cap.ladder} / {cap.ladder_max}</td>
+          <td class="num">{cap.linked_estimate ? '≈ ' : ''}{cap.ladder}</td>
+          <td colspan="2">/ {cap.ladder_max}{cap.linked_estimate ? ' (provisional estimate)' : cap.provisional_note ? ' (provisional)' : ''}</td>
         </tr>
       </tfoot>
     </table>
@@ -89,7 +88,8 @@ const methodologyHref = `${base}methodology/capability-ladder/`;
       <strong>Measured</strong> rows are the model's own published result on that benchmark.
       <span class="rung-fitted-tag">fitted</span> rows are an item-response estimate: what a model with this
       ability would be expected to score on a benchmark it has no published result for
-      (<a href={methodologyHref}>see the methodology</a>).
+      (<a href={methodologyHref}>see the methodology</a>). The total is computed before the rows are rounded, so the
+      rows can add up to a few hundredths more or less.
     </p>
     <p class="capability-caption">
       Per-benchmark results are Artificial Analysis's (public model pages); fitted values are this site's

@@ -136,9 +136,8 @@ note = old['provisional_note'].replace(
     f"Only {n} of 22 rungs are measured ({', '.join(sorted(F['raw']))})")
 assert note != old['provisional_note']
 note = note.replace('The next full pipeline run replaces it.',
-    "The 18 Dec row predates AA's re-run of this model under Intelligence Index v5.1 (its AutomationBench, GDP.pdf and "
-    "index have all changed since), so its AutomationBench (v1.0.6) and GDP.pdf (v1.0) are the versions this ladder was "
-    "calibrated on; AA's current v1.5 and v1.1 results are not used. Rescored 2026-12-21 (155.4 on three rungs before the "
+    "Inferred, not supplied by AA: we take the 18 Dec row's AutomationBench to be v1.0.6 and its GDP.pdf to be v1.0, the versions this ladder was calibrated on, because both scores and the index have all changed since AA moved to Intelligence Index v5.1 that day. AA's rows do not label benchmark versions. If the row were v5.1, only 2 rungs would count, below the three-rung floor, and this score could not be fitted. AA's current v1.5 and v1.1 results are not used. This score is also one of the 39 anchors used to link v5.1-only models to the ladder. "
+    "Rescored 2026-12-21 (155.4 on three rungs before the "
     "renamed AutomationBench field was read; "
     "see provisional-20261221-aa-v5-1/). The next full pipeline run replaces it.")
 entry = dict(old, ladder=L, measured_rungs=n, rungs=rows, provisional_note=note)
@@ -159,7 +158,7 @@ txt = (G / 'models.json').read_text(); Ms = json.loads(txt)
 (G / 'models.json').write_text(json.dumps(Ms, indent=2, ensure_ascii=False) + ('\n' if txt.endswith('\n') else ''))
 
 NOTES = {
- 'mistral-5-flash': f"mistral-5-flash\tmistral-5-flash\t2026-12-17\tMistral 5 Flash\texact\tmistral-5-0-flash\texact\t2026-12-18: exact AA initialModels row mistral-5-0-flash, effort max (AA's only row); capture ran at provider default, equivalence unverified. 2026-12-21: rescored on {n} rungs, adding the AutomationBench the extractor missed (key renamed by AA); the 18 Dec row predates AA Index v5.1. See provisional-20261221-aa-v5-1/.",
+ 'mistral-5-flash': f"mistral-5-flash\tmistral-5-flash\t2026-12-17\tMistral 5 Flash\texact\tmistral-5-0-flash\texact\t2026-12-18: exact AA initialModels row mistral-5-0-flash, effort max (AA's only row); capture ran at provider default, equivalence unverified. 2026-12-21: rescored on {n} rungs, adding the AutomationBench the extractor missed (key renamed by AA); the 18 Dec row is inferred to predate AA Index v5.1 (AA does not label benchmark versions). See provisional-20261221-aa-v5-1/.",
  'muse-glimmer-1-5': "muse-glimmer-1-5\tMuse Glimmer 1.5\t2026-12-18\t\tnone\t\tnone\t2026-12-21: unscored. AA's only row (muse-glimmer-1-5, effort xhigh) was measured under Index v5.1; its AutomationBench v1.5 and GDP.pdf v1.1 are not on this ladder's calibrated versions, leaving two rungs (omniscience_accuracy, mlcr), below the three-rung floor. Was 153.0 on 2026-12-20 from a v1.1 GDP.pdf; see provisional-20261221-aa-v5-1/.",
  'mistral-5-nano': "mistral-5-nano\tMistral 5 Nano\t2026-12-17\t\tnone\t\tnone\t2026-12-21: AA row mistral-5-0-nano (effort max) now has AutomationBench, but under Index v5.1 (v1.5) with GDP.pdf v1.1; one compatible rung (omniscience_accuracy). Unscored until a refit on v5.1 versions. See provisional-20261221-aa-v5-1/.",
  'gemini-helium': "gemini-helium\tGemini Helium\t2026-12-18\t\tnone\t\tnone\t2026-12-21: AA's bare slug gemini-helium is now effort xhigh; the high row is gemini-helium-high. Every Helium row is Index v5.1 (AutomationBench v1.5, GDP.pdf v1.1), leaving one compatible rung (omniscience_accuracy). Unscored until a refit on v5.1 versions. See provisional-20261221-aa-v5-1/.",
