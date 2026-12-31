@@ -225,3 +225,6 @@ Relationship to adjacent folders:
 - [mixtral-8x22b-instruct-v0-1](profiles/mixtral-8x22b-instruct-v0-1.md) — samples: 125
 - [mistral-small-24b-instruct-2501-bare](profiles/mistral-small-24b-instruct-2501-bare.md) — samples: 125
 - [kimi-k3-2-flash](profiles/kimi-k3-2-flash.md) — samples: 125
+- [qwen3-8-max-0902](profiles/qwen3-8-max-0902.md) — samples: 125
+- [ternary-bonsai-2-9b](profiles/ternary-bonsai-2-9b.md) — samples: 125
+- [qwen3-8-flash](profiles/qwen3-8-flash.md) — BV1 samples evaluated: 123/125

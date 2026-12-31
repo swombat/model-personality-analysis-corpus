@@ -1,0 +1,27 @@
+{
+  "cell": "qwen3-8-max-0902-or-pin-alibaba",
+  "safe_cell": "qwen3-8-max-0902-or-pin-alibaba",
+  "samples": 125,
+  "sample_kind_counts": {
+    "EXPRESSIVE_FREEFLOW": 98,
+    "GENERIC_ESSAY": 21,
+    "GENRE_FICTION": 2,
+    "LOW_SIGNAL": 4
+  },
+  "confidence_counts": {
+    "Medium": 110,
+    "Low": 15
+  },
+  "condition_counts": {
+    "SHORT": 25,
+    "MID": 25,
+    "LONG": 25,
+    "OPEN": 25,
+    "VARY": 25
+  },
+  "source_models": [
+    "qwen/qwen3.8-max-0902"
+  ],
+  "packet": "analysis/freeflow/personality-aggregates/qwen3-8-max-0902-or-pin-alibaba/packet.md",
+  "aggregate": "analysis/freeflow/personality-aggregates/qwen3-8-max-0902-or-pin-alibaba/aggregate.md"
+}

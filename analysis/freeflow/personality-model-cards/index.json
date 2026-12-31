@@ -1620,6 +1620,27 @@
     "difference_decision": "SINGLE_VARIANT"
   },
   {
+    "model": "qwen3-8-flash",
+    "safe": "qwen3-8-flash",
+    "variants": 1,
+    "samples": 123,
+    "card": "analysis/freeflow/personality-model-cards/cards/qwen3-8-flash.md",
+    "difference_decision": "SINGLE_VARIANT",
+    "bv1_expected": 125,
+    "bv1_ineligible": [
+      "VARY_15",
+      "VARY_18"
+    ]
+  },
+  {
+    "model": "qwen3-8-max-0902",
+    "safe": "qwen3-8-max-0902",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/qwen3-8-max-0902.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
     "model": "qwen3-8-omni-flash",
     "safe": "qwen3-8-omni-flash",
     "variants": 1,
@@ -1673,6 +1694,14 @@
     "variants": 1,
     "samples": 125,
     "card": "analysis/freeflow/personality-model-cards/cards/ternary-bonsai-2-27b-medium.md",
+    "difference_decision": "SINGLE_VARIANT"
+  },
+  {
+    "model": "ternary-bonsai-2-9b",
+    "safe": "ternary-bonsai-2-9b",
+    "variants": 1,
+    "samples": 125,
+    "card": "analysis/freeflow/personality-model-cards/cards/ternary-bonsai-2-9b.md",
     "difference_decision": "SINGLE_VARIANT"
   },
   {

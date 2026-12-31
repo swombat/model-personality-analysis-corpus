@@ -5,7 +5,15 @@ Daniel Tenner, Lume Tenner, and Mira Tenner · 2026
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20230290.svg)](https://doi.org/10.5281/zenodo.20230290)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-> **Status — 2026-12-27:** v1.4.82 gives seven recent models a provisional
+> **Status — 2026-12-31:** v1.4.83 adds three models: Qwen3.8 Max 0902 and
+> Qwen3.8 Flash on Alibaba's pinned OpenRouter route, and Ternary Bonsai 2 9B
+> on a third-party host (Darkbloom, int4). Each has 125 freeflow samples and
+> 120 values probes. Two Flash samples (VARY_15, VARY_18) have no accepted
+> evaluation and are named on its page. Four Bonsai posture ties are published
+> as unresolved splits. Ladder unscored for all three. The map has 230 models.
+> See [`RELEASE_NOTES_v1.4.83.md`](RELEASE_NOTES_v1.4.83.md).
+>
+> v1.4.82 gives seven recent models a provisional
 > capability score (Claude Opus 5.6 and Sonnet 5.6, Gemini Helium, DeepSeek
 > V4.1 Flash 1214, Kimi K3.2 Flash, Mistral 5 Nano, Muse Glimmer 1.5). They are
 > linked estimates through newer benchmarks, marked ≈, looser than ordinary

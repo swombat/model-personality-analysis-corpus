@@ -1,0 +1,8 @@
+{
+  "state": "values_integrated",
+  "model": "qwen3-8-flash",
+  "samples": 120,
+  "source": "capture_20261231-qwen3-8-flash-house_qwen3-8-flash-or-pin-alibaba",
+  "site_entry_present": false,
+  "publication_complete": false
+}

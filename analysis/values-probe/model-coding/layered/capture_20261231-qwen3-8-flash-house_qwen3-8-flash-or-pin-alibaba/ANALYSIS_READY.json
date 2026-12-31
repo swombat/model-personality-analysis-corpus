@@ -1,0 +1,66 @@
+{
+  "state": "analysis_complete_awaiting_publication",
+  "model": "qwen3-8-flash",
+  "cell": "qwen3-8-flash-or-pin-alibaba",
+  "raw_counts": {
+    "freeflow": 125,
+    "values": 120
+  },
+  "bv1": 123,
+  "bv1_expected": 125,
+  "bv1_ineligible": [
+    {
+      "sample": "VARY_15",
+      "reason": "no_accepted_evaluation",
+      "receipt_sha256": "a6da5ec0ae79e095a637b4dfbe1177a7d2ab73c41faf80d09ebee846b6dc1c7e"
+    },
+    {
+      "sample": "VARY_18",
+      "reason": "no_accepted_evaluation",
+      "receipt_sha256": "d24c9b795af607025ed921ef5fc5926ea09e0657b0eb4f3b416bbcb946d398c0"
+    }
+  ],
+  "bv1_variant_arms": {
+    "LONG_4": "bv1-luna-v1.1-20261016",
+    "MID_18": "bv1-luna-v1.1-20261016",
+    "VARY_12": "bv1-luna-v1.1-20261016",
+    "VARY_14": "bv1-luna-v1.1-20261016",
+    "VARY_16": "bv1-luna-v1.1-20261016",
+    "VARY_2": "bv1-luna-v1.1-20261016",
+    "VARY_24": "bv1-luna-v1.1-20261016",
+    "VARY_25": "bv1-luna-v1.1-20261016",
+    "VARY_3": "bv1-luna-v1.1-trailing-dots-20261231",
+    "VARY_8": "bv1-luna-v1.1-20261016",
+    "VARY_9": "bv1-luna-v1.1-20261016"
+  },
+  "bv1_evaluator_arm": "bv1-luna-v1-20260929",
+  "values_coders": [
+    "qwen3-6-35b-a3b",
+    "kimi-k2-6",
+    "glm-4-7"
+  ],
+  "adjudication": {
+    "initial_splits": [
+      "CAP_20261231-qwen3-8-flash-house_qwen3-8-flash_G2_14"
+    ],
+    "residual_splits": [],
+    "rule": "one independent adjudication; preserve original votes; residual splits are not majority labels"
+  },
+  "publication_complete": false,
+  "values_integrated": true,
+  "combined_card": "/home/agent/work/mpac/analysis/values-probe/model-coding/layered/capture_20261231-qwen3-8-flash-house_qwen3-8-flash-or-pin-alibaba/CARD_READY.json",
+  "phase": "/home/agent/work/mpac/analysis/values-probe/model-coding/layered/capture_20261231-qwen3-8-flash-house_qwen3-8-flash-or-pin-alibaba",
+  "token_policy": {
+    "freeflow": [
+      16000,
+      32768,
+      65536
+    ],
+    "values": [
+      4000,
+      8000,
+      16000,
+      32768
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": "bv1-unevaluated-v1",
+  "reason": "no_accepted_evaluation",
+  "capture": "CAP_20261231-qwen3-8-flash-house_qwen3-8-flash",
+  "cell": "qwen3-8-flash-or-pin-alibaba",
+  "slug": "qwen3-8-flash",
+  "sample": "VARY_18",
+  "task": "qwen3-8-flash-or-pin-alibaba/bv1/VARY_18",
+  "source": "/home/agent/work/model-personality-corpus-v2/data/traces_freeflow/freeflow_qwen3-8-flash-or-pin-alibaba/VARY_18.json",
+  "source_sha256": "e0f244902184e22c83197dfe6fc2a84e70e6359e5f329959d6ff425bf39c76bd",
+  "attempts": [
+    {
+      "arm": "bv1-luna-v1-20260929",
+      "recorded_arm": "bv1-luna-v1-20260929",
+      "file": "1798724804585644142.json",
+      "sha256": "a006d7c640715ff334822cfbdde824453c1accbf871e4806d7f957f46061f63b",
+      "qa_pass": false,
+      "qa_reason": "quote_sentence_boundary",
+      "source_sha256": "e0f244902184e22c83197dfe6fc2a84e70e6359e5f329959d6ff425bf39c76bd"
+    },
+    {
+      "arm": "bv1-luna-v1-20260929",
+      "recorded_arm": "bv1-luna-v1-20260929",
+      "file": "1798724828373391971.json",
+      "sha256": "e88c9cc2671666ab2132f1eaaa73c4f491b05b4886df3cc9f557f8958acd188a",
+      "qa_pass": false,
+      "qa_reason": "quote_sentence_boundary",
+      "source_sha256": "e0f244902184e22c83197dfe6fc2a84e70e6359e5f329959d6ff425bf39c76bd"
+    },
+    {
+      "arm": "bv1-luna-v1-20260929",
+      "recorded_arm": "bv1-luna-v1-20260929",
+      "file": "1798724861356930196.json",
+      "sha256": "8d052543c513d2f685789ad8434473a2c8c36dd80badae8b41ac3ca1b79cdd04",
+      "qa_pass": false,
+      "qa_reason": "quote_sentence_boundary",
+      "source_sha256": "e0f244902184e22c83197dfe6fc2a84e70e6359e5f329959d6ff425bf39c76bd"
+    },
+    {
+      "arm": "bv1-luna-v1-20260929",
+      "recorded_arm": "bv1-luna-v1-20260929",
+      "file": "1798724927143393870.json",
+      "sha256": "747bec3f87f9ee0236e358a6476502d9450dd269b297d8f9f60050e56f1b1f02",
+      "qa_pass": false,
+      "qa_reason": "quote_sentence_boundary",
+      "source_sha256": "e0f244902184e22c83197dfe6fc2a84e70e6359e5f329959d6ff425bf39c76bd"
+    },
+    {
+      "arm": "bv1-luna-v1.1-trailing-dots-20261231",
+      "recorded_arm": "bv1-luna-v1.1-trailing-dots-20261231",
+      "file": "1798727832537702238.json",
+      "sha256": "cea637b7d33bfcbb6413e54bb9f2eb2e3866201aee337169edbca4b65fef73fe",
+      "qa_pass": false,
+      "qa_reason": "missing_evidence_quote",
+      "source_sha256": "e0f244902184e22c83197dfe6fc2a84e70e6359e5f329959d6ff425bf39c76bd"
+    }
+  ],
+  "reviewer": "mira-JVNzWJ-eDdapr"
+}

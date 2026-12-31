@@ -23,6 +23,12 @@ import generate_data as g
 VALUES_ANALYSIS_PENDING = set()
 
 
+def shortfall_disclosed(m):
+    line = "BV1 analysis: %d/%d freeflow samples evaluated." % (
+        m["analyzed_freeflow_samples"], m["published_freeflow_samples"])
+    return line in m["personality_card_markdown"]
+
+
 def main(targets):
     assert targets, "name at least one site slug"
     original = json.loads((g.GENERATED / "models.json").read_text())
@@ -47,8 +53,13 @@ def main(targets):
         generated = json.loads((g.GENERATED / "models.json").read_text())
         assert {m["model"] for m in generated} == set(targets), [m["model"] for m in generated]
         for m in generated:
-            # Published samples must never exceed what was analysed.
-            assert m["published_freeflow_samples"] <= m["analyzed_freeflow_samples"], m["model"]
+            # Published samples must never exceed what was analysed, unless the
+            # card itself states the exact shortfall (bv1-unevaluated-v1 or
+            # ineligible samples: published as text, named, not evaluated).
+            assert (
+                m["published_freeflow_samples"] <= m["analyzed_freeflow_samples"]
+                or shortfall_disclosed(m)
+            ), m["model"]
             assert (
                 m["published_values_samples"] <= m["analyzed_values_samples"]
                 or m["model"] in VALUES_ANALYSIS_PENDING

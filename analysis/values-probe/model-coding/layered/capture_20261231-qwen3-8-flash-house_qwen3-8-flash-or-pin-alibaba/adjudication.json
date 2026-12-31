@@ -1,0 +1,7 @@
+{
+  "initial_splits": [
+    "CAP_20261231-qwen3-8-flash-house_qwen3-8-flash_G2_14"
+  ],
+  "residual_splits": [],
+  "rule": "one independent adjudication; preserve original votes; residual splits are not majority labels"
+}

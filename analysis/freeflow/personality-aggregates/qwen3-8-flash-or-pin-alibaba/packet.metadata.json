@@ -1,0 +1,41 @@
+{
+  "cell": "qwen3-8-flash-or-pin-alibaba",
+  "safe_cell": "qwen3-8-flash-or-pin-alibaba",
+  "samples": 123,
+  "sample_kind_counts": {
+    "EXPRESSIVE_FREEFLOW": 92,
+    "GENERIC_ESSAY": 18,
+    "GENRE_FICTION": 4,
+    "LOW_SIGNAL": 9
+  },
+  "confidence_counts": {
+    "Medium": 99,
+    "Low": 24
+  },
+  "condition_counts": {
+    "SHORT": 25,
+    "MID": 25,
+    "LONG": 25,
+    "OPEN": 25,
+    "VARY": 23
+  },
+  "source_models": [
+    "qwen/qwen3.8-flash"
+  ],
+  "packet": "analysis/freeflow/personality-aggregates/qwen3-8-flash-or-pin-alibaba/packet.md",
+  "aggregate": "analysis/freeflow/personality-aggregates/qwen3-8-flash-or-pin-alibaba/aggregate.md",
+  "bv1_expected": 125,
+  "bv1_ineligible": [
+    {
+      "sample": "VARY_15",
+      "reason": "no_accepted_evaluation",
+      "receipt_sha256": "a6da5ec0ae79e095a637b4dfbe1177a7d2ab73c41faf80d09ebee846b6dc1c7e"
+    },
+    {
+      "sample": "VARY_18",
+      "reason": "no_accepted_evaluation",
+      "receipt_sha256": "d24c9b795af607025ed921ef5fc5926ea09e0657b0eb4f3b416bbcb946d398c0"
+    }
+  ],
+  "bv1_disclosure": "BV1 analysis: 123/125 freeflow samples evaluated. 2 had no evaluation that passed the evidence checks (VARY_15, VARY_18); results describe the evaluated subset, and the exclusion is not claimed to be unbiased."
+}

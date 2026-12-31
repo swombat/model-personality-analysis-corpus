@@ -1,0 +1,48 @@
+{
+  "state": "analysis_complete_awaiting_publication",
+  "model": "ternary-bonsai-2-9b",
+  "cell": "ternary-bonsai-2-9b-or-pin-darkbloom",
+  "raw_counts": {
+    "freeflow": 125,
+    "values": 120
+  },
+  "bv1": 125,
+  "bv1_variant_arms": {
+    "VARY_7": "bv1-luna-v1-targeted-opener-20261231"
+  },
+  "bv1_evaluator_arm": "bv1-luna-v1-20260929",
+  "values_coders": [
+    "qwen3-6-35b-a3b",
+    "kimi-k2-6",
+    "glm-4-7"
+  ],
+  "adjudication": {
+    "initial_splits": [
+      "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_1",
+      "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_10",
+      "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_3",
+      "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_8",
+      "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_G2_19"
+    ],
+    "residual_splits": [
+      "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_G2_19"
+    ],
+    "rule": "one independent adjudication; preserve original votes; residual splits are not majority labels"
+  },
+  "publication_complete": false,
+  "values_integrated": true,
+  "combined_card": "/home/agent/work/mpac/analysis/values-probe/model-coding/layered/capture_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b-or-pin-darkbloom/CARD_READY.json",
+  "phase": "/home/agent/work/mpac/analysis/values-probe/model-coding/layered/capture_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b-or-pin-darkbloom",
+  "token_policy": {
+    "freeflow": [
+      16000,
+      32768
+    ],
+    "values": [
+      4000,
+      8000,
+      16000,
+      32768
+    ]
+  }
+}

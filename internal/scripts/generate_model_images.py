@@ -1852,6 +1852,44 @@ PROMPTS: dict[str, str] = {
         "signs, no lettering, no number plates anywhere, no painter's signature in "
         "any corner."
     ),
+    "ternary-bonsai-2-9b": (
+        "A small kitchen just before sunrise after a night of rain, seen across a "
+        "plain wooden table. One chair is pulled back at an angle, as if someone has "
+        "only stepped out for a moment. On the table stand a cup of coffee, still "
+        "steaming, and a second cup, clean and upside down on its saucer. A single "
+        "slanting bar of early amber light crosses the room from a rain-beaded "
+        "window at the left, thick with drifting dust motes, and comes to rest on "
+        "the empty seat. An old rounded refrigerator hums in the shadow at the right; "
+        "an open doorway behind it leads to a dim blue hall. Nothing happens and "
+        "everything is expected. Tender, hushed, full rather than lonely. Slate blue, "
+        "warm amber, worn wood brown. No people, no clock faces, no lettering, no "
+        "labels, no signs anywhere, no painter's signature in any corner."
+    ),
+    "qwen3-8-max-0902": (
+        "A long, quiet hallway in late-afternoon light, a private museum of "
+        "ordinary doors: ten household doors stand side by side along one wall, "
+        "evenly spaced, each from a different home, some painted blue, some brown, "
+        "some white, some bare wood, with brass, iron and blue ceramic handles worn "
+        "by many hands. One of them is ajar, and warm kitchen light spills across "
+        "the floorboards from behind it. On a plain chair opposite sits a cup with "
+        "a ring of cold tea. The spacing is patient and exact, the doors humble. "
+        "Muted blue, honey, chalk white, worn oak. No people, no numbers on the "
+        "doors, no nameplates, no signs, no lettering anywhere, no painter's "
+        "signature in any corner."
+    ),
+    "qwen3-8-flash": (
+        "Early morning on a kitchen stove, seen close and low, as if at a child's "
+        "eye level. A small, slightly dented pale green enamel kettle sits cold on an "
+        "unlit iron hob, brand new to its work, its spout tilted up attentively. "
+        "On the shelf just above it stands an older, soot-dark copper kettle, "
+        "rounded and patient, like a teacher. Light comes sideways through a "
+        "window at the left, catching drifting dust and laying a long pale bar "
+        "across a row of plain mugs. Outside, wet rooftops just turning from "
+        "charcoal to blue. No steam yet. Playful and hushed. Sage green, copper, "
+        "chalk blue, a little lemon light. No people, no faces on the kettles, no "
+        "dials, no labels, no brand marks, no lettering anywhere, no painter's "
+        "signature in any corner."
+    ),
     "opus-5-6": (
         "The workroom behind a small public library just before closing, lamplit, "
         "seen from the doorway. An older woman in a cardigan sits at a scarred "

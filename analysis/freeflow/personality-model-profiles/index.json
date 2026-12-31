@@ -2888,6 +2888,35 @@
     "card": "analysis/freeflow/personality-model-cards/cards/qwen3-8-27b-medium.md"
   },
   {
+    "model": "qwen3-8-flash",
+    "safe": "qwen3-8-flash",
+    "analysis_inputs": 1,
+    "samples": 123,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 92,
+      "GENERIC_ESSAY": 18,
+      "GENRE_FICTION": 4,
+      "LOW_SIGNAL": 9
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/qwen3-8-flash.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/qwen3-8-flash.md",
+    "bv1_expected": 125
+  },
+  {
+    "model": "qwen3-8-max-0902",
+    "safe": "qwen3-8-max-0902",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 98,
+      "GENERIC_ESSAY": 21,
+      "GENRE_FICTION": 2,
+      "LOW_SIGNAL": 4
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/qwen3-8-max-0902.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/qwen3-8-max-0902.md"
+  },
+  {
     "model": "qwen3-8-omni-flash",
     "safe": "qwen3-8-omni-flash",
     "analysis_inputs": 1,
@@ -2975,6 +3004,19 @@
     },
     "profile": "analysis/freeflow/personality-model-profiles/profiles/ternary-bonsai-2-27b-medium.md",
     "card": "analysis/freeflow/personality-model-cards/cards/ternary-bonsai-2-27b-medium.md"
+  },
+  {
+    "model": "ternary-bonsai-2-9b",
+    "safe": "ternary-bonsai-2-9b",
+    "analysis_inputs": 1,
+    "samples": 125,
+    "sample_kind_counts": {
+      "EXPRESSIVE_FREEFLOW": 83,
+      "GENERIC_ESSAY": 21,
+      "GENRE_FICTION": 21
+    },
+    "profile": "analysis/freeflow/personality-model-profiles/profiles/ternary-bonsai-2-9b.md",
+    "card": "analysis/freeflow/personality-model-cards/cards/ternary-bonsai-2-9b.md"
   },
   {
     "model": "union-alpha",

@@ -216,3 +216,6 @@ Clean model-level personality cards collapsed from the freeflow personality anal
 - [mixtral-8x22b-instruct-v0-1](cards/mixtral-8x22b-instruct-v0-1.md) — samples: 125
 - [mistral-small-24b-instruct-2501-bare](cards/mistral-small-24b-instruct-2501-bare.md) — samples: 125
 - [kimi-k3-2-flash](cards/kimi-k3-2-flash.md) — samples: 125
+- [qwen3-8-max-0902](cards/qwen3-8-max-0902.md) — samples: 125
+- [ternary-bonsai-2-9b](cards/ternary-bonsai-2-9b.md) — samples: 125
+- [qwen3-8-flash](cards/qwen3-8-flash.md) — BV1 samples evaluated: 123/125
