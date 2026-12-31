@@ -1,0 +1,13 @@
+{
+  "policy": "preserve-provisional-ties-with-disclosure-v1",
+  "authorization": "",
+  "residual_splits": [
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_1",
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_10",
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_8",
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_G2_19"
+  ],
+  "adjudication_sha256": "d3a66395d0f01667b3e56472f8727c132b3c7e6afb31a335b6ab7d7acad28cab",
+  "posture_sha256": "c5d0488375a33bffe514ea5c309cb17ad70bef451f0df3ae502bd7fda5336a55",
+  "method_note": "internal/methodology/residual-values-publication-20260930.md"
+}

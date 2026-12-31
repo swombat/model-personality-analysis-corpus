@@ -1,0 +1,12 @@
+{
+  "model": "prism-ml/ternary-bonsai-2-9b",
+  "slug": "ternary-bonsai-2-9b",
+  "label": "ternary-bonsai-2-9b-or-pin-darkbloom",
+  "family": "bonsai",
+  "or_provider": "Darkbloom",
+  "quantization": "int4",
+  "release_date": "2026-10-15",
+  "release_date_source": "https://prismml.com/news/prismml-expands-bonsai-2-family-with-2b-4b-and-9b-models-for-on-device-ai",
+  "endpoint_snapshot": "/home/agent/work/model-personality-corpus-v2/notes/ternary-bonsai-2-9b-2026-10-15/endpoints.json",
+  "release_date_status": "sourced"
+}

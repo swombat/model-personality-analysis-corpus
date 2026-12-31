@@ -1,0 +1,13 @@
+{
+  "initial_splits": [
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_1",
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_10",
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_3",
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_CTRL3_8",
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_G2_19"
+  ],
+  "residual_splits": [
+    "CAP_20261231-ternary-bonsai-2-9b-house_ternary-bonsai-2-9b_G2_19"
+  ],
+  "rule": "one independent adjudication; preserve original votes; residual splits are not majority labels"
+}
